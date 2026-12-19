@@ -1,5 +1,64 @@
-.venv/
+
+# Python cache
 __pycache__/
 *.py[cod]
-.streamlit/
+*.pyo
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS files
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model training temporary files
+*.tmp
+*.bak
+*.swp
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Large raw datasets (keep directory structure)
+data/raw/
+data/external/
+
+# Generated model artifacts
+# Uncomment if model files become too large
+# models/*.joblib
+# models/*.pkl
+
+# Keep important output documentation and metrics
+# Do not ignore outputs/
