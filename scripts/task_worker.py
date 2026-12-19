@@ -1,4 +1,10 @@
-"""Train the complete model ladder for one target in an isolated process."""
+"""Train one target family in isolation and persist CV, holdout and full-fit artifacts.
+
+Each candidate uses the same deterministic stratified split. All preprocessing is
+inside the estimator Pipeline, so every CV fold fits transformations on its own
+training partition. The full-fit artifact is for inference; the holdout artifact
+is retained for validation diagnostics.
+"""
 import argparse
 import json
 import re
@@ -48,6 +54,8 @@ def main():
         cv_function = _cv_classification
 
     results = {}
+    print(f"Rows: {len(X):,}; features: {X.shape[1]}; task: {args.task}", flush=True)
+    print("Preprocessing is encapsulated in each sklearn Pipeline; no global fit is performed.", flush=True)
     for name, model in candidates.items():
         print(f"[{args.task}] {name}: {args.folds}-fold CV", flush=True)
         cv = cv_function(model, X_train, y_train, args.folds)

@@ -7,6 +7,11 @@ from .features import FeatureEngineer
 
 
 def make_preprocessor():
+    """Build preprocessing that is fitted only on each training fold.
+
+    Numeric and categorical columns are selected by dtype after FeatureEngineer
+    runs. Unknown categories at inference time are ignored safely.
+    """
     # Dense output keeps MLP support straightforward; this dataset has few columns.
     numeric = Pipeline([
         ("imputer", SimpleImputer(strategy="median", add_indicator=True)),
@@ -28,6 +33,11 @@ def make_preprocessor():
 
 
 def make_pipeline(estimator, polynomial=False):
+    """Compose feature engineering, preprocessing and an estimator in one Pipeline.
+
+    Use this factory for every candidate so CV folds cannot share fitted
+    imputers, scalers or encoders. Set polynomial=True only for polynomial models.
+    """
     steps = [
         ("features", FeatureEngineer()),
         ("preprocess", make_preprocessor()),

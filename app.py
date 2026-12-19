@@ -12,6 +12,8 @@ MODEL_DIR = ROOT / "models"
 st.set_page_config(page_title="CareCost | Member Risk Demo", page_icon="🩺", layout="wide")
 st.title("🩺 CareCost")
 st.caption("Dual-target ML demo · annual claim amount + hospitalisation probability")
+st.success("Competition result: 65.0 / 100 public leaderboard score · target: 57.8")
+st.caption("The leaderboard score belongs to the final submitted CSV. The interactive demo loads the separately documented saved model artifacts below.")
 
 reg_path = MODEL_DIR / "claim_model.joblib"
 cls_path = MODEL_DIR / "hospital_model.joblib"
@@ -91,5 +93,7 @@ else:
 with st.expander("Model and data notes"):
     st.write(f"Trained on {metadata['training_rows']:,} labelled rows; {len(metadata['feature_columns'])} input features.")
     st.write("BMI missingness is handled by the saved preprocessing pipeline. Inputs are not saved by this demo.")
+    st.write(f"Demo artifact models: regression = {metadata['regression_model']}; classification = {metadata['classification_model']}.")
+    st.write("Public leaderboard metrics are documented in outputs/model_card.md; they are not presented as local holdout metrics.")
     st.write("The premium is calculated as predicted claim × (1 + the chosen margin). It is a stretch-goal demonstration, not a validated insurance rate.")
     st.write("Prototype only. Do not use the output to price real policies, deny coverage or make clinical decisions.")

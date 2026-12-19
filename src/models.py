@@ -18,6 +18,11 @@ from .pipeline import make_pipeline
 
 
 def regression_models(baseline_only=False):
+    """Return the regression model ladder used by the isolated CV worker.
+
+    Keep this registry as the single source of candidate estimators; final model
+    promotion is performed by src.training after cross-validation.
+    """
     models = {
         "Linear Regression": make_pipeline(LinearRegression()),
     }
@@ -69,6 +74,7 @@ def regression_models(baseline_only=False):
 
 
 def classification_models(y_train, baseline_only=False):
+    """Return classification candidates, deriving XGBoost class weight from y_train."""
     models = {
         "Logistic Regression": make_pipeline(LogisticRegression(
             max_iter=3000, class_weight="balanced", C=1.0,
