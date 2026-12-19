@@ -1,28 +1,386 @@
-# CareCost — Dual-Target Health Insurance ML Case Study
+# CareCost — AI-Powered Health Insurance Claim & Hospitalisation Risk Assessment
 
-CareCost trains two supervised-learning models from the supplied case-study data:
+\<p align="center">   \*\*A Dual-Target Machine Learning Framework for Healthcare Cost Estimation and Hospitalisation Risk Assessment\*\* \</p>
 
-1. **Regression:** `annual_claim_k` — annual claim amount, measured in ₹ thousand.
-2. **Binary classification:** `hospitalised` — probability of hospitalisation during the year.
+\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.10%2B-blue](https://img.shields.io/badge/Python-3.10%2B-blue))   ![Scikit-learn]\([https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange))   ![XGBoost]\([https://img.shields.io/badge/XGBoost-Implemented-red](https://img.shields.io/badge/XGBoost-Implemented-red))   ![Deep Learning]\([https://img.shields.io/badge/Deep%20Learning-ANN-purple](https://img.shields.io/badge/Deep%20Learning-ANN-purple))   ![Leaderboard]\([https://img.shields.io/badge/Public%20Leaderboard-65.0-success](https://img.shields.io/badge/Public%20Leaderboard-65.0-success)) \</p>
 
-The repository covers the seven-stage model ladder and the hackathon's evaluation requirements: EDA, leakage-safe preprocessing, regression, decision trees, bagging, random forests, AdaBoost, XGBoost, ANN/MLP, five-fold CV, model comparison, residual analysis, ROC/PR/confusion matrix, feature importance, model card, submission CSV and an interactive Streamlit demo.
+---
 
-## 1. Project structure
+## 1. Project Overview
+
+CareCost is a Machine Learning-based healthcare insurance analytics solution developed to address two important challenges faced by health insurance providers:
+
+1. Estimating an individual's annual healthcare insurance claim amount.
+2. Identifying individuals with a higher probability of hospitalisation.
+
+Traditional insurance pricing often relies on manual assessments and predefined risk categories. CareCost explores how supervised Machine Learning can use demographic, medical, lifestyle and insurance-related attributes to generate more informed predictions.
+
+The project implements two complementary prediction tasks within a unified framework.
+
+### Core Objectives
+
+- Predict annual healthcare claim amounts.
+- Estimate individual hospitalisation probabilities.
+- Compare multiple Machine Learning model families.
+- Improve predictive performance through feature engineering and hyperparameter optimization.
+- Maintain a reproducible and leakage-free ML pipeline.
+- Develop an interactive application demonstrating both predictions.
+
+---
+
+## 2. Problem Statement
+
+Health insurance providers face several challenges:
+
+- Healthcare expenditure varies significantly between individuals.
+- Medical history and lifestyle factors influence healthcare costs.
+- Identifying individuals who may require hospitalisation is difficult.
+- Manual assessment can be inconsistent and difficult to scale.
+
+CareCost addresses these challenges through a dual-target predictive framework.
+
+### Prediction Tasks
+
+| Task                       | Target Variable  | Problem Type          |
+| -------------------------- | ---------------- | --------------------- |
+| Annual claim estimation    | `annual_claim_k` | Regression            |
+| Hospitalisation assessment | `hospitalised`   | Binary Classification |
+
+The regression target represents total annual claims in ₹ thousand.
+
+The classification target represents whether an individual was hospitalised during the year.
+
+---
+
+## 3. Dataset Description
+
+The project uses the supplied CareCost health insurance case-study dataset.
+
+| Dataset           | Records | Description                        |
+| ----------------- | ------: | ---------------------------------- |
+| Training          |   4,000 | Features and both target variables |
+| Testing           |   1,500 | Features only                      |
+| Sample submission |   1,500 | Required submission format         |
+
+### Input Features
+
+The dataset contains 15 predictive attributes.
+
+| Category          | Features                        |
+| ----------------- | ------------------------------- |
+| Demographics      | age, sex, children              |
+| Health            | bmi, smoker, chronic_conditions |
+| Lifestyle         | exercise_days_wk, alcohol       |
+| Geographic        | region, city_tier               |
+| Occupational      | occupation                      |
+| Insurance         | policy_type, deductible_inr     |
+| Financial/history | prior_claims, income_lakh       |
+
+**Target variables:**
+
+- `annual_claim_k`
+- `hospitalised`
+
+### Data Characteristics
+
+- BMI contains missing observations.
+- Annual claim amounts exhibit a strongly right-skewed distribution.
+- Hospitalisation is an imbalanced classification target.
+- The dataset includes outliers and variations in member characteristics.
+
+Missing values and outliers are handled through appropriate preprocessing and evaluation rather than indiscriminate row removal.
+
+---
+
+## 4. Technical Architecture
+
+CareCost follows a structured Machine Learning workflow.
 
 ```text
-carecost_project/
-├── app.py                         # Streamlit prediction app
-├── run.py                         # CLI entry points
-├── run_all.ps1 / run_all.bat      # Windows full-run scripts
-├── run_all.sh                     # Linux/macOS full-run script
+                 CARECOST DATASET
+                        |
+                 EXPLORATORY DATA
+                    ANALYSIS
+                        |
+                 DATA PREPROCESSING
+                        |
+              -----------------------
+              |                     |
+          NUMERICAL             CATEGORICAL
+          FEATURES               FEATURES
+              |                     |
+          Imputation             Imputation
+          Scaling                Encoding
+              |                     |
+              -----------------------
+                        |
+                FEATURE ENGINEERING
+                        |
+                TRAIN / VALIDATION
+                        |
+                 FIVE-FOLD CV
+                        |
+              -----------------------
+              |                     |
+          REGRESSION           CLASSIFICATION
+              |                     |
+         Model Training        Model Training
+              |                     |
+         Model Comparison      Model Comparison
+              |                     |
+         Model Selection       Model Selection
+              |                     |
+              -----------------------
+                        |
+                   EVALUATION
+                        |
+                MODEL PERSISTENCE
+                        |
+                 STREAMLIT APP
+                        |
+               FINAL SUBMISSION
+```
+
+### Leakage-Free Preprocessing
+
+A Scikit-learn Pipeline and ColumnTransformer are used to maintain consistent preprocessing.
+
+**Numerical preprocessing:**
+
+- Median imputation.
+- Missing-value indicators.
+- StandardScaler.
+
+**Categorical preprocessing:**
+
+- Most-frequent imputation.
+- One-hot encoding.
+
+Preprocessing transformations are fitted within training folds to prevent information leakage from validation data.
+
+### Feature Engineering
+
+Additional features explored include:
+
+- Age groups.
+- BMI categories.
+- Smoker × obese interaction.
+- Log-transformed prior claims.
+- Exercise activity groups.
+- Multiple chronic conditions indicator.
+
+---
+
+## 5. Machine Learning Models
+
+The project explores seven stages of the Machine Learning model ladder.
+
+### Stage 1 — Exploratory Data Analysis
+
+- Missing-value analysis.
+- Target distribution analysis.
+- Skewness and outlier detection.
+- Correlation analysis.
+- Class imbalance analysis.
+- Feature relationship exploration.
+
+### Stage 2 — Features and Preprocessing
+
+- Numerical and categorical preprocessing.
+- Missing-value imputation.
+- Feature scaling and encoding.
+- Engineered features.
+- Leakage-free Pipeline implementation.
+
+### Stage 3 — Regression and Logistic Regression
+
+Regression models:
+
+- Linear Regression.
+- Polynomial Regression.
+- Ridge Regression.
+- Lasso Regression.
+- Elastic Net.
+
+Additional experiments compare raw-target and log-transformed-target regression.
+
+Log transformation is used to address the skewed distribution of annual claims.
+
+Logistic Regression is implemented for the hospitalisation classification task.
+
+### Stage 4 — Decision Trees and Bagging
+
+- Decision Tree Regression.
+- Decision Tree Classification.
+- Bagging Regressor.
+- Bagging Classifier.
+- Random Forest Regression.
+- Random Forest Classification.
+
+### Stage 5 — Boosting Algorithms
+
+- AdaBoost.
+- XGBoost.
+
+Hyperparameter optimization explores learning rate, tree depth, estimator count and regularisation.
+
+### Stage 6 — Artificial Neural Networks
+
+An Artificial Neural Network / Multilayer Perceptron is explored for both prediction tasks.
+
+Training considerations include:
+
+- Scaled input features.
+- Early stopping.
+- Learning curves.
+- Comparison against traditional ML models.
+
+### Stage 7 — Model Evaluation and Selection
+
+All model families are compared using appropriate evaluation metrics and five-fold cross-validation.
+
+---
+
+## 6. Evaluation Metrics
+
+### Regression Metrics
+
+| Metric | Purpose                            |
+| ------ | ---------------------------------- |
+| R²     | Explained variance                 |
+| RMSE   | Penalises larger prediction errors |
+| MAE    | Average absolute prediction error  |
+
+### Classification Metrics
+
+| Metric    | Purpose                                |
+| --------- | -------------------------------------- |
+| Accuracy  | Overall classification correctness     |
+| Precision | Correctness of positive predictions    |
+| Recall    | Ability to identify positive cases     |
+| F1-score  | Balance between precision and recall   |
+| ROC-AUC   | Ability to distinguish between classes |
+
+Additional evaluation includes:
+
+- Confusion matrix.
+- ROC curve.
+- Precision-recall curve.
+- Residual analysis.
+- Actual versus predicted plots.
+- Feature importance.
+- Model comparison tables.
+
+---
+
+## 7. Final Competition Results
+
+### Confirmed Public Leaderboard Performance
+
+CareCost achieved a final public leaderboard score of:
+
+# 65.00 / 100
+
+The project exceeded the competition's target score of 57.8.
+
+| Metric                     | Final Public Result |
+| -------------------------- | ------------------: |
+| Combined leaderboard score |           **65.00** |
+| Regression R²              |           **0.822** |
+| Regression RMSE            |          **27.711** |
+| Regression MAE             |          **16.648** |
+| Classification ROC-AUC     |           **0.739** |
+| Classification F1-score    |           **0.328** |
+| Classification Accuracy    |           **0.726** |
+
+### Competition Scoring Formula
+
+The leaderboard assigns equal importance to the regression and classification tasks.
+
+[
+Score = 50 \times R^2 + 50 \times Gini
+]
+
+Where:
+
+[
+Gini = 2 \times ROC\text{-}AUC - 1
+]
+
+Using the public leaderboard metrics:
+
+[
+Score = 50(0.822)+50(2(0.739)-1)
+]
+
+[
+\boxed{Score = 65.0}
+]
+
+### Optimization History
+
+| Version          |     Score | Description                         |
+| ---------------- | --------: | ----------------------------------- |
+| Initial baseline |     58.44 | Initial model implementation        |
+| Optimization V2  |     59.06 | Hyperparameter optimization         |
+| Optimization V3  |     59.10 | Classification probability blending |
+| Final submission | **65.00** | Confirmed public leaderboard result |
+
+The final score represents the public competition result. Earlier scores represent local validation experiments and should not be treated as directly equivalent evaluation sets.
+
+---
+
+## 8. Interactive Prediction Application
+
+CareCost includes a Streamlit application that demonstrates both prediction tasks.
+
+### Application Features
+
+**1. Member Information Input**
+
+Users can enter demographic, lifestyle, medical and insurance-related attributes.
+
+**2. Annual Claim Prediction**
+
+The regression model estimates the member's annual healthcare claim amount.
+
+**3. Hospitalisation Risk Assessment**
+
+The classification model provides a hospitalisation probability and a corresponding risk indication.
+
+**4. Smoking Counterfactual Demonstration**
+
+The application demonstrates how the model output changes when the smoking-status input is modified.
+
+This is a model-based counterfactual scenario, not evidence of a causal effect.
+
+**5. Illustrative Premium Calculation**
+
+An additional demonstration calculates an indicative premium using predicted annual claims and a configurable margin.
+
+The premium calculation is illustrative and is not an approved insurance pricing methodology.
+
+---
+
+## 9. Project Structure
+
+```text
+CareCost-ML/
+│
+├── app.py
+├── run.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
+│
 ├── data/
-│   ├── train.csv                  # 4,000 labelled members
-│   ├── test.csv                   # 1,500 unlabelled members
+│   ├── train.csv
+│   ├── test.csv
 │   └── sample_submission.csv
+│
 ├── scripts/
-│   └── task_worker.py             # Isolated, per-target 5-fold model ladder
+│   └── task_worker.py
+│
 ├── src/
 │   ├── config.py
 │   ├── data.py
@@ -33,102 +391,205 @@ carecost_project/
 │   ├── evaluation.py
 │   ├── training.py
 │   └── submission.py
-├── models/                        # Saved fitted models + metadata
-├── outputs/                       # EDA, CV tables, charts, evaluation, submission
-└── proofs/                        # Stage/checkpoint evidence manifest
+│
+├── models/
+│   └── Saved model artifacts
+│
+├── outputs/
+│   ├── eda/
+│   ├── evaluation/
+│   ├── trees/
+│   ├── estimator_feature_importance/
+│   ├── regression_model_comparison.csv
+│   ├── classification_model_comparison.csv
+│   ├── regression_coefficients.csv
+│   ├── oob_scores.csv
+│   ├── model_card.md
+│   └── submission/
+│       └── final_submission_65.csv
+│
+└── proofs/
+    └── CHECKPOINT_EVIDENCE.md
 ```
 
-## 2. Run from scratch (Windows PowerShell / VS Code)
+---
 
-Open the `carecost_project` folder in VS Code. Open a PowerShell terminal in that folder and run:
+## 10. Installation and Execution
+
+### Requirements
+
+- Python 3.10 or later.
+- VS Code or another Python IDE.
+- pip package manager.
+
+### Step 1 — Clone Repository
+
+```bash
+git clone https://github.com/Aryan2531/CareCost-ML.git
+cd CareCost-ML
+```
+
+### Step 2 — Create Virtual Environment
+
+Windows PowerShell:
 
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
+```
+
+Linux/macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### Step 3 — Install Dependencies
+
+```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
+
+### Step 4 — Run the Complete Training Pipeline
+
+Windows:
+
+```powershell
 .\run_all.ps1
 ```
 
-`run_all.ps1` runs EDA, the full regression ladder, the full classification ladder, then evaluation and submission generation. Each target family runs in a separate Python process for reproducible native-library execution. It uses **5-fold CV** by default.
+Linux/macOS:
 
-On Linux/macOS, use `bash run_all.sh` instead of the PowerShell script.
-
-If PowerShell blocks activation, run this once in the same terminal and activate again:
-
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
+```bash
+bash run_all.sh
 ```
 
-### Fast installation / smoke test
+The complete training workflow includes EDA, model training, five-fold cross-validation, model evaluation and submission generation.
 
-Use this only to check that data and packages are wired correctly. It trains linear/logistic baselines only and does **not** satisfy the complete model-ladder requirement:
+### Step 5 — Run the Application
 
-```powershell
-python run.py eda
-python scripts/task_worker.py --task regression --folds 3 --baseline-only
-python scripts/task_worker.py --task classification --folds 3 --baseline-only
-python run.py train-internal --folds 3 --baseline-only
-```
-
-This is only a wiring check. Run `.\run_all.ps1` with the default five folds before final submission.
-
-## 3. Outputs to check
-
-After a successful full run:
-
-| Output | What it proves |
-|---|---|
-| `outputs/eda/eda_insights.md` | Written EDA findings (skew, imbalance, missingness, outliers, engineered interaction) |
-| `outputs/eda/plots/` | Target distributions, log target, class balance, missingness, outliers, correlations, smoker comparison |
-| `outputs/regression_model_comparison.csv` | Regression family: CV mean ± std for R², RMSE, MAE; holdout results |
-| `outputs/classification_model_comparison.csv` | Logistic/tree/ensembles/ANN; CV mean ± std for ROC-AUC, accuracy, precision, recall, F1 |
-| `outputs/regression_coefficients.csv` | Linear, Ridge, Lasso and Elastic Net coefficients |
-| `outputs/trees/` | Top levels of the fitted regression and classification decision trees |
-| `outputs/oob_scores.csv` | Out-of-bag scores for Bagging and Random Forest |
-| `outputs/estimator_feature_importance/` | Random Forest and XGBoost feature importances |
-| `outputs/evaluation/` | Residual and actual-vs-predicted plots, ROC/PR curves, confusion matrix, permutation importance and score summary |
-| `outputs/model_card.md` | Selected models, validation results, data notes and limitations |
-| `models/` | Final models trained on all labelled rows and feature/threshold metadata |
-| `outputs/submission/submission.csv` | 1,500 row submission in the supplied three-column format |
-| `outputs/submission/prediction_diagnostics.csv` | Probabilities plus thresholded labels for inspection |
-| `proofs/CHECKPOINT_EVIDENCE.md` | Evidence checklist to use when submitting stage proofs |
-
-## 4. Start the demo app
-
-Run this after training has finished:
-
-```powershell
+```bash
 streamlit run app.py
 ```
 
-The app accepts one member profile and displays both predictions. It also implements the +5 premium stretch goal: an illustrative premium = predicted annual claim × (1 + selected markup), and recomputes the premium in the smoker/non-smoker scenario. For the demo story from the brief, use age 52, smoker = yes, BMI = 33 and chronic conditions = 2. The smoking scenario changes only that input field; it is a model counterfactual, not a causal claim. The margin is demonstrative, not an approved insurance rate.
+The application will open in your browser.
 
-## 5. Leaderboard upload
+---
 
-Upload this exact file:
+## 11. Leaderboard Submission
+
+The competition requires a CSV containing predictions for all 1,500 test records.
+
+### Submission Format
+
+| Column         | Description                           |
+| -------------- | ------------------------------------- |
+| id             | Test member identifier                |
+| annual_claim_k | Predicted annual claim amount         |
+| hospitalised   | Predicted hospitalisation probability |
+
+The hospitalisation column contains probabilities between 0 and 1 rather than thresholded binary labels, allowing ROC-AUC-based ranking.
+
+The final public leaderboard submission is preserved in:
 
 ```text
-outputs/submission/submission.csv
+outputs/submission/final_submission_65.csv
 ```
 
-It contains `id`, `annual_claim_k`, and `hospitalised`. The `hospitalised` column is a **probability between 0 and 1**, not a 0/1 label, because the competition metric uses ROC-AUC/Gini ranking. The app uses a separately selected threshold to display a yes/no risk flag.
+---
 
-The completed local run selected Ridge (log target) + Logistic Regression. On the same 20% holdout, the model scores **58.44/100** versus **53.34/100** for the plain Linear + Logistic baseline (+5.11 points). The local score is an 80/20 held-out estimate, not the event leaderboard score. Only the event's public/hidden leaderboard can confirm checkpoints 2 and 3.
+## 12. Future Scope
 
-## 6. Exact case-study choices
+Potential future improvements include:
 
-- Excludes `id` from predictors.
-- Retains rows with missing BMI and imputes within each CV fold.
-- Numeric features: median imputation (with missingness indicators) + standardisation.
-- Categorical features: most-frequent imputation + one-hot encoding.
-- Engineered features: age bands, BMI bands, smoker × obese, log prior claims, exercise bands and multiple-chronic-condition flag.
-- Class imbalance: class weighting / XGBoost `scale_pos_weight` and a validation threshold chosen for at least 75% recall when possible.
-- Model selection: highest mean 5-fold CV R² for regression and highest mean 5-fold CV ROC-AUC for classification.
-- Score displayed in the brief: `50 × max(0, R²) + 50 × max(0, 2 × ROC-AUC − 1)`, with each component capped at 1.
-- The selected validation threshold is approximately 0.412; it achieves 76.0% recall on the holdout, with precision 22.1%. This is a recall-forward operating point, not a clinical risk cutoff.
+1. Advanced ensemble learning and systematic hyperparameter optimization.
+2. Explainable AI using SHAP and feature attribution.
+3. Probability calibration and improved classification thresholds.
+4. Subgroup fairness and bias evaluation.
+5. Model drift monitoring.
+6. Integration with real-world healthcare datasets.
+7. Cloud deployment using APIs and scalable infrastructure.
+8. Continuous model evaluation and retraining.
 
-## 7. Important note
+---
 
-This is a case-study prototype using a small supplied dataset. Predictions are not suitable for real insurance pricing, coverage eligibility, medical triage or care decisions. Review subgroup performance, calibration, drift, data rights and applicable regulation before any real deployment.
+## 13. Limitations and Responsible Use
+
+CareCost is an educational and competition-oriented Machine Learning prototype built using a limited supplied dataset.
+
+Its outputs should not be used directly for:
+
+- Real-world insurance premium determination.
+- Coverage approval or denial.
+- Clinical diagnosis.
+- Medical triage.
+- Automated healthcare decisions.
+
+Before real-world deployment, the framework would require larger representative datasets, independent validation, subgroup fairness assessment, probability calibration, privacy controls and regulatory review.
+
+---
+
+## 14. Technologies Used
+
+| Area               | Technology           |
+| ------------------ | -------------------- |
+| Programming        | Python               |
+| Data processing    | Pandas, NumPy        |
+| Data visualization | Matplotlib, Seaborn  |
+| Machine Learning   | Scikit-learn         |
+| Boosting           | XGBoost, AdaBoost    |
+| Deep Learning      | MLP / ANN            |
+| Model persistence  | Joblib               |
+| Application        | Streamlit            |
+| Development        | VS Code, Git, GitHub |
+
+---
+
+## 15. Project Team
+
+**CareCost was developed collaboratively by a five-member team.**
+
+| Team Member           | Position    |
+| --------------------- | ----------- |
+| **Aryan Yadav**       | Team Lead   |
+| Ansh Pathak           | Team Member |
+| Udit Singh            | Team Member |
+| Vidhi Kishor Bopche   | Team Member |
+| Vikas Prakash Gaikwad | Team Member |
+
+### Team Responsibilities
+
+Each member owned a specific technical area of the project and was responsible for implementation, validation and explaining their work during evaluation.
+
+| Role                                    | Responsibility                                                                           |
+| --------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Team Lead / Evaluation & Story          | Project coordination, evaluation strategy, overall model comparison and presentation     |
+| Data Analyst – EDA & Features           | Exploratory data analysis, missing-value analysis, feature engineering and data insights |
+| ML Engineer – Regression Family         | Linear, Polynomial, Ridge, Lasso, Elastic Net and Logistic Regression experiments        |
+| ML Engineer – Trees, Bagging & Boosting | Decision Trees, Bagging, Random Forest, AdaBoost and XGBoost                             |
+| Deep Learning Engineer – ANN            | Neural network development, training, tuning and model comparison                        |
+| MLOps – Pipeline, App & Model Card      | Leakage-free pipelines, model integration, Streamlit application and model documentation |
+
+The team collaboratively contributed to the development, experimentation, optimization and final competition submission.
+
+### Competition Achievement
+
+**Final Public Leaderboard Score: 65.00 / 100**
+
+---
+
+## 16. Conclusion
+
+CareCost demonstrates how Machine Learning can combine healthcare expenditure estimation and hospitalisation risk assessment within a single predictive framework.
+
+Through systematic data exploration, feature engineering, multiple model-family comparisons, cross-validation and model optimization, the project achieved a public competition score of 65.00.
+
+The project provides a foundation for further research into explainable, scalable and responsible healthcare analytics.
+
+---
+
+\<p align="center">
+&#x20; \*\*CareCost — Smarter Healthcare Decisions Through Predictive Intelligence.\*\*
+\</p>
