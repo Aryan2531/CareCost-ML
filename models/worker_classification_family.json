@@ -1,0 +1,147 @@
+{
+  "task": "classification",
+  "results": {
+    "Logistic Regression": {
+      "row": {
+        "model": "Logistic Regression",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.7323676736400576,
+        "cv_roc_auc_std": 0.023601427833461384,
+        "cv_accuracy_mean": 0.714375,
+        "cv_accuracy_std": 0.015792848460616606,
+        "cv_precision_mean": 0.2368112421667825,
+        "cv_precision_std": 0.017807039004617404,
+        "cv_recall_mean": 0.6214285714285713,
+        "cv_recall_std": 0.03184744402201797,
+        "cv_f1_mean": 0.34287380874261775,
+        "cv_f1_std": 0.02323449903711643,
+        "valid_roc_auc": 0.7443181818181817,
+        "valid_accuracy_at_0_5": 0.72375
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_logistic_regression.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_logistic_regression.joblib"
+    },
+    "Decision Tree": {
+      "row": {
+        "model": "Decision Tree",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.6226416406455326,
+        "cv_roc_auc_std": 0.04533563512567906,
+        "cv_accuracy_mean": 0.6796875,
+        "cv_accuracy_std": 0.029794216091382567,
+        "cv_precision_mean": 0.19185377888095267,
+        "cv_precision_std": 0.020836329229148003,
+        "cv_recall_mean": 0.514354066985646,
+        "cv_recall_std": 0.017333508871311243,
+        "cv_f1_mean": 0.279050016453403,
+        "cv_f1_std": 0.02392437590352332,
+        "valid_roc_auc": 0.6150568181818181,
+        "valid_accuracy_at_0_5": 0.72875
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_decision_tree.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_decision_tree.joblib"
+    },
+    "Bagging": {
+      "row": {
+        "model": "Bagging",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.70557581673417,
+        "cv_roc_auc_std": 0.012602481308760643,
+        "cv_accuracy_mean": 0.8390625,
+        "cv_accuracy_std": 0.008783418326596992,
+        "cv_precision_mean": 0.33025720096868066,
+        "cv_precision_std": 0.02644296188506253,
+        "cv_recall_mean": 0.3290498974709501,
+        "cv_recall_std": 0.021922363675079805,
+        "cv_f1_mean": 0.32863033358999644,
+        "cv_f1_std": 0.014343857731247855,
+        "oob_score": 0.840625,
+        "valid_roc_auc": 0.6735026041666666,
+        "valid_accuracy_at_0_5": 0.84375
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_bagging.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_bagging.joblib"
+    },
+    "Random Forest": {
+      "row": {
+        "model": "Random Forest",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.7047100531087639,
+        "cv_roc_auc_std": 0.020933430981556627,
+        "cv_accuracy_mean": 0.8568749999999999,
+        "cv_accuracy_std": 0.007564824023068853,
+        "cv_precision_mean": 0.3528454869964304,
+        "cv_precision_std": 0.03806913946178063,
+        "cv_recall_mean": 0.2298017771701982,
+        "cv_recall_std": 0.035660757159454555,
+        "cv_f1_mean": 0.2766106459456017,
+        "cv_f1_std": 0.03283027079252013,
+        "oob_score": 0.86,
+        "valid_roc_auc": 0.6979166666666666,
+        "valid_accuracy_at_0_5": 0.86
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_random_forest.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_random_forest.joblib"
+    },
+    "AdaBoost": {
+      "row": {
+        "model": "AdaBoost",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.7177062681327897,
+        "cv_roc_auc_std": 0.023717977422738592,
+        "cv_accuracy_mean": 0.8803124999999999,
+        "cv_accuracy_std": 0.000765465544619754,
+        "cv_precision_mean": 0.0,
+        "cv_precision_std": 0.0,
+        "cv_recall_mean": 0.0,
+        "cv_recall_std": 0.0,
+        "cv_f1_mean": 0.0,
+        "cv_f1_std": 0.0,
+        "valid_roc_auc": 0.7384514086174243,
+        "valid_accuracy_at_0_5": 0.88
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_adaboost.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_adaboost.joblib"
+    },
+    "ANN - MLP": {
+      "row": {
+        "model": "ANN - MLP",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.7226888642109205,
+        "cv_roc_auc_std": 0.027607773500556196,
+        "cv_accuracy_mean": 0.8765625,
+        "cv_accuracy_std": 0.004941058844013086,
+        "cv_precision_mean": 0.3525252525252525,
+        "cv_precision_std": 0.36807615116414516,
+        "cv_recall_mean": 0.04466848940533151,
+        "cv_recall_std": 0.04530340430450155,
+        "cv_f1_mean": 0.07274056404139893,
+        "cv_f1_std": 0.07139788847151926,
+        "valid_roc_auc": 0.6965997869318181,
+        "valid_accuracy_at_0_5": 0.875
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_ann_mlp.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_ann_mlp.joblib"
+    },
+    "XGBoost": {
+      "row": {
+        "model": "XGBoost",
+        "status": "ok",
+        "cv_roc_auc_mean": 0.7063225272298108,
+        "cv_roc_auc_std": 0.02053713180074811,
+        "cv_accuracy_mean": 0.7799999999999999,
+        "cv_accuracy_std": 0.011667596689121533,
+        "cv_precision_mean": 0.2714807276747575,
+        "cv_precision_std": 0.01719571192738358,
+        "cv_recall_mean": 0.49610389610389605,
+        "cv_recall_std": 0.03404132589105217,
+        "cv_f1_mean": 0.35060218309987184,
+        "cv_f1_std": 0.02042680907147832,
+        "valid_roc_auc": 0.7050337357954546,
+        "valid_accuracy_at_0_5": 0.76625
+      },
+      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_xgboost.joblib",
+      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_xgboost.joblib"
+    }
+  }
+}

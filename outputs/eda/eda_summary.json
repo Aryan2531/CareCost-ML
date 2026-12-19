@@ -1,0 +1,63 @@
+{
+  "train_rows": 4000,
+  "test_rows": 1500,
+  "feature_count": 15,
+  "features": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region",
+    "city_tier",
+    "occupation",
+    "exercise_days_wk",
+    "alcohol",
+    "chronic_conditions",
+    "policy_type",
+    "deductible_inr",
+    "prior_claims",
+    "income_lakh"
+  ],
+  "excluded_identifier": [
+    "id"
+  ],
+  "duplicate_train_rows": 0,
+  "regression_target": "annual_claim_k",
+  "regression_target_skewness": 6.178359237009426,
+  "regression_target_missing": 0,
+  "classification_target": "hospitalised",
+  "hospitalised_rate": 0.11975,
+  "hospitalised_class_counts": {
+    "0.0": 3521,
+    "1.0": 479
+  },
+  "missing_by_column": {
+    "bmi": 0.04375,
+    "age": 0.0,
+    "sex": 0.0,
+    "children": 0.0,
+    "smoker": 0.0,
+    "region": 0.0,
+    "city_tier": 0.0,
+    "occupation": 0.0,
+    "exercise_days_wk": 0.0,
+    "alcohol": 0.0,
+    "chronic_conditions": 0.0,
+    "policy_type": 0.0,
+    "deductible_inr": 0.0,
+    "prior_claims": 0.0,
+    "income_lakh": 0.0
+  },
+  "iqr_outlier_count_by_numeric_column": {
+    "age": 0,
+    "bmi": 24,
+    "children": 0,
+    "city_tier": 0,
+    "exercise_days_wk": 0,
+    "chronic_conditions": 63,
+    "deductible_inr": 0,
+    "prior_claims": 51,
+    "income_lakh": 147
+  }
+}

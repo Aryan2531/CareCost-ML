@@ -1,0 +1,71 @@
+{
+  "regression_model": "Ridge (log target)",
+  "classification_model": "Logistic Regression",
+  "annual_claim_k": {
+    "r2": 0.6802500285339339,
+    "rmse": 49.166164775377275,
+    "mae": 21.018085762988484
+  },
+  "hospitalised": {
+    "roc_auc": 0.7443181818181817,
+    "accuracy": 0.65,
+    "precision": 0.22121212121212122,
+    "recall": 0.7604166666666666,
+    "f1": 0.3427230046948357,
+    "threshold": 0.41216844840368555,
+    "confusion_matrix": [
+      [
+        447,
+        257
+      ],
+      [
+        23,
+        73
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.951063829787234,
+        "recall": 0.6349431818181818,
+        "f1-score": 0.7614991482112436,
+        "support": 704.0
+      },
+      "1": {
+        "precision": 0.22121212121212122,
+        "recall": 0.7604166666666666,
+        "f1-score": 0.3427230046948357,
+        "support": 96.0
+      },
+      "accuracy": 0.65,
+      "macro avg": {
+        "precision": 0.5861379754996776,
+        "recall": 0.6976799242424242,
+        "f1-score": 0.5521110764530397,
+        "support": 800.0
+      },
+      "weighted avg": {
+        "precision": 0.8634816247582205,
+        "recall": 0.65,
+        "f1-score": 0.7112460109892748,
+        "support": 800.0
+      }
+    }
+  },
+  "leaderboard_score_0_100": 58.44431960851486,
+  "baseline_local_score_0_100": 53.33512134744268,
+  "improvement_vs_baseline_points": 5.10919826107218,
+  "baseline_holdout": {
+    "annual_claim_k": {
+      "r2": 0.5780660633124903,
+      "rmse": 56.47851951647866,
+      "mae": 29.109986846618487
+    },
+    "hospitalised_roc_auc": 0.7443181818181817
+  },
+  "leaderboard_formula": "50 * max(0, R2) + 50 * max(0, 2 * ROC_AUC - 1); each component capped at 1",
+  "validation_rows": 800,
+  "cv_folds": 5,
+  "training_rows": 4000,
+  "test_rows": 1500,
+  "note": "Local stratified holdout estimate only; public/hidden leaderboard scores can differ."
+}

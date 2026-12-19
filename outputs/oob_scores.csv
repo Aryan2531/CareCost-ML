@@ -1,0 +1,5 @@
+task,model,oob_score
+regression,Bagging,0.5815673421426577
+regression,Random Forest,0.6003937119689098
+classification,Bagging,0.840625
+classification,Random Forest,0.86

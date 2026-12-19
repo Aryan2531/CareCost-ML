@@ -1,0 +1,116 @@
+{
+  "case_study": "CareCost",
+  "dataset": {
+    "train_rows": 4000,
+    "test_rows": 1500,
+    "feature_count": 15
+  },
+  "stage_1_eda": {
+    "status": "done",
+    "evidence": [
+      "outputs/eda/eda_summary.json",
+      "outputs/eda/eda_insights.md",
+      "outputs/eda/plots/"
+    ]
+  },
+  "stage_2_pipeline": {
+    "status": "done",
+    "evidence": [
+      "src/features.py",
+      "src/pipeline.py"
+    ],
+    "leakage_control": "Imputation, scaling, one-hot encoding and feature engineering are inside each sklearn Pipeline and refit per CV fold."
+  },
+  "stage_3_regression": {
+    "status": "done",
+    "models_run": [
+      "Linear Regression",
+      "Linear Regression (log target)",
+      "Polynomial Ridge (degree 2)",
+      "Ridge",
+      "Ridge (log target)",
+      "Lasso",
+      "Elastic Net",
+      "Decision Tree",
+      "Bagging",
+      "Random Forest",
+      "AdaBoost",
+      "ANN - MLP",
+      "XGBoost"
+    ],
+    "evidence": [
+      "outputs/regression_model_comparison.csv",
+      "outputs/regression_coefficients.csv"
+    ]
+  },
+  "stage_4_trees_bagging": {
+    "status": "done",
+    "models_run": [
+      "Decision Tree",
+      "Bagging",
+      "Random Forest",
+      "Decision Tree",
+      "Bagging",
+      "Random Forest"
+    ],
+    "evidence": [
+      "outputs/trees/",
+      "outputs/oob_scores.csv",
+      "outputs/estimator_feature_importance/"
+    ]
+  },
+  "stage_5_boosting": {
+    "status": "done",
+    "models_run": [
+      "AdaBoost",
+      "XGBoost",
+      "AdaBoost",
+      "XGBoost"
+    ],
+    "evidence": [
+      "outputs/regression_model_comparison.csv",
+      "outputs/classification_model_comparison.csv"
+    ]
+  },
+  "stage_6_ann": {
+    "status": "done",
+    "models_run": [
+      "ANN - MLP",
+      "ANN - MLP"
+    ],
+    "evidence": [
+      "outputs/regression_model_comparison.csv",
+      "outputs/classification_model_comparison.csv"
+    ]
+  },
+  "stage_7_evaluation": {
+    "status": "done",
+    "evidence": [
+      "outputs/evaluation/",
+      "outputs/model_card.md",
+      "outputs/feature_importance_*.json"
+    ]
+  },
+  "checkpoint_1_submission": {
+    "status": "done",
+    "evidence": [
+      "outputs/submission/submission.csv"
+    ],
+    "rows": 1500
+  },
+  "checkpoint_2_beat_baseline": {
+    "status": "verify_on_public_leaderboard",
+    "local_score": 58.44431960851486,
+    "local_baseline_score": 53.33512134744268,
+    "local_improvement_points": 5.10919826107218
+  },
+  "checkpoint_3_target_score": {
+    "status": "verify_on_public_leaderboard",
+    "target": 57.8,
+    "local_score": 58.44431960851486,
+    "local_holdout_above_target": true
+  },
+  "notes": [
+    "Checkpoint 2 and 3 are only officially awarded by the hackathon's public leaderboard. Local holdout score is a diagnostic, not a substitute."
+  ]
+}

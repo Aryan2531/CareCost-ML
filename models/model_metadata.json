@@ -1,0 +1,28 @@
+{
+  "feature_columns": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region",
+    "city_tier",
+    "occupation",
+    "exercise_days_wk",
+    "alcohol",
+    "chronic_conditions",
+    "policy_type",
+    "deductible_inr",
+    "prior_claims",
+    "income_lakh"
+  ],
+  "regression_target": "annual_claim_k",
+  "classification_target": "hospitalised",
+  "regression_model": "Ridge (log target)",
+  "classification_model": "Logistic Regression",
+  "hospitalised_threshold": 0.41216844840368555,
+  "hospitalised_threshold_policy": "Highest precision threshold with validation recall >= 0.75; fallback to maximum F1.",
+  "training_rows": 4000,
+  "test_rows": 1500,
+  "baseline_only": false
+}

@@ -1,0 +1,1404 @@
+model,feature,coefficient,abs_coefficient
+Elastic Net,smoker_x_obese,37.802483572650495,37.802483572650495
+Elastic Net,age,31.351444367133894,31.351444367133894
+Elastic Net,chronic_conditions,20.94562218666272,20.94562218666272
+Elastic Net,age_band_<=25,14.06584479896284,14.06584479896284
+Elastic Net,smoker_no,-12.647417137328429,12.647417137328429
+Elastic Net,smoker_yes,12.615707290363494,12.615707290363494
+Elastic Net,policy_type_Basic,-12.22180413587225,12.22180413587225
+Elastic Net,bmi_band_obese_II_plus,11.570306212793707,11.570306212793707
+Elastic Net,prior_claims,11.061992892933786,11.061992892933786
+Elastic Net,exercise_days_wk,-10.287894943136546,10.287894943136546
+Elastic Net,bmi_band_overweight,-10.234834348954664,10.234834348954664
+Elastic Net,policy_type_Gold,10.044783944629597,10.044783944629597
+Elastic Net,age_band_36-45,-9.113544584796886,9.113544584796886
+Elastic Net,alcohol_Regular,7.922220609251623,7.922220609251623
+Elastic Net,deductible_inr,-7.348581197104032,7.348581197104032
+Elastic Net,age_band_46-55,-6.483122999851366,6.483122999851366
+Elastic Net,occupation_Manual,6.330892788175911,6.330892788175911
+Elastic Net,alcohol_Never,-5.77889198270385,5.77889198270385
+Elastic Net,multiple_chronic_conditions,5.320773405864859,5.320773405864859
+Elastic Net,occupation_Field,-5.199436102330849,5.199436102330849
+Elastic Net,bmi,4.957900170019295,4.957900170019295
+Elastic Net,bmi_band_normal,-4.598020477249596,4.598020477249596
+Elastic Net,city_tier,-4.412190089639963,4.412190089639963
+Elastic Net,log_prior_claims,-4.382517212406144,4.382517212406144
+Elastic Net,region_North,-4.103620776414068,4.103620776414068
+Elastic Net,region_North-East,3.690699634471285,3.690699634471285
+Elastic Net,bmi_band_obese_I,3.285477542510846,3.285477542510846
+Elastic Net,exercise_band_high,2.2738823324341313,2.2738823324341313
+Elastic Net,exercise_band_low,-1.881094871984363,1.881094871984363
+Elastic Net,exercise_band_moderate,-1.7923948688598266,1.7923948688598266
+Elastic Net,missingindicator_bmi,1.7467561989224798,1.7467561989224798
+Elastic Net,region_East,-1.7034813323798956,1.7034813323798956
+Elastic Net,alcohol_Occasional,-1.6313512579012555,1.6313512579012555
+Elastic Net,sex_F,1.5996067887696657,1.5996067887696657
+Elastic Net,policy_type_Silver,1.5908453208900963,1.5908453208900963
+Elastic Net,sex_M,-1.5646367943037671,1.5646367943037671
+Elastic Net,exercise_band_none,1.4055741906192474,1.4055741906192474
+Elastic Net,occupation_Desk,-0.6056014083622165,0.6056014083622165
+Elastic Net,age_band_56-65,0.5586497844088022,0.5586497844088022
+Elastic Net,region_West,0.4955692725155184,0.4955692725155184
+Elastic Net,age_band_26-35,0.4258085647917957,0.4258085647917957
+Elastic Net,region_South,0.42055153448270666,0.42055153448270666
+Elastic Net,children,-0.19280559099245967,0.19280559099245967
+Elastic Net,income_lakh,-0.1570026600650901,0.1570026600650901
+Elastic Net,region_Central,0.12342636451517576,0.12342636451517576
+Elastic Net,bmi_band_underweight,-0.0,0.0
+Lasso,smoker_x_obese,37.82382693722905,37.82382693722905
+Lasso,age,33.07600627757769,33.07600627757769
+Lasso,smoker_no,-25.373420715752168,25.373420715752168
+Lasso,chronic_conditions,20.99341930089899,20.99341930089899
+Lasso,age_band_<=25,18.495571744889126,18.495571744889126
+Lasso,policy_type_Basic,-13.847723640718897,13.847723640718897
+Lasso,bmi_band_obese_II_plus,13.650787622040204,13.650787622040204
+Lasso,prior_claims,11.53418945202057,11.53418945202057
+Lasso,exercise_days_wk,-10.567043825344825,10.567043825344825
+Lasso,alcohol_Regular,9.618569569180464,9.618569569180464
+Lasso,bmi_band_overweight,-9.504446325049829,9.504446325049829
+Lasso,policy_type_Gold,8.514158803372787,8.514158803372787
+Lasso,deductible_inr,-7.36032373496314,7.36032373496314
+Lasso,age_band_36-45,-7.2153545863601325,7.2153545863601325
+Lasso,occupation_Manual,6.972570541945405,6.972570541945405
+Lasso,age_band_46-55,-5.809788647282957,5.809788647282957
+Lasso,multiple_chronic_conditions,5.273423071132916,5.273423071132916
+Lasso,log_prior_claims,-4.859636904196806,4.859636904196806
+Lasso,bmi,4.649795225951433,4.649795225951433
+Lasso,occupation_Field,-4.610560669492754,4.610560669492754
+Lasso,city_tier,-4.4120573598304,4.4120573598304
+Lasso,bmi_band_obese_I,4.3576545927880845,4.3576545927880845
+Lasso,region_North,-4.325203442416257,4.325203442416257
+Lasso,bmi_band_normal,-4.202996826282651,4.202996826282651
+Lasso,alcohol_Never,-4.1583079006249175,4.1583079006249175
+Lasso,age_band_26-35,3.6399599659098847,3.6399599659098847
+Lasso,exercise_band_high,3.6219255528304455,3.6219255528304455
+Lasso,region_North-East,3.551169231914527,3.551169231914527
+Lasso,sex_F,3.158628792965435,3.158628792965435
+Lasso,exercise_band_none,1.938193072092877,1.938193072092877
+Lasso,region_East,-1.8643729636995443,1.8643729636995443
+Lasso,missingindicator_bmi,1.7925920941958362,1.7925920941958362
+Lasso,exercise_band_low,-1.1518039086459297,1.1518039086459297
+Lasso,exercise_band_moderate,-0.7639270220478986,0.7639270220478986
+Lasso,region_West,0.3220914857302128,0.3220914857302128
+Lasso,region_South,0.27538133365265416,0.27538133365265416
+Lasso,children,-0.20224565020592536,0.20224565020592536
+Lasso,income_lakh,-0.16738486268593003,0.16738486268593003
+Lasso,region_Central,-0.0008784778186697606,0.0008784778186697606
+Lasso,smoker_yes,2.330702952082959e-12,2.330702952082959e-12
+Lasso,sex_M,-0.0,0.0
+Lasso,occupation_Desk,0.0,0.0
+Lasso,alcohol_Occasional,-0.0,0.0
+Lasso,policy_type_Silver,0.0,0.0
+Lasso,age_band_56-65,-0.0,0.0
+Lasso,bmi_band_underweight,0.0,0.0
+Linear Regression,smoker_x_obese,37.82083730613123,37.82083730613123
+Linear Regression,age,33.17217346514657,33.17217346514657
+Linear Regression,chronic_conditions,20.993919323894847,20.993919323894847
+Linear Regression,age_band_<=25,16.81234664245732,16.81234664245732
+Linear Regression,bmi_band_obese_II_plus,12.893078952367151,12.893078952367151
+Linear Regression,smoker_yes,12.692441577147218,12.692441577147218
+Linear Regression,smoker_no,-12.692441577147209,12.692441577147209
+Linear Regression,policy_type_Basic,-12.073164055486831,12.073164055486831
+Linear Regression,prior_claims,11.58089090675774,11.58089090675774
+Linear Regression,exercise_days_wk,-10.590924759991873,10.590924759991873
+Linear Regression,bmi_band_overweight,-10.37525570496924,10.37525570496924
+Linear Regression,policy_type_Gold,10.29702774301875,10.29702774301875
+Linear Regression,age_band_36-45,-9.040245282536809,9.040245282536809
+Linear Regression,alcohol_Regular,7.80223809378564,7.80223809378564
+Linear Regression,age_band_46-55,-7.704189726128763,7.704189726128763
+Linear Regression,deductible_inr,-7.361555923589197,7.361555923589197
+Linear Regression,occupation_Manual,6.1897392486782925,6.1897392486782925
+Linear Regression,alcohol_Never,-5.9815292881872075,5.9815292881872075
+Linear Regression,occupation_Field,-5.401914086926216,5.401914086926216
+Linear Regression,multiple_chronic_conditions,5.273007699930241,5.273007699930241
+Linear Regression,bmi_band_normal,-5.107365614532645,5.107365614532645
+Linear Regression,log_prior_claims,-4.906590937056903,4.906590937056903
+Linear Regression,bmi,4.620836231850272,4.620836231850272
+Linear Regression,city_tier,-4.4127691302679555,4.4127691302679555
+Linear Regression,region_North,-3.9920768434970646,3.9920768434970646
+Linear Regression,region_North-East,3.9048047729809965,3.9048047729809965
+Linear Regression,bmi_band_obese_I,3.5292253165232284,3.5292253165232284
+Linear Regression,exercise_band_high,2.7504338473623364,2.7504338473623364
+Linear Regression,exercise_band_low,-2.0829444751657795,2.0829444751657795
+Linear Regression,age_band_56-65,-1.961637225563348,1.961637225563348
+Linear Regression,age_band_26-35,1.8937255917715534,1.8937255917715534
+Linear Regression,alcohol_Occasional,-1.8207088055984157,1.8207088055984157
+Linear Regression,missingindicator_bmi,1.7983738197161003,1.7983738197161003
+Linear Regression,policy_type_Silver,1.7761363124680918,1.7761363124680918
+Linear Regression,exercise_band_moderate,-1.668595984687707,1.668595984687707
+Linear Regression,sex_M,-1.5812849636909962,1.5812849636909962
+Linear Regression,sex_F,1.581284963690994,1.581284963690994
+Linear Regression,region_East,-1.5301696671984302,1.5301696671984302
+Linear Regression,exercise_band_none,1.001106612491127,1.001106612491127
+Linear Regression,bmi_band_underweight,-0.9396829493885104,0.9396829493885104
+Linear Regression,occupation_Desk,-0.7878251617520716,0.7878251617520716
+Linear Regression,region_West,0.6657067915837775,0.6657067915837775
+Linear Regression,region_South,0.620211945902047,0.620211945902047
+Linear Regression,region_Central,0.3315230002286932,0.3315230002286932
+Linear Regression,children,-0.2040026547096148,0.2040026547096148
+Linear Regression,income_lakh,-0.16895396785248187,0.16895396785248187
+Linear Regression (log target),age,0.33830423945984345,0.33830423945984345
+Linear Regression (log target),chronic_conditions,0.19525172827998935,0.19525172827998935
+Linear Regression (log target),smoker_x_obese,0.18092289039531914,0.18092289039531914
+Linear Regression (log target),bmi_band_obese_II_plus,0.16452512483996345,0.16452512483996345
+Linear Regression (log target),smoker_yes,0.1626404744973819,0.1626404744973819
+Linear Regression (log target),smoker_no,-0.16264047449738184,0.16264047449738184
+Linear Regression (log target),policy_type_Gold,0.15702141645296813,0.15702141645296813
+Linear Regression (log target),policy_type_Basic,-0.1490655515962394,0.1490655515962394
+Linear Regression (log target),bmi_band_overweight,-0.1282726542625718,0.1282726542625718
+Linear Regression (log target),exercise_days_wk,-0.11163281298825056,0.11163281298825056
+Linear Regression (log target),deductible_inr,-0.09487960088513885,0.09487960088513885
+Linear Regression (log target),prior_claims,0.0922033216176988,0.0922033216176988
+Linear Regression (log target),alcohol_Regular,0.09063176929042889,0.09063176929042889
+Linear Regression (log target),bmi,0.07702458401248713,0.07702458401248713
+Linear Regression (log target),bmi_band_normal,-0.07355813175627095,0.07355813175627095
+Linear Regression (log target),occupation_Manual,0.0683400182089802,0.0683400182089802
+Linear Regression (log target),alcohol_Never,-0.05856981400214468,0.05856981400214468
+Linear Regression (log target),city_tier,-0.05350333946057833,0.05350333946057833
+Linear Regression (log target),age_band_26-35,-0.05096936835827288,0.05096936835827288
+Linear Regression (log target),age_band_56-65,0.04827503616496483,0.04827503616496483
+Linear Regression (log target),bmi_band_underweight,0.04777637616378403,0.04777637616378403
+Linear Regression (log target),occupation_Field,-0.043746514126623594,0.043746514126623594
+Linear Regression (log target),age_band_46-55,0.043066266975331904,0.043066266975331904
+Linear Regression (log target),age_band_<=25,-0.04249203121862902,0.04249203121862902
+Linear Regression (log target),log_prior_claims,-0.03466198327794267,0.03466198327794267
+Linear Regression (log target),alcohol_Occasional,-0.03206195528828401,0.03206195528828401
+Linear Regression (log target),region_East,-0.029024127893716,0.029024127893716
+Linear Regression (log target),region_North-East,0.027559752737667993,0.027559752737667993
+Linear Regression (log target),exercise_band_high,0.02689158306034153,0.02689158306034153
+Linear Regression (log target),occupation_Desk,-0.024593504082356502,0.024593504082356502
+Linear Regression (log target),region_Central,0.02265899838051263,0.02265899838051263
+Linear Regression (log target),exercise_band_none,-0.018128356196607055,0.018128356196607055
+Linear Regression (log target),region_North,-0.017446280019233373,0.017446280019233373
+Linear Regression (log target),missingindicator_bmi,0.015009035632082786,0.015009035632082786
+Linear Regression (log target),exercise_band_low,-0.013571679910439477,0.013571679910439477
+Linear Regression (log target),bmi_band_obese_I,-0.010470714984904848,0.010470714984904848
+Linear Regression (log target),region_South,-0.009176569597855878,0.009176569597855878
+Linear Regression (log target),policy_type_Silver,-0.007955864856728665,0.007955864856728665
+Linear Regression (log target),region_West,0.0054282263926248575,0.0054282263926248575
+Linear Regression (log target),income_lakh,-0.004823751051571705,0.004823751051571705
+Linear Regression (log target),exercise_band_moderate,0.004808453046704907,0.004808453046704907
+Linear Regression (log target),children,0.004322903703279585,0.004322903703279585
+Linear Regression (log target),sex_M,-0.003792392634300254,0.003792392634300254
+Linear Regression (log target),sex_F,0.003792392634300195,0.003792392634300195
+Linear Regression (log target),multiple_chronic_conditions,0.00224981615502785,0.00224981615502785
+Linear Regression (log target),age_band_36-45,0.002120096436605024,0.002120096436605024
+Polynomial Ridge (degree 2),prior_claims exercise_band_none,-25.364280644859235,25.364280644859235
+Polynomial Ridge (degree 2),prior_claims age_band_46-55,22.394085881852742,22.394085881852742
+Polynomial Ridge (degree 2),age smoker_x_obese,22.119318041688167,22.119318041688167
+Polynomial Ridge (degree 2),smoker_x_obese bmi_band_overweight,-21.63539751487686,21.63539751487686
+Polynomial Ridge (degree 2),prior_claims exercise_band_low,18.91448156199621,18.91448156199621
+Polynomial Ridge (degree 2),smoker_x_obese age_band_<=25,18.503017832464764,18.503017832464764
+Polynomial Ridge (degree 2),log_prior_claims exercise_band_low,-17.024794515574868,17.024794515574868
+Polynomial Ridge (degree 2),region_East exercise_band_none,15.981705378299088,15.981705378299088
+Polynomial Ridge (degree 2),prior_claims region_South,-15.916033029979582,15.916033029979582
+Polynomial Ridge (degree 2),multiple_chronic_conditions exercise_band_none,15.852092787497517,15.852092787497517
+Polynomial Ridge (degree 2),smoker_x_obese bmi_band_obese_I,15.050240233306798,15.050240233306798
+Polynomial Ridge (degree 2),policy_type_Silver bmi_band_obese_II_plus,-14.80963635731276,14.80963635731276
+Polynomial Ridge (degree 2),policy_type_Gold bmi_band_obese_II_plus,14.632127825334218,14.632127825334218
+Polynomial Ridge (degree 2),region_West exercise_band_none,-14.597263630198118,14.597263630198118
+Polynomial Ridge (degree 2),prior_claims policy_type_Gold,14.446792394320774,14.446792394320774
+Polynomial Ridge (degree 2),missingindicator_bmi region_North-East,13.862806711777155,13.862806711777155
+Polynomial Ridge (degree 2),bmi_band_normal exercise_band_low,-13.417804724564911,13.417804724564911
+Polynomial Ridge (degree 2),multiple_chronic_conditions exercise_band_high,-13.391592270896007,13.391592270896007
+Polynomial Ridge (degree 2),smoker_x_obese age_band_56-65,-13.095247101907244,13.095247101907244
+Polynomial Ridge (degree 2),city_tier bmi_band_obese_II_plus,13.094333402464969,13.094333402464969
+Polynomial Ridge (degree 2),region_East exercise_band_low,-13.07271542642176,13.07271542642176
+Polynomial Ridge (degree 2),log_prior_claims policy_type_Gold,-12.887142971880563,12.887142971880563
+Polynomial Ridge (degree 2),log_prior_claims region_South,12.619630557369517,12.619630557369517
+Polynomial Ridge (degree 2),smoker_x_obese region_East,12.57984622175108,12.57984622175108
+Polynomial Ridge (degree 2),log_prior_claims age_band_46-55,-12.29949798932892,12.29949798932892
+Polynomial Ridge (degree 2),occupation_Field age_band_56-65,-12.211272883059776,12.211272883059776
+Polynomial Ridge (degree 2),sex_F exercise_band_high,12.052504200768219,12.052504200768219
+Polynomial Ridge (degree 2),prior_claims age_band_36-45,-11.798858472045888,11.798858472045888
+Polynomial Ridge (degree 2),missingindicator_bmi age_band_<=25,-11.567140165584282,11.567140165584282
+Polynomial Ridge (degree 2),missingindicator_bmi age_band_56-65,11.55213580840955,11.55213580840955
+Polynomial Ridge (degree 2),age age_band_56-65,11.37917924675692,11.37917924675692
+Polynomial Ridge (degree 2),sex_M exercise_band_high,-11.358732144896415,11.358732144896415
+Polynomial Ridge (degree 2),age_band_56-65 exercise_band_none,10.722036693557376,10.722036693557376
+Polynomial Ridge (degree 2),age log_prior_claims,-10.638638866957805,10.638638866957805
+Polynomial Ridge (degree 2),prior_claims policy_type_Basic,-10.37761543874049,10.37761543874049
+Polynomial Ridge (degree 2),log_prior_claims smoker_no,-10.331482693564771,10.331482693564771
+Polynomial Ridge (degree 2),chronic_conditions bmi_band_obese_II_plus,-10.29255750376804,10.29255750376804
+Polynomial Ridge (degree 2),region_West age_band_<=25,-10.209341701167734,10.209341701167734
+Polynomial Ridge (degree 2),age prior_claims,10.183619994815391,10.183619994815391
+Polynomial Ridge (degree 2),prior_claims smoker_no,10.116688347686196,10.116688347686196
+Polynomial Ridge (degree 2),smoker_x_obese age_band_36-45,-10.105471346320849,10.105471346320849
+Polynomial Ridge (degree 2),region_East bmi_band_obese_II_plus,-10.104605753672564,10.104605753672564
+Polynomial Ridge (degree 2),log_prior_claims bmi_band_obese_II_plus,-9.887051713528031,9.887051713528031
+Polynomial Ridge (degree 2),log_prior_claims smoker_yes,9.861441173969375,9.861441173969375
+Polynomial Ridge (degree 2),bmi prior_claims,9.674094787318898,9.674094787318898
+Polynomial Ridge (degree 2),prior_claims smoker_yes,-9.55537223489281,9.55537223489281
+Polynomial Ridge (degree 2),log_prior_claims occupation_Field,-9.52835757081886,9.52835757081886
+Polynomial Ridge (degree 2),multiple_chronic_conditions region_East,9.464330337699757,9.464330337699757
+Polynomial Ridge (degree 2),bmi smoker_x_obese,9.461203193097113,9.461203193097113
+Polynomial Ridge (degree 2),alcohol_Occasional bmi_band_underweight,9.399448213180579,9.399448213180579
+Polynomial Ridge (degree 2),exercise_days_wk bmi_band_obese_II_plus,9.386169351221332,9.386169351221332
+Polynomial Ridge (degree 2),prior_claims region_North,9.166386941236691,9.166386941236691
+Polynomial Ridge (degree 2),smoker_x_obese exercise_band_high,-9.1399804557241,9.1399804557241
+Polynomial Ridge (degree 2),age age_band_36-45,-9.0862295579451,9.0862295579451
+Polynomial Ridge (degree 2),bmi_band_underweight exercise_band_high,-8.99383075296384,8.99383075296384
+Polynomial Ridge (degree 2),alcohol_Occasional age_band_<=25,-8.976209691736075,8.976209691736075
+Polynomial Ridge (degree 2),exercise_days_wk sex_F,-8.846036102518147,8.846036102518147
+Polynomial Ridge (degree 2),prior_claims alcohol_Never,-8.665041536103404,8.665041536103404
+Polynomial Ridge (degree 2),region_North-East age_band_46-55,-8.655910287088066,8.655910287088066
+Polynomial Ridge (degree 2),log_prior_claims exercise_band_none,8.654910954889214,8.654910954889214
+Polynomial Ridge (degree 2),alcohol_Never bmi_band_underweight,-8.619983169854983,8.619983169854983
+Polynomial Ridge (degree 2),prior_claims exercise_band_high,8.414621391978367,8.414621391978367
+Polynomial Ridge (degree 2),bmi_band_obese_I exercise_band_none,-8.396221489407766,8.396221489407766
+Polynomial Ridge (degree 2),bmi_band_obese_I exercise_band_low,8.36984082118834,8.36984082118834
+Polynomial Ridge (degree 2),alcohol_Occasional age_band_46-55,8.341650388639865,8.341650388639865
+Polynomial Ridge (degree 2),log_prior_claims occupation_Manual,8.293044288308668,8.293044288308668
+Polynomial Ridge (degree 2),age region_South,8.266414194420271,8.266414194420271
+Polynomial Ridge (degree 2),prior_claims occupation_Field,8.187233565715355,8.187233565715355
+Polynomial Ridge (degree 2),exercise_days_wk bmi_band_normal,-8.059968163274496,8.059968163274496
+Polynomial Ridge (degree 2),income_lakh bmi_band_obese_II_plus,-8.035056761753479,8.035056761753479
+Polynomial Ridge (degree 2),city_tier bmi_band_underweight,-7.990173170027275,7.990173170027275
+Polynomial Ridge (degree 2),prior_claims occupation_Manual,-7.934699642186128,7.934699642186128
+Polynomial Ridge (degree 2),multiple_chronic_conditions bmi_band_obese_II_plus,-7.892962124671389,7.892962124671389
+Polynomial Ridge (degree 2),prior_claims multiple_chronic_conditions,-7.843607012731769,7.843607012731769
+Polynomial Ridge (degree 2),region_West exercise_band_high,7.825547805312148,7.825547805312148
+Polynomial Ridge (degree 2),region_West age_band_46-55,7.816591852727673,7.816591852727673
+Polynomial Ridge (degree 2),region_South bmi_band_obese_II_plus,7.762013575276107,7.762013575276107
+Polynomial Ridge (degree 2),smoker_yes alcohol_Regular,7.712093985641752,7.712093985641752
+Polynomial Ridge (degree 2),log_prior_claims age_band_36-45,7.690427090070313,7.690427090070313
+Polynomial Ridge (degree 2),policy_type_Basic age_band_46-55,7.685055374519418,7.685055374519418
+Polynomial Ridge (degree 2),bmi bmi_band_obese_I,7.680559940578501,7.680559940578501
+Polynomial Ridge (degree 2),age,7.659232894271491,7.659232894271491
+Polynomial Ridge (degree 2),region_South bmi_band_obese_I,-7.619847529497953,7.619847529497953
+Polynomial Ridge (degree 2),region_South age_band_46-55,-7.50087727241945,7.50087727241945
+Polynomial Ridge (degree 2),age_band_46-55 exercise_band_none,-7.486057136988676,7.486057136988676
+Polynomial Ridge (degree 2),prior_claims alcohol_Occasional,7.435361965599205,7.435361965599205
+Polynomial Ridge (degree 2),region_North bmi_band_obese_I,7.428363325232465,7.428363325232465
+Polynomial Ridge (degree 2),log_prior_claims policy_type_Basic,7.378935359582927,7.378935359582927
+Polynomial Ridge (degree 2),log_prior_claims region_North,-7.371065390729325,7.371065390729325
+Polynomial Ridge (degree 2),alcohol_Never age_band_56-65,-7.3534225543635685,7.3534225543635685
+Polynomial Ridge (degree 2),alcohol_Never age_band_<=25,7.319891726654282,7.319891726654282
+Polynomial Ridge (degree 2),policy_type_Gold exercise_band_high,7.252122147917392,7.252122147917392
+Polynomial Ridge (degree 2),age bmi_band_obese_II_plus,7.231929040129921,7.231929040129921
+Polynomial Ridge (degree 2),sex_F exercise_band_none,-7.185147201088943,7.185147201088943
+Polynomial Ridge (degree 2),occupation_Manual alcohol_Regular,7.172486579704571,7.172486579704571
+Polynomial Ridge (degree 2),alcohol_Occasional bmi_band_obese_I,-7.156061524350012,7.156061524350012
+Polynomial Ridge (degree 2),age age_band_<=25,7.151400908444047,7.151400908444047
+Polynomial Ridge (degree 2),occupation_Manual age_band_46-55,-7.143536165701744,7.143536165701744
+Polynomial Ridge (degree 2),occupation_Desk age_band_46-55,7.078133687666904,7.078133687666904
+Polynomial Ridge (degree 2),smoker_x_obese age_band_26-35,7.0353675622592275,7.0353675622592275
+Polynomial Ridge (degree 2),age sex_F,7.022181152987852,7.022181152987852
+Polynomial Ridge (degree 2),city_tier prior_claims,6.995148008598298,6.995148008598298
+Polynomial Ridge (degree 2),smoker_x_obese region_Central,-6.990117246796374,6.990117246796374
+Polynomial Ridge (degree 2),chronic_conditions smoker_x_obese,6.957040501904019,6.957040501904019
+Polynomial Ridge (degree 2),region_North age_band_56-65,-6.931463167175011,6.931463167175011
+Polynomial Ridge (degree 2),sex_M exercise_band_none,6.911231982109308,6.911231982109308
+Polynomial Ridge (degree 2),smoker_x_obese bmi_band_obese_II_plus,6.908179243420924,6.908179243420924
+Polynomial Ridge (degree 2),prior_claims region_East,-6.856472557230688,6.856472557230688
+Polynomial Ridge (degree 2),city_tier log_prior_claims,-6.811363919384484,6.811363919384484
+Polynomial Ridge (degree 2),smoker_x_obese exercise_band_none,6.747960689578167,6.747960689578167
+Polynomial Ridge (degree 2),occupation_Field exercise_band_none,-6.726188020618275,6.726188020618275
+Polynomial Ridge (degree 2),region_East alcohol_Regular,-6.685161556811105,6.685161556811105
+Polynomial Ridge (degree 2),region_West bmi_band_obese_II_plus,6.663937710577286,6.663937710577286
+Polynomial Ridge (degree 2),region_South age_band_<=25,6.663109795462291,6.663109795462291
+Polynomial Ridge (degree 2),missingindicator_bmi age_band_26-35,-6.642253427114766,6.642253427114766
+Polynomial Ridge (degree 2),children bmi_band_obese_II_plus,6.591388865777264,6.591388865777264
+Polynomial Ridge (degree 2),region_North-East age_band_36-45,6.571777014192544,6.571777014192544
+Polynomial Ridge (degree 2),prior_claims age_band_<=25,-6.5491629211552675,6.5491629211552675
+Polynomial Ridge (degree 2),multiple_chronic_conditions bmi_band_underweight,6.521411927059768,6.521411927059768
+Polynomial Ridge (degree 2),occupation_Manual age_band_56-65,6.454426005087957,6.454426005087957
+Polynomial Ridge (degree 2),age policy_type_Gold,6.453013499651794,6.453013499651794
+Polynomial Ridge (degree 2),alcohol_Occasional bmi_band_overweight,-6.390761347239459,6.390761347239459
+Polynomial Ridge (degree 2),region_East exercise_band_moderate,-6.376292175548084,6.376292175548084
+Polynomial Ridge (degree 2),age missingindicator_bmi,-6.360117160038352,6.360117160038352
+Polynomial Ridge (degree 2),sex_F bmi_band_obese_II_plus,6.3425706335908645,6.3425706335908645
+Polynomial Ridge (degree 2),bmi_band_underweight exercise_band_none,6.315721152174589,6.315721152174589
+Polynomial Ridge (degree 2),age policy_type_Silver,6.24566397826941,6.24566397826941
+Polynomial Ridge (degree 2),multiple_chronic_conditions region_Central,-6.236310110661737,6.236310110661737
+Polynomial Ridge (degree 2),log_prior_claims multiple_chronic_conditions,6.2229859140604145,6.2229859140604145
+Polynomial Ridge (degree 2),smoker_x_obese policy_type_Basic,-6.221515107852465,6.221515107852465
+Polynomial Ridge (degree 2),occupation_Desk exercise_band_none,6.18711831965393,6.18711831965393
+Polynomial Ridge (degree 2),smoker_no exercise_band_none,-6.150004940490525,6.150004940490525
+Polynomial Ridge (degree 2),occupation_Field exercise_band_low,6.097969498960147,6.097969498960147
+Polynomial Ridge (degree 2),exercise_days_wk region_West,-6.078362794133381,6.078362794133381
+Polynomial Ridge (degree 2),exercise_days_wk sex_M,6.044920346186231,6.044920346186231
+Polynomial Ridge (degree 2),occupation_Manual exercise_band_low,-6.000378414589055,6.000378414589055
+Polynomial Ridge (degree 2),city_tier age_band_<=25,-5.949774569625029,5.949774569625029
+Polynomial Ridge (degree 2),log_prior_claims^2,5.918351982550713,5.918351982550713
+Polynomial Ridge (degree 2),exercise_days_wk bmi_band_underweight,-5.886775377074186,5.886775377074186
+Polynomial Ridge (degree 2),policy_type_Silver bmi_band_obese_I,5.886608322533517,5.886608322533517
+Polynomial Ridge (degree 2),bmi alcohol_Occasional,5.877671740471589,5.877671740471589
+Polynomial Ridge (degree 2),smoker_yes exercise_band_none,5.876089721510214,5.876089721510214
+Polynomial Ridge (degree 2),policy_type_Basic age_band_<=25,-5.831631764606869,5.831631764606869
+Polynomial Ridge (degree 2),deductible_inr bmi_band_obese_I,5.826485334779617,5.826485334779617
+Polynomial Ridge (degree 2),age smoker_yes,5.8227176593832395,5.8227176593832395
+Polynomial Ridge (degree 2),log_prior_claims age_band_56-65,5.821998532487683,5.821998532487683
+Polynomial Ridge (degree 2),occupation_Manual alcohol_Never,-5.820340907103809,5.820340907103809
+Polynomial Ridge (degree 2),bmi_band_normal exercise_band_moderate,5.77512331458014,5.77512331458014
+Polynomial Ridge (degree 2),age^2,5.737963426545182,5.737963426545182
+Polynomial Ridge (degree 2),region_North-East policy_type_Basic,-5.7150421636475475,5.7150421636475475
+Polynomial Ridge (degree 2),occupation_Desk age_band_<=25,-5.663043556870957,5.663043556870957
+Polynomial Ridge (degree 2),region_North-East policy_type_Gold,5.62606251050643,5.62606251050643
+Polynomial Ridge (degree 2),prior_claims^2,-5.623037438449952,5.623037438449952
+Polynomial Ridge (degree 2),policy_type_Gold exercise_band_none,-5.601362773275475,5.601362773275475
+Polynomial Ridge (degree 2),age alcohol_Never,5.598658819073104,5.598658819073104
+Polynomial Ridge (degree 2),log_prior_claims region_Central,-5.5624524132306545,5.5624524132306545
+Polynomial Ridge (degree 2),log_prior_claims bmi_band_obese_I,5.561641920857768,5.561641920857768
+Polynomial Ridge (degree 2),income_lakh log_prior_claims,-5.5562991131469985,5.5562991131469985
+Polynomial Ridge (degree 2),policy_type_Silver age_band_46-55,-5.553953663740294,5.553953663740294
+Polynomial Ridge (degree 2),bmi log_prior_claims,-5.54033197266267,5.54033197266267
+Polynomial Ridge (degree 2),chronic_conditions smoker_yes,5.485182200729784,5.485182200729784
+Polynomial Ridge (degree 2),policy_type_Gold bmi_band_underweight,-5.46188461725169,5.46188461725169
+Polynomial Ridge (degree 2),region_East alcohol_Never,5.460895391839303,5.460895391839303
+Polynomial Ridge (degree 2),occupation_Desk bmi_band_obese_II_plus,5.45244342843467,5.45244342843467
+Polynomial Ridge (degree 2),region_East age_band_36-45,-5.433410161998933,5.433410161998933
+Polynomial Ridge (degree 2),smoker_no alcohol_Regular,-5.429095273226173,5.429095273226173
+Polynomial Ridge (degree 2),prior_claims region_Central,5.356325140156231,5.356325140156231
+Polynomial Ridge (degree 2),children age_band_56-65,5.33531408624449,5.33531408624449
+Polynomial Ridge (degree 2),deductible_inr exercise_band_high,5.331159238555325,5.331159238555325
+Polynomial Ridge (degree 2),policy_type_Gold exercise_band_moderate,5.301092551290822,5.301092551290822
+Polynomial Ridge (degree 2),policy_type_Basic bmi_band_obese_I,-5.297318492027892,5.297318492027892
+Polynomial Ridge (degree 2),exercise_days_wk multiple_chronic_conditions,5.294380464014571,5.294380464014571
+Polynomial Ridge (degree 2),deductible_inr exercise_band_none,-5.284210551240919,5.284210551240919
+Polynomial Ridge (degree 2),age_band_<=25 bmi_band_obese_II_plus,-5.248419890835472,5.248419890835472
+Polynomial Ridge (degree 2),occupation_Field age_band_<=25,5.240477483309568,5.240477483309568
+Polynomial Ridge (degree 2),age age_band_46-55,-5.21529197863069,5.21529197863069
+Polynomial Ridge (degree 2),region_North age_band_<=25,5.204547594606936,5.204547594606936
+Polynomial Ridge (degree 2),age occupation_Manual,5.195076488074626,5.195076488074626
+Polynomial Ridge (degree 2),chronic_conditions exercise_band_moderate,-5.18006206792074,5.18006206792074
+Polynomial Ridge (degree 2),prior_claims region_West,5.151936049432271,5.151936049432271
+Polynomial Ridge (degree 2),deductible_inr smoker_yes,-5.130789077486762,5.130789077486762
+Polynomial Ridge (degree 2),policy_type_Silver age_band_<=25,5.117449605031995,5.117449605031995
+Polynomial Ridge (degree 2),missingindicator_bmi region_West,-5.116262218773794,5.116262218773794
+Polynomial Ridge (degree 2),smoker_x_obese region_West,-5.0854228001390425,5.0854228001390425
+Polynomial Ridge (degree 2),chronic_conditions exercise_band_none,5.068148249928105,5.068148249928105
+Polynomial Ridge (degree 2),chronic_conditions bmi_band_obese_I,5.063888998302515,5.063888998302515
+Polynomial Ridge (degree 2),age_band_56-65 exercise_band_low,-5.054250831172673,5.054250831172673
+Polynomial Ridge (degree 2),alcohol_Regular policy_type_Gold,5.0472147917227375,5.0472147917227375
+Polynomial Ridge (degree 2),chronic_conditions prior_claims,5.047046450963375,5.047046450963375
+Polynomial Ridge (degree 2),age policy_type_Basic,-5.0394445836616395,5.0394445836616395
+Polynomial Ridge (degree 2),log_prior_claims policy_type_Silver,5.0381660927116,5.0381660927116
+Polynomial Ridge (degree 2),deductible_inr log_prior_claims,-5.022011028034551,5.022011028034551
+Polynomial Ridge (degree 2),region_East occupation_Desk,5.0015759885577555,5.0015759885577555
+Polynomial Ridge (degree 2),policy_type_Basic exercise_band_high,-4.991037058230182,4.991037058230182
+Polynomial Ridge (degree 2),bmi exercise_band_none,4.960315060733544,4.960315060733544
+Polynomial Ridge (degree 2),deductible_inr alcohol_Regular,-4.952859752851196,4.952859752851196
+Polynomial Ridge (degree 2),multiple_chronic_conditions age_band_<=25,4.951294483258923,4.951294483258923
+Polynomial Ridge (degree 2),age_band_26-35 bmi_band_obese_I,-4.9288571320720385,4.9288571320720385
+Polynomial Ridge (degree 2),age_band_46-55 exercise_band_high,4.870355721693502,4.870355721693502
+Polynomial Ridge (degree 2),exercise_days_wk prior_claims,-4.856657374679785,4.856657374679785
+Polynomial Ridge (degree 2),region_North-East occupation_Manual,4.85010078069669,4.85010078069669
+Polynomial Ridge (degree 2),occupation_Desk bmi_band_normal,-4.837609585297491,4.837609585297491
+Polynomial Ridge (degree 2),city_tier smoker_x_obese,-4.833752421382763,4.833752421382763
+Polynomial Ridge (degree 2),smoker_no policy_type_Basic,-4.820280267309141,4.820280267309141
+Polynomial Ridge (degree 2),occupation_Manual exercise_band_high,4.815736514113124,4.815736514113124
+Polynomial Ridge (degree 2),bmi_band_underweight exercise_band_moderate,4.7918325819025025,4.7918325819025025
+Polynomial Ridge (degree 2),chronic_conditions occupation_Manual,4.791782845038677,4.791782845038677
+Polynomial Ridge (degree 2),city_tier alcohol_Regular,-4.783762422496609,4.783762422496609
+Polynomial Ridge (degree 2),region_North bmi_band_normal,-4.77652224521869,4.77652224521869
+Polynomial Ridge (degree 2),region_West alcohol_Never,-4.763521514579291,4.763521514579291
+Polynomial Ridge (degree 2),multiple_chronic_conditions occupation_Manual,-4.7577265813498375,4.7577265813498375
+Polynomial Ridge (degree 2),deductible_inr bmi_band_obese_II_plus,-4.7509957918920716,4.7509957918920716
+Polynomial Ridge (degree 2),missingindicator_bmi smoker_yes,4.735198038194255,4.735198038194255
+Polynomial Ridge (degree 2),policy_type_Gold bmi_band_overweight,-4.727418342966127,4.727418342966127
+Polynomial Ridge (degree 2),log_prior_claims exercise_band_moderate,4.707745752031072,4.707745752031072
+Polynomial Ridge (degree 2),region_East age_band_46-55,4.668523501066483,4.668523501066483
+Polynomial Ridge (degree 2),region_North age_band_26-35,-4.644281949520835,4.644281949520835
+Polynomial Ridge (degree 2),smoker_x_obese region_South,-4.6408431995926485,4.6408431995926485
+Polynomial Ridge (degree 2),occupation_Manual bmi_band_obese_II_plus,-4.62556773407681,4.62556773407681
+Polynomial Ridge (degree 2),policy_type_Silver bmi_band_underweight,4.620528023900092,4.620528023900092
+Polynomial Ridge (degree 2),age_band_<=25 bmi_band_normal,4.613165007111535,4.613165007111535
+Polynomial Ridge (degree 2),smoker_x_obese multiple_chronic_conditions,4.598703178858836,4.598703178858836
+Polynomial Ridge (degree 2),chronic_conditions,4.58371761255807,4.58371761255807
+Polynomial Ridge (degree 2),log_prior_claims region_North-East,-4.561143789582272,4.561143789582272
+Polynomial Ridge (degree 2),city_tier^2,4.5438242881391995,4.5438242881391995
+Polynomial Ridge (degree 2),multiple_chronic_conditions bmi_band_obese_I,-4.540443587311482,4.540443587311482
+Polynomial Ridge (degree 2),age_band_<=25 bmi_band_obese_I,4.532119292317517,4.532119292317517
+Polynomial Ridge (degree 2),log_prior_claims region_East,4.53048380853082,4.53048380853082
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus exercise_band_low,4.525293573780673,4.525293573780673
+Polynomial Ridge (degree 2),chronic_conditions multiple_chronic_conditions,4.5207706752713905,4.5207706752713905
+Polynomial Ridge (degree 2),log_prior_claims alcohol_Never,4.49372771908676,4.49372771908676
+Polynomial Ridge (degree 2),missingindicator_bmi smoker_no,-4.467338801175458,4.467338801175458
+Polynomial Ridge (degree 2),region_South exercise_band_low,4.463387334365069,4.463387334365069
+Polynomial Ridge (degree 2),chronic_conditions policy_type_Silver,4.458801974184446,4.458801974184446
+Polynomial Ridge (degree 2),alcohol_Regular exercise_band_low,-4.451449973838541,4.451449973838541
+Polynomial Ridge (degree 2),chronic_conditions age_band_<=25,4.44608837868783,4.44608837868783
+Polynomial Ridge (degree 2),region_Central exercise_band_high,-4.419291136881204,4.419291136881204
+Polynomial Ridge (degree 2),region_Central exercise_band_none,4.419002009356467,4.419002009356467
+Polynomial Ridge (degree 2),region_North-East occupation_Desk,-4.409227251359054,4.409227251359054
+Polynomial Ridge (degree 2),age_band_46-55 bmi_band_obese_I,4.394718068734526,4.394718068734526
+Polynomial Ridge (degree 2),exercise_days_wk region_South,4.388944791559644,4.388944791559644
+Polynomial Ridge (degree 2),age alcohol_Regular,4.388867116912179,4.388867116912179
+Polynomial Ridge (degree 2),alcohol_Never bmi_band_overweight,4.3482486112952685,4.3482486112952685
+Polynomial Ridge (degree 2),income_lakh age_band_46-55,-4.306515723858271,4.306515723858271
+Polynomial Ridge (degree 2),policy_type_Gold exercise_band_low,-4.282740837924525,4.282740837924525
+Polynomial Ridge (degree 2),age_band_26-35 exercise_band_none,-4.26149692752414,4.26149692752414
+Polynomial Ridge (degree 2),missingindicator_bmi age_band_36-45,4.252230859430218,4.252230859430218
+Polynomial Ridge (degree 2),income_lakh exercise_band_none,4.241519340066576,4.241519340066576
+Polynomial Ridge (degree 2),deductible_inr sex_M,-4.235741278068118,4.235741278068118
+Polynomial Ridge (degree 2),exercise_days_wk age_band_46-55,-4.219241910114189,4.219241910114189
+Polynomial Ridge (degree 2),sex_F policy_type_Basic,-4.212650938308307,4.212650938308307
+Polynomial Ridge (degree 2),occupation_Desk age_band_56-65,4.207062908993194,4.207062908993194
+Polynomial Ridge (degree 2),exercise_days_wk region_East,-4.1742774758363925,4.1742774758363925
+Polynomial Ridge (degree 2),bmi_band_overweight exercise_band_moderate,-4.168699008856287,4.168699008856287
+Polynomial Ridge (degree 2),region_West bmi_band_overweight,-4.16434937271604,4.16434937271604
+Polynomial Ridge (degree 2),exercise_days_wk occupation_Manual,-4.1617554947801585,4.1617554947801585
+Polynomial Ridge (degree 2),bmi_band_normal exercise_band_high,4.148525769373914,4.148525769373914
+Polynomial Ridge (degree 2),multiple_chronic_conditions exercise_band_moderate,-4.1386334272085765,4.1386334272085765
+Polynomial Ridge (degree 2),smoker_x_obese alcohol_Occasional,-4.1373322142431315,4.1373322142431315
+Polynomial Ridge (degree 2),occupation_Manual bmi_band_normal,4.122232387094092,4.122232387094092
+Polynomial Ridge (degree 2),multiple_chronic_conditions occupation_Field,4.11192143654099,4.11192143654099
+Polynomial Ridge (degree 2),region_East bmi_band_normal,4.1062061515754635,4.1062061515754635
+Polynomial Ridge (degree 2),region_North exercise_band_none,-4.080698567464405,4.080698567464405
+Polynomial Ridge (degree 2),multiple_chronic_conditions age_band_56-65,-4.079012161972969,4.079012161972969
+Polynomial Ridge (degree 2),prior_claims log_prior_claims,4.0745735417817786,4.0745735417817786
+Polynomial Ridge (degree 2),alcohol_Never age_band_46-55,-4.060628318251277,4.060628318251277
+Polynomial Ridge (degree 2),sex_F age_band_<=25,4.057013001038377,4.057013001038377
+Polynomial Ridge (degree 2),income_lakh exercise_band_high,-4.053508261336063,4.053508261336063
+Polynomial Ridge (degree 2),children region_East,4.038175650535802,4.038175650535802
+Polynomial Ridge (degree 2),exercise_days_wk policy_type_Gold,-4.035025720760325,4.035025720760325
+Polynomial Ridge (degree 2),smoker_yes age_band_46-55,4.026163188904628,4.026163188904628
+Polynomial Ridge (degree 2),bmi exercise_band_low,-4.013657501383406,4.013657501383406
+Polynomial Ridge (degree 2),chronic_conditions bmi_band_underweight,4.0066140718470145,4.0066140718470145
+Polynomial Ridge (degree 2),region_West exercise_band_moderate,3.985038211194514,3.985038211194514
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus exercise_band_moderate,-3.9806498881453956,3.9806498881453956
+Polynomial Ridge (degree 2),region_North exercise_band_low,3.976976514755905,3.976976514755905
+Polynomial Ridge (degree 2),log_prior_claims alcohol_Occasional,-3.974656547886853,3.974656547886853
+Polynomial Ridge (degree 2),income_lakh bmi_band_normal,3.960266053991578,3.960266053991578
+Polynomial Ridge (degree 2),age exercise_band_moderate,3.9583913083482027,3.9583913083482027
+Polynomial Ridge (degree 2),region_Central alcohol_Regular,3.951181428887656,3.951181428887656
+Polynomial Ridge (degree 2),chronic_conditions bmi_band_normal,3.9505440987667737,3.9505440987667737
+Polynomial Ridge (degree 2),prior_claims income_lakh,3.950191044197747,3.950191044197747
+Polynomial Ridge (degree 2),age_band_56-65 exercise_band_high,-3.948039651309017,3.948039651309017
+Polynomial Ridge (degree 2),chronic_conditions region_North-East,3.9374355885804313,3.9374355885804313
+Polynomial Ridge (degree 2),region_East policy_type_Basic,3.9346669473296605,3.9346669473296605
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus exercise_band_high,3.9218326888734034,3.9218326888734034
+Polynomial Ridge (degree 2),alcohol_Never bmi_band_obese_I,3.9201261262945017,3.9201261262945017
+Polynomial Ridge (degree 2),missingindicator_bmi region_East,-3.910585697816026,3.910585697816026
+Polynomial Ridge (degree 2),city_tier chronic_conditions,-3.9104157009378917,3.9104157009378917
+Polynomial Ridge (degree 2),log_prior_claims bmi_band_underweight,3.91038081808049,3.91038081808049
+Polynomial Ridge (degree 2),age_band_26-35 exercise_band_low,3.902395572334733,3.902395572334733
+Polynomial Ridge (degree 2),age bmi,3.8889190244383385,3.8889190244383385
+Polynomial Ridge (degree 2),prior_claims age_band_56-65,-3.860343095050078,3.860343095050078
+Polynomial Ridge (degree 2),deductible_inr prior_claims,3.8395230365577806,3.8395230365577806
+Polynomial Ridge (degree 2),multiple_chronic_conditions age_band_46-55,3.8356293612131713,3.8356293612131713
+Polynomial Ridge (degree 2),region_North-East age_band_56-65,3.8208546091282694,3.8208546091282694
+Polynomial Ridge (degree 2),exercise_days_wk deductible_inr,-3.798076868669925,3.798076868669925
+Polynomial Ridge (degree 2),age occupation_Field,3.792658350779007,3.792658350779007
+Polynomial Ridge (degree 2),age chronic_conditions,3.7827986543684933,3.7827986543684933
+Polynomial Ridge (degree 2),multiple_chronic_conditions bmi_band_overweight,3.762068132769718,3.762068132769718
+Polynomial Ridge (degree 2),smoker_x_obese exercise_band_low,3.756897533300841,3.756897533300841
+Polynomial Ridge (degree 2),income_lakh region_Central,-3.7488908287283307,3.7488908287283307
+Polynomial Ridge (degree 2),bmi bmi_band_obese_II_plus,-3.7410520090240733,3.7410520090240733
+Polynomial Ridge (degree 2),smoker_no bmi_band_obese_I,-3.73668284047523,3.73668284047523
+Polynomial Ridge (degree 2),sex_M age_band_46-55,3.722418528533022,3.722418528533022
+Polynomial Ridge (degree 2),alcohol_Occasional bmi_band_obese_II_plus,3.718556379631588,3.718556379631588
+Polynomial Ridge (degree 2),occupation_Desk age_band_36-45,-3.7174047601930167,3.7174047601930167
+Polynomial Ridge (degree 2),alcohol_Never age_band_26-35,3.699887446641206,3.699887446641206
+Polynomial Ridge (degree 2),income_lakh bmi_band_underweight,3.6979866739835034,3.6979866739835034
+Polynomial Ridge (degree 2),age bmi_band_overweight,-3.688073720601234,3.688073720601234
+Polynomial Ridge (degree 2),region_West age_band_56-65,3.6859810422024393,3.6859810422024393
+Polynomial Ridge (degree 2),prior_claims region_North-East,3.659173569204869,3.659173569204869
+Polynomial Ridge (degree 2),policy_type_Basic bmi_band_obese_II_plus,3.658342280236043,3.658342280236043
+Polynomial Ridge (degree 2),occupation_Field bmi_band_underweight,-3.6482307167796,3.6482307167796
+Polynomial Ridge (degree 2),smoker_no^2,-3.6478874279145685,3.6478874279145685
+Polynomial Ridge (degree 2),smoker_yes^2,3.6478874279144713,3.6478874279144713
+Polynomial Ridge (degree 2),smoker_no,-3.647887427914053,3.647887427914053
+Polynomial Ridge (degree 2),smoker_yes,3.6478874279137323,3.6478874279137323
+Polynomial Ridge (degree 2),sex_F bmi_band_overweight,-3.638278006041604,3.638278006041604
+Polynomial Ridge (degree 2),chronic_conditions sex_F,3.6240548364779257,3.6240548364779257
+Polynomial Ridge (degree 2),bmi exercise_band_moderate,3.5991801734854163,3.5991801734854163
+Polynomial Ridge (degree 2),age multiple_chronic_conditions,3.5921509138387284,3.5921509138387284
+Polynomial Ridge (degree 2),sex_F exercise_band_low,-3.589737561077317,3.589737561077317
+Polynomial Ridge (degree 2),city_tier exercise_band_high,3.58672833841793,3.58672833841793
+Polynomial Ridge (degree 2),missingindicator_bmi exercise_band_none,-3.5694060467422957,3.5694060467422957
+Polynomial Ridge (degree 2),sex_M age_band_<=25,-3.568588511221926,3.568588511221926
+Polynomial Ridge (degree 2),children age_band_<=25,-3.567095200726758,3.567095200726758
+Polynomial Ridge (degree 2),smoker_no region_East,-3.558538996844739,3.558538996844739
+Polynomial Ridge (degree 2),smoker_yes alcohol_Never,-3.555203432068784,3.555203432068784
+Polynomial Ridge (degree 2),chronic_conditions alcohol_Regular,3.543447642059687,3.543447642059687
+Polynomial Ridge (degree 2),multiple_chronic_conditions region_West,-3.5374252616487647,3.5374252616487647
+Polynomial Ridge (degree 2),smoker_x_obese occupation_Manual,3.5327371042351947,3.5327371042351947
+Polynomial Ridge (degree 2),chronic_conditions^2,3.527836618619642,3.527836618619642
+Polynomial Ridge (degree 2),region_South exercise_band_high,-3.517353051793644,3.517353051793644
+Polynomial Ridge (degree 2),prior_claims policy_type_Silver,-3.507860842756135,3.507860842756135
+Polynomial Ridge (degree 2),region_North age_band_36-45,3.5042493881615377,3.5042493881615377
+Polynomial Ridge (degree 2),region_West alcohol_Occasional,3.493996446583014,3.493996446583014
+Polynomial Ridge (degree 2),multiple_chronic_conditions missingindicator_bmi,-3.4877256399861216,3.4877256399861216
+Polynomial Ridge (degree 2),exercise_days_wk age_band_26-35,3.4832203753385897,3.4832203753385897
+Polynomial Ridge (degree 2),region_Central age_band_36-45,-3.4810358111616675,3.4810358111616675
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus,3.480833748256569,3.480833748256569
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus^2,3.4808337482563316,3.4808337482563316
+Polynomial Ridge (degree 2),city_tier region_North-East,-3.4778866538008355,3.4778866538008355
+Polynomial Ridge (degree 2),children smoker_x_obese,-3.4541159987872407,3.4541159987872407
+Polynomial Ridge (degree 2),region_North bmi_band_obese_II_plus,-3.4473798872725627,3.4473798872725627
+Polynomial Ridge (degree 2),city_tier age_band_46-55,3.443031226898209,3.443031226898209
+Polynomial Ridge (degree 2),alcohol_Never exercise_band_low,3.432134838749563,3.432134838749563
+Polynomial Ridge (degree 2),age age_band_26-35,3.4301742756403883,3.4301742756403883
+Polynomial Ridge (degree 2),age_band_26-35 bmi_band_obese_II_plus,3.421747763480803,3.421747763480803
+Polynomial Ridge (degree 2),occupation_Manual bmi_band_underweight,3.417946142662972,3.417946142662972
+Polynomial Ridge (degree 2),bmi region_South,3.410641763836284,3.410641763836284
+Polynomial Ridge (degree 2),exercise_days_wk policy_type_Basic,3.3772246549805063,3.3772246549805063
+Polynomial Ridge (degree 2),city_tier bmi_band_normal,-3.3703913587224106,3.3703913587224106
+Polynomial Ridge (degree 2),bmi_band_normal exercise_band_none,3.3702989049107113,3.3702989049107113
+Polynomial Ridge (degree 2),region_East occupation_Manual,-3.366339871207445,3.366339871207445
+Polynomial Ridge (degree 2),exercise_days_wk region_North,3.3596384889273008,3.3596384889273008
+Polynomial Ridge (degree 2),smoker_x_obese policy_type_Gold,3.3584229066281117,3.3584229066281117
+Polynomial Ridge (degree 2),bmi alcohol_Never,-3.3512147304422544,3.3512147304422544
+Polynomial Ridge (degree 2),policy_type_Basic exercise_band_moderate,-3.3349645078901644,3.3349645078901644
+Polynomial Ridge (degree 2),smoker_yes bmi_band_overweight,-3.3343051070247816,3.3343051070247816
+Polynomial Ridge (degree 2),chronic_conditions exercise_band_high,3.320343737316852,3.320343737316852
+Polynomial Ridge (degree 2),sex_F policy_type_Gold,3.320245889816792,3.320245889816792
+Polynomial Ridge (degree 2),occupation_Field alcohol_Never,3.3195331713496246,3.3195331713496246
+Polynomial Ridge (degree 2),smoker_no policy_type_Gold,3.3044821903470103,3.3044821903470103
+Polynomial Ridge (degree 2),smoker_x_obese region_North-East,3.28939622571805,3.28939622571805
+Polynomial Ridge (degree 2),region_East bmi_band_obese_I,3.2833095541313355,3.2833095541313355
+Polynomial Ridge (degree 2),age_band_56-65 exercise_band_moderate,-3.269530180054077,3.269530180054077
+Polynomial Ridge (degree 2),region_South bmi_band_overweight,-3.267920165426676,3.267920165426676
+Polynomial Ridge (degree 2),children bmi_band_overweight,-3.267427820039031,3.267427820039031
+Polynomial Ridge (degree 2),deductible_inr age_band_46-55,-3.2522699797819463,3.2522699797819463
+Polynomial Ridge (degree 2),region_Central age_band_56-65,-3.2488626162325893,3.2488626162325893
+Polynomial Ridge (degree 2),smoker_x_obese policy_type_Silver,3.2321521439392047,3.2321521439392047
+Polynomial Ridge (degree 2),age region_West,-3.219527227288188,3.219527227288188
+Polynomial Ridge (degree 2),alcohol_Occasional age_band_56-65,3.2076613816864197,3.2076613816864197
+Polynomial Ridge (degree 2),sex_M exercise_band_low,3.2076100489955666,3.2076100489955666
+Polynomial Ridge (degree 2),deductible_inr,-3.197686480464907,3.197686480464907
+Polynomial Ridge (degree 2),log_prior_claims exercise_band_high,3.1920962890688402,3.1920962890688402
+Polynomial Ridge (degree 2),bmi policy_type_Silver,3.188500380052305,3.188500380052305
+Polynomial Ridge (degree 2),region_Central age_band_26-35,3.1695560261750684,3.1695560261750684
+Polynomial Ridge (degree 2),deductible_inr multiple_chronic_conditions,-3.1686227969450558,3.1686227969450558
+Polynomial Ridge (degree 2),multiple_chronic_conditions smoker_no,-3.1663959682401277,3.1663959682401277
+Polynomial Ridge (degree 2),alcohol_Regular age_band_46-55,-3.1661422024004815,3.1661422024004815
+Polynomial Ridge (degree 2),smoker_no bmi_band_underweight,-3.127909839639609,3.127909839639609
+Polynomial Ridge (degree 2),smoker_x_obese alcohol_Never,3.1269387306733822,3.1269387306733822
+Polynomial Ridge (degree 2),policy_type_Basic exercise_band_low,3.125132728430294,3.125132728430294
+Polynomial Ridge (degree 2),smoker_no age_band_56-65,-3.1244165424029573,3.1244165424029573
+Polynomial Ridge (degree 2),smoker_x_obese occupation_Desk,-3.1161893707126613,3.1161893707126613
+Polynomial Ridge (degree 2),region_North-East bmi_band_obese_I,-3.1159414899709446,3.1159414899709446
+Polynomial Ridge (degree 2),children alcohol_Regular,3.1139094041749606,3.1139094041749606
+Polynomial Ridge (degree 2),smoker_yes region_East,3.1121240232935317,3.1121240232935317
+Polynomial Ridge (degree 2),exercise_days_wk log_prior_claims,-3.0918950752431456,3.0918950752431456
+Polynomial Ridge (degree 2),age city_tier,-3.091091434558661,3.091091434558661
+Polynomial Ridge (degree 2),smoker_yes occupation_Manual,3.0637435262280737,3.0637435262280737
+Polynomial Ridge (degree 2),chronic_conditions age_band_56-65,3.0566912569582994,3.0566912569582994
+Polynomial Ridge (degree 2),sex_F region_South,3.045886062179156,3.045886062179156
+Polynomial Ridge (degree 2),alcohol_Regular policy_type_Silver,-3.0259601809619663,3.0259601809619663
+Polynomial Ridge (degree 2),region_East exercise_band_high,3.0208872501202473,3.0208872501202473
+Polynomial Ridge (degree 2),occupation_Field alcohol_Regular,-3.014120715113913,3.014120715113913
+Polynomial Ridge (degree 2),smoker_yes bmi_band_underweight,3.0111390189476075,3.0111390189476075
+Polynomial Ridge (degree 2),city_tier region_East,3.0002965178006886,3.0002965178006886
+Polynomial Ridge (degree 2),children bmi_band_underweight,-2.9951742426835004,2.9951742426835004
+Polynomial Ridge (degree 2),bmi region_West,2.9918356472350944,2.9918356472350944
+Polynomial Ridge (degree 2),age exercise_band_high,2.984960323173858,2.984960323173858
+Polynomial Ridge (degree 2),income_lakh age_band_36-45,2.9771199340039223,2.9771199340039223
+Polynomial Ridge (degree 2),occupation_Manual age_band_36-45,2.945619273964503,2.945619273964503
+Polynomial Ridge (degree 2),bmi region_North,-2.921659802086389,2.921659802086389
+Polynomial Ridge (degree 2),policy_type_Basic exercise_band_none,2.9213991533648134,2.9213991533648134
+Polynomial Ridge (degree 2),smoker_no age_band_46-55,-2.911283320914718,2.911283320914718
+Polynomial Ridge (degree 2),sex_F alcohol_Regular,2.902577164866603,2.902577164866603
+Polynomial Ridge (degree 2),children exercise_band_low,2.888208422500132,2.888208422500132
+Polynomial Ridge (degree 2),children exercise_band_high,-2.886811291207484,2.886811291207484
+Polynomial Ridge (degree 2),alcohol_Never exercise_band_high,-2.8829071290741237,2.8829071290741237
+Polynomial Ridge (degree 2),age_band_<=25 bmi_band_underweight,-2.870959556779791,2.870959556779791
+Polynomial Ridge (degree 2),age region_North,2.8655409228303768,2.8655409228303768
+Polynomial Ridge (degree 2),sex_M bmi_band_obese_II_plus,-2.8617368853331877,2.8617368853331877
+Polynomial Ridge (degree 2),region_Central occupation_Manual,2.856248606446667,2.856248606446667
+Polynomial Ridge (degree 2),age children,-2.8485365591590197,2.8485365591590197
+Polynomial Ridge (degree 2),alcohol_Occasional age_band_26-35,-2.8459553167939813,2.8459553167939813
+Polynomial Ridge (degree 2),region_Central age_band_46-55,2.844240047234459,2.844240047234459
+Polynomial Ridge (degree 2),policy_type_Silver bmi_band_normal,2.839596330474752,2.839596330474752
+Polynomial Ridge (degree 2),sex_M region_South,-2.833581320488637,2.833581320488637
+Polynomial Ridge (degree 2),policy_type_Silver age_band_26-35,2.825555402568155,2.825555402568155
+Polynomial Ridge (degree 2),occupation_Field age_band_26-35,2.806786434137262,2.806786434137262
+Polynomial Ridge (degree 2),exercise_days_wk,-2.801115756334019,2.801115756334019
+Polynomial Ridge (degree 2),occupation_Desk bmi_band_overweight,-2.7916919641252806,2.7916919641252806
+Polynomial Ridge (degree 2),occupation_Desk exercise_band_high,-2.777602092770094,2.777602092770094
+Polynomial Ridge (degree 2),policy_type_Basic bmi_band_normal,-2.7730118682622558,2.7730118682622558
+Polynomial Ridge (degree 2),region_South alcohol_Regular,2.766616644584568,2.766616644584568
+Polynomial Ridge (degree 2),region_West exercise_band_low,2.7567210286175077,2.7567210286175077
+Polynomial Ridge (degree 2),smoker_yes bmi_band_obese_I,2.7427000917773126,2.7427000917773126
+Polynomial Ridge (degree 2),multiple_chronic_conditions age_band_36-45,-2.7346751494255863,2.7346751494255863
+Polynomial Ridge (degree 2),city_tier bmi_band_overweight,-2.6842292891710917,2.6842292891710917
+Polynomial Ridge (degree 2),multiple_chronic_conditions age_band_26-35,-2.6824699083146584,2.6824699083146584
+Polynomial Ridge (degree 2),missingindicator_bmi region_North,-2.679952837530362,2.679952837530362
+Polynomial Ridge (degree 2),missingindicator_bmi age_band_46-55,2.672886161868396,2.672886161868396
+Polynomial Ridge (degree 2),region_East policy_type_Gold,-2.6693999019137937,2.6693999019137937
+Polynomial Ridge (degree 2),policy_type_Gold,2.6691110880095406,2.6691110880095406
+Polynomial Ridge (degree 2),policy_type_Gold^2,2.669111088009005,2.669111088009005
+Polynomial Ridge (degree 2),deductible_inr exercise_band_low,-2.6662607831867855,2.6662607831867855
+Polynomial Ridge (degree 2),deductible_inr smoker_x_obese,-2.6548922162875477,2.6548922162875477
+Polynomial Ridge (degree 2),occupation_Field bmi_band_obese_II_plus,2.6539580538995935,2.6539580538995935
+Polynomial Ridge (degree 2),chronic_conditions region_Central,2.6487797890738385,2.6487797890738385
+Polynomial Ridge (degree 2),sex_F age_band_46-55,-2.6075386605443818,2.6075386605443818
+Polynomial Ridge (degree 2),income_lakh region_East,-2.60319048354617,2.60319048354617
+Polynomial Ridge (degree 2),age_band_36-45 bmi_band_obese_I,-2.5996612305348883,2.5996612305348883
+Polynomial Ridge (degree 2),alcohol_Regular age_band_56-65,2.595977203704632,2.595977203704632
+Polynomial Ridge (degree 2),region_West bmi_band_underweight,-2.590472487660057,2.590472487660057
+Polynomial Ridge (degree 2),region_South exercise_band_none,-2.5782036244504267,2.5782036244504267
+Polynomial Ridge (degree 2),bmi exercise_days_wk,-2.5741661726217684,2.5741661726217684
+Polynomial Ridge (degree 2),sex_F smoker_yes,2.5687972662199,2.5687972662199
+Polynomial Ridge (degree 2),city_tier region_Central,-2.5464248479421494,2.5464248479421494
+Polynomial Ridge (degree 2),smoker_yes policy_type_Basic,2.5408105829840264,2.5408105829840264
+Polynomial Ridge (degree 2),chronic_conditions region_West,-2.519205586859291,2.519205586859291
+Polynomial Ridge (degree 2),alcohol_Regular exercise_band_high,2.5167423163118188,2.5167423163118188
+Polynomial Ridge (degree 2),region_North-East bmi_band_overweight,2.5164473690668494,2.5164473690668494
+Polynomial Ridge (degree 2),occupation_Desk bmi_band_obese_I,2.5107166069975646,2.5107166069975646
+Polynomial Ridge (degree 2),exercise_days_wk bmi_band_overweight,2.509793227120039,2.509793227120039
+Polynomial Ridge (degree 2),occupation_Manual policy_type_Silver,2.5090334249159585,2.5090334249159585
+Polynomial Ridge (degree 2),region_North policy_type_Gold,-2.4976688455939238,2.4976688455939238
+Polynomial Ridge (degree 2),exercise_days_wk region_North-East,-2.4944108637975573,2.4944108637975573
+Polynomial Ridge (degree 2),policy_type_Gold age_band_56-65,2.489922719975334,2.489922719975334
+Polynomial Ridge (degree 2),bmi age_band_26-35,2.4880222099492872,2.4880222099492872
+Polynomial Ridge (degree 2),missingindicator_bmi exercise_band_low,2.4862810087234557,2.4862810087234557
+Polynomial Ridge (degree 2),occupation_Desk exercise_band_moderate,-2.4824253909977925,2.4824253909977925
+Polynomial Ridge (degree 2),log_prior_claims missingindicator_bmi,2.459110532073473,2.459110532073473
+Polynomial Ridge (degree 2),multiple_chronic_conditions smoker_yes,2.4571625930108305,2.4571625930108305
+Polynomial Ridge (degree 2),bmi_band_obese_I exercise_band_moderate,-2.4553363242932043,2.4553363242932043
+Polynomial Ridge (degree 2),region_South bmi_band_underweight,2.441293049202573,2.441293049202573
+Polynomial Ridge (degree 2),chronic_conditions policy_type_Gold,2.438587575824054,2.438587575824054
+Polynomial Ridge (degree 2),alcohol_Regular exercise_band_moderate,2.437771867562475,2.437771867562475
+Polynomial Ridge (degree 2),policy_type_Silver exercise_band_none,2.406048400930548,2.406048400930548
+Polynomial Ridge (degree 2),exercise_days_wk income_lakh,2.3958096906758084,2.3958096906758084
+Polynomial Ridge (degree 2),age_band_56-65 bmi_band_obese_I,-2.3923017471368144,2.3923017471368144
+Polynomial Ridge (degree 2),exercise_days_wk age_band_56-65,-2.3798216714248595,2.3798216714248595
+Polynomial Ridge (degree 2),bmi_band_overweight exercise_band_low,2.3710366193189962,2.3710366193189962
+Polynomial Ridge (degree 2),occupation_Manual exercise_band_moderate,2.3567967197931265,2.3567967197931265
+Polynomial Ridge (degree 2),age_band_46-55 exercise_band_moderate,2.3567566344829087,2.3567566344829087
+Polynomial Ridge (degree 2),bmi,2.3558863188891017,2.3558863188891017
+Polynomial Ridge (degree 2),region_North-East alcohol_Regular,2.348101672704921,2.348101672704921
+Polynomial Ridge (degree 2),smoker_yes region_North-East,2.3306483505809665,2.3306483505809665
+Polynomial Ridge (degree 2),age alcohol_Occasional,-2.3282930417207277,2.3282930417207277
+Polynomial Ridge (degree 2),age exercise_band_low,2.3220319621881154,2.3220319621881154
+Polynomial Ridge (degree 2),sex_F occupation_Field,-2.320741126732724,2.320741126732724
+Polynomial Ridge (degree 2),chronic_conditions policy_type_Basic,-2.3136719374312147,2.3136719374312147
+Polynomial Ridge (degree 2),log_prior_claims bmi_band_overweight,-2.3130475384942253,2.3130475384942253
+Polynomial Ridge (degree 2),smoker_no age_band_<=25,2.311041275367771,2.311041275367771
+Polynomial Ridge (degree 2),exercise_days_wk alcohol_Occasional,-2.3094370706666356,2.3094370706666356
+Polynomial Ridge (degree 2),policy_type_Silver age_band_56-65,-2.3091193833292523,2.3091193833292523
+Polynomial Ridge (degree 2),income_lakh smoker_x_obese,2.3086189904170027,2.3086189904170027
+Polynomial Ridge (degree 2),alcohol_Never exercise_band_moderate,-2.305684276304798,2.305684276304798
+Polynomial Ridge (degree 2),smoker_yes region_Central,-2.2899515969435473,2.2899515969435473
+Polynomial Ridge (degree 2),alcohol_Regular^2,2.282998712417108,2.282998712417108
+Polynomial Ridge (degree 2),alcohol_Regular,2.282998712416902,2.282998712416902
+Polynomial Ridge (degree 2),income_lakh region_North-East,2.2829553123303765,2.2829553123303765
+Polynomial Ridge (degree 2),policy_type_Basic^2,-2.2794696843290705,2.2794696843290705
+Polynomial Ridge (degree 2),policy_type_Basic,-2.279469684328837,2.279469684328837
+Polynomial Ridge (degree 2),smoker_no region_Central,2.2726171665312727,2.2726171665312727
+Polynomial Ridge (degree 2),exercise_days_wk alcohol_Regular,-2.2698678297828665,2.2698678297828665
+Polynomial Ridge (degree 2),age_band_36-45 bmi_band_obese_II_plus,2.266865572696021,2.266865572696021
+Polynomial Ridge (degree 2),income_lakh age_band_56-65,-2.2635425626282344,2.2635425626282344
+Polynomial Ridge (degree 2),log_prior_claims bmi_band_normal,2.258034993494749,2.258034993494749
+Polynomial Ridge (degree 2),smoker_yes occupation_Desk,2.2556397511054636,2.2556397511054636
+Polynomial Ridge (degree 2),bmi_band_overweight,-2.2462234431747508,2.2462234431747508
+Polynomial Ridge (degree 2),bmi_band_overweight^2,-2.2462234431745385,2.2462234431745385
+Polynomial Ridge (degree 2),alcohol_Regular bmi_band_obese_I,2.241952649360612,2.241952649360612
+Polynomial Ridge (degree 2),region_Central alcohol_Never,-2.2337895171771693,2.2337895171771693
+Polynomial Ridge (degree 2),bmi_band_underweight exercise_band_low,-2.2304938018052725,2.2304938018052725
+Polynomial Ridge (degree 2),children exercise_band_none,2.216143179108031,2.216143179108031
+Polynomial Ridge (degree 2),alcohol_Never,-2.2105275751150875,2.2105275751150875
+Polynomial Ridge (degree 2),alcohol_Never^2,-2.210527575114798,2.210527575114798
+Polynomial Ridge (degree 2),region_South age_band_26-35,2.2070039072361496,2.2070039072361496
+Polynomial Ridge (degree 2),exercise_days_wk region_Central,2.1973520969456435,2.1973520969456435
+Polynomial Ridge (degree 2),region_Central bmi_band_obese_II_plus,2.195967073224978,2.195967073224978
+Polynomial Ridge (degree 2),chronic_conditions occupation_Field,-2.1935885723570174,2.1935885723570174
+Polynomial Ridge (degree 2),occupation_Field alcohol_Occasional,-2.1900939969712505,2.1900939969712505
+Polynomial Ridge (degree 2),bmi exercise_band_high,-2.189951413944173,2.189951413944173
+Polynomial Ridge (degree 2),region_East age_band_<=25,-2.1804883575334495,2.1804883575334495
+Polynomial Ridge (degree 2),deductible_inr policy_type_Basic,-2.1718376205065653,2.1718376205065653
+Polynomial Ridge (degree 2),multiple_chronic_conditions^2,-2.1632102506078965,2.1632102506078965
+Polynomial Ridge (degree 2),bmi smoker_yes,2.158093209080912,2.158093209080912
+Polynomial Ridge (degree 2),bmi city_tier,-2.1551407604069595,2.1551407604069595
+Polynomial Ridge (degree 2),prior_claims smoker_x_obese,2.1509690811634656,2.1509690811634656
+Polynomial Ridge (degree 2),alcohol_Regular age_band_<=25,2.144742454899479,2.144742454899479
+Polynomial Ridge (degree 2),exercise_days_wk policy_type_Silver,-2.143314690554805,2.143314690554805
+Polynomial Ridge (degree 2),age_band_46-55 bmi_band_underweight,-2.1408628961136134,2.1408628961136134
+Polynomial Ridge (degree 2),smoker_no policy_type_Silver,-2.1320893509511687,2.1320893509511687
+Polynomial Ridge (degree 2),city_tier exercise_band_moderate,-2.121830326102128,2.121830326102128
+Polynomial Ridge (degree 2),smoker_no bmi_band_obese_II_plus,2.082884597854009,2.082884597854009
+Polynomial Ridge (degree 2),region_East occupation_Field,-2.0816510909002295,2.0816510909002295
+Polynomial Ridge (degree 2),deductible_inr bmi_band_underweight,-2.081603730968888,2.081603730968888
+Polynomial Ridge (degree 2),multiple_chronic_conditions policy_type_Silver,-2.079655157396436,2.079655157396436
+Polynomial Ridge (degree 2),bmi income_lakh,2.0626105088607614,2.0626105088607614
+Polynomial Ridge (degree 2),region_Central bmi_band_obese_I,-2.0500258501499076,2.0500258501499076
+Polynomial Ridge (degree 2),region_North policy_type_Basic,2.039495381017359,2.039495381017359
+Polynomial Ridge (degree 2),city_tier age_band_56-65,2.037471734816042,2.037471734816042
+Polynomial Ridge (degree 2),occupation_Desk alcohol_Occasional,2.032459230966746,2.032459230966746
+Polynomial Ridge (degree 2),age bmi_band_normal,2.0237640299056365,2.0237640299056365
+Polynomial Ridge (degree 2),occupation_Desk policy_type_Gold,2.0205085663905473,2.0205085663905473
+Polynomial Ridge (degree 2),smoker_yes exercise_band_moderate,-2.0091860687877143,2.0091860687877143
+Polynomial Ridge (degree 2),policy_type_Silver exercise_band_moderate,-2.003857368212526,2.003857368212526
+Polynomial Ridge (degree 2),region_North occupation_Field,1.9927918100033033,1.9927918100033033
+Polynomial Ridge (degree 2),age_band_26-35 bmi_band_normal,-1.992549914556673,1.992549914556673
+Polynomial Ridge (degree 2),region_North occupation_Manual,-1.9921749553572,1.9921749553572
+Polynomial Ridge (degree 2),age_band_36-45 bmi_band_underweight,1.9862283068191766,1.9862283068191766
+Polynomial Ridge (degree 2),chronic_conditions occupation_Desk,1.9855233398970542,1.9855233398970542
+Polynomial Ridge (degree 2),region_North-East alcohol_Occasional,-1.9818713173782125,1.9818713173782125
+Polynomial Ridge (degree 2),smoker_no exercise_band_moderate,1.9714567439790454,1.9714567439790454
+Polynomial Ridge (degree 2),smoker_x_obese age_band_46-55,-1.9686070037849102,1.9686070037849102
+Polynomial Ridge (degree 2),deductible_inr region_North,-1.967586853896982,1.967586853896982
+Polynomial Ridge (degree 2),sex_F smoker_no,-1.9639626134906334,1.9639626134906334
+Polynomial Ridge (degree 2),children occupation_Manual,-1.9593941961376413,1.9593941961376413
+Polynomial Ridge (degree 2),deductible_inr^2,1.9567412294829631,1.9567412294829631
+Polynomial Ridge (degree 2),age_band_46-55 bmi_band_obese_II_plus,1.9507052858897946,1.9507052858897946
+Polynomial Ridge (degree 2),multiple_chronic_conditions region_South,-1.949834659603858,1.949834659603858
+Polynomial Ridge (degree 2),alcohol_Regular age_band_36-45,1.9431333675176756,1.9431333675176756
+Polynomial Ridge (degree 2),region_North age_band_46-55,1.9423120264672953,1.9423120264672953
+Polynomial Ridge (degree 2),alcohol_Occasional policy_type_Silver,1.9418946021128751,1.9418946021128751
+Polynomial Ridge (degree 2),exercise_days_wk^2,1.9336028733035084,1.9336028733035084
+Polynomial Ridge (degree 2),sex_M policy_type_Basic,1.9331812539834279,1.9331812539834279
+Polynomial Ridge (degree 2),deductible_inr smoker_no,1.9331025970225277,1.9331025970225277
+Polynomial Ridge (degree 2),exercise_days_wk exercise_band_high,-1.932676175991002,1.932676175991002
+Polynomial Ridge (degree 2),multiple_chronic_conditions region_North-East,1.9314483448430755,1.9314483448430755
+Polynomial Ridge (degree 2),children age_band_26-35,-1.9295314235790573,1.9295314235790573
+Polynomial Ridge (degree 2),occupation_Field bmi_band_obese_I,-1.9269539090659051,1.9269539090659051
+Polynomial Ridge (degree 2),missingindicator_bmi alcohol_Occasional,1.9233572425898269,1.9233572425898269
+Polynomial Ridge (degree 2),city_tier exercise_band_none,-1.915300876610882,1.915300876610882
+Polynomial Ridge (degree 2),bmi^2,1.915029831357645,1.915029831357645
+Polynomial Ridge (degree 2),prior_claims missingindicator_bmi,-1.9098824736454068,1.9098824736454068
+Polynomial Ridge (degree 2),multiple_chronic_conditions sex_F,-1.9081730794981617,1.9081730794981617
+Polynomial Ridge (degree 2),sex_M policy_type_Silver,-1.8868811049051817,1.8868811049051817
+Polynomial Ridge (degree 2),occupation_Field^2,-1.8846815407351776,1.8846815407351776
+Polynomial Ridge (degree 2),occupation_Field,-1.8846815407349435,1.8846815407349435
+Polynomial Ridge (degree 2),bmi age_band_36-45,1.877077234924185,1.877077234924185
+Polynomial Ridge (degree 2),occupation_Desk alcohol_Regular,-1.8753671521729152,1.8753671521729152
+Polynomial Ridge (degree 2),bmi age_band_56-65,-1.8739755981186648,1.8739755981186648
+Polynomial Ridge (degree 2),bmi occupation_Manual,1.8730967067041417,1.8730967067041417
+Polynomial Ridge (degree 2),age_band_46-55 bmi_band_overweight,-1.8708667986553857,1.8708667986553857
+Polynomial Ridge (degree 2),smoker_x_obese^2,1.8583620912087198,1.8583620912087198
+Polynomial Ridge (degree 2),chronic_conditions bmi_band_overweight,1.8552279474189037,1.8552279474189037
+Polynomial Ridge (degree 2),missingindicator_bmi region_Central,-1.8503028208407473,1.8503028208407473
+Polynomial Ridge (degree 2),region_South exercise_band_moderate,1.8444740835714477,1.8444740835714477
+Polynomial Ridge (degree 2),age smoker_no,1.8365152348791436,1.8365152348791436
+Polynomial Ridge (degree 2),children region_North-East,-1.8326428734338156,1.8326428734338156
+Polynomial Ridge (degree 2),smoker_yes age_band_<=25,-1.8226167855499813,1.8226167855499813
+Polynomial Ridge (degree 2),policy_type_Basic age_band_26-35,-1.8172664674367096,1.8172664674367096
+Polynomial Ridge (degree 2),alcohol_Never age_band_36-45,-1.8162558757918723,1.8162558757918723
+Polynomial Ridge (degree 2),smoker_no occupation_Desk,-1.8082675116768778,1.8082675116768778
+Polynomial Ridge (degree 2),children alcohol_Occasional,-1.7995162654925556,1.7995162654925556
+Polynomial Ridge (degree 2),prior_claims alcohol_Regular,1.7909956833255463,1.7909956833255463
+Polynomial Ridge (degree 2),city_tier income_lakh,-1.7908476019999098,1.7908476019999098
+Polynomial Ridge (degree 2),age_band_26-35 bmi_band_underweight,1.7878500278435194,1.7878500278435194
+Polynomial Ridge (degree 2),bmi region_North-East,-1.7812032420905561,1.7812032420905561
+Polynomial Ridge (degree 2),alcohol_Regular exercise_band_none,1.7799345023817663,1.7799345023817663
+Polynomial Ridge (degree 2),exercise_days_wk alcohol_Never,1.7781891441103121,1.7781891441103121
+Polynomial Ridge (degree 2),region_North exercise_band_high,-1.7682224634916095,1.7682224634916095
+Polynomial Ridge (degree 2),region_South alcohol_Never,-1.7671316570355033,1.7671316570355033
+Polynomial Ridge (degree 2),city_tier deductible_inr,1.7666725410291033,1.7666725410291033
+Polynomial Ridge (degree 2),city_tier,-1.7658417240853508,1.7658417240853508
+Polynomial Ridge (degree 2),region_East bmi_band_overweight,1.7619880515275421,1.7619880515275421
+Polynomial Ridge (degree 2),log_prior_claims age_band_26-35,-1.7482007407127924,1.7482007407127924
+Polynomial Ridge (degree 2),smoker_yes policy_type_Silver,1.7424479472672723,1.7424479472672723
+Polynomial Ridge (degree 2),smoker_no exercise_band_high,1.7389160923092746,1.7389160923092746
+Polynomial Ridge (degree 2),missingindicator_bmi alcohol_Never,-1.7378425230222514,1.7378425230222514
+Polynomial Ridge (degree 2),region_Central alcohol_Occasional,-1.7347263421243762,1.7347263421243762
+Polynomial Ridge (degree 2),policy_type_Basic age_band_56-65,-1.730587305622478,1.730587305622478
+Polynomial Ridge (degree 2),occupation_Manual age_band_26-35,-1.7301903754275147,1.7301903754275147
+Polynomial Ridge (degree 2),bmi chronic_conditions,1.7258067663090382,1.7258067663090382
+Polynomial Ridge (degree 2),sex_M bmi_band_obese_I,-1.7253462905140808,1.7253462905140808
+Polynomial Ridge (degree 2),income_lakh age_band_26-35,1.723929115181423,1.723929115181423
+Polynomial Ridge (degree 2),city_tier exercise_days_wk,-1.7193782036174148,1.7193782036174148
+Polynomial Ridge (degree 2),smoker_yes region_South,1.7120032532594207,1.7120032532594207
+Polynomial Ridge (degree 2),region_East policy_type_Silver,-1.7116820189673145,1.7116820189673145
+Polynomial Ridge (degree 2),city_tier policy_type_Gold,-1.7105065470445047,1.7105065470445047
+Polynomial Ridge (degree 2),region_Central occupation_Field,-1.707821211506477,1.707821211506477
+Polynomial Ridge (degree 2),income_lakh region_South,1.702559862048355,1.702559862048355
+Polynomial Ridge (degree 2),sex_M age_band_36-45,1.69810710438167,1.69810710438167
+Polynomial Ridge (degree 2),chronic_conditions region_South,1.695132437259556,1.695132437259556
+Polynomial Ridge (degree 2),bmi bmi_band_overweight,-1.6922152082007458,1.6922152082007458
+Polynomial Ridge (degree 2),children missingindicator_bmi,-1.691256569087882,1.691256569087882
+Polynomial Ridge (degree 2),sex_M smoker_no,-1.683924814419593,1.683924814419593
+Polynomial Ridge (degree 2),smoker_yes occupation_Field,-1.671495849422972,1.671495849422972
+Polynomial Ridge (degree 2),income_lakh occupation_Manual,-1.667792602408251,1.667792602408251
+Polynomial Ridge (degree 2),sex_F bmi_band_underweight,-1.666659887505788,1.666659887505788
+Polynomial Ridge (degree 2),multiple_chronic_conditions policy_type_Basic,1.6630850393733303,1.6630850393733303
+Polynomial Ridge (degree 2),city_tier alcohol_Never,1.659459811790083,1.659459811790083
+Polynomial Ridge (degree 2),smoker_x_obese log_prior_claims,1.6414592735709252,1.6414592735709252
+Polynomial Ridge (degree 2),alcohol_Never policy_type_Basic,-1.6386749718997498,1.6386749718997498
+Polynomial Ridge (degree 2),chronic_conditions log_prior_claims,-1.629076001012397,1.629076001012397
+Polynomial Ridge (degree 2),smoker_no occupation_Manual,-1.6264342249241295,1.6264342249241295
+Polynomial Ridge (degree 2),sex_F region_Central,-1.610264751504585,1.610264751504585
+Polynomial Ridge (degree 2),children exercise_band_moderate,-1.6090403119863983,1.6090403119863983
+Polynomial Ridge (degree 2),age exercise_band_none,-1.6061506994372836,1.6061506994372836
+Polynomial Ridge (degree 2),chronic_conditions region_North,-1.6008899562301613,1.6008899562301613
+Polynomial Ridge (degree 2),alcohol_Occasional exercise_band_none,-1.599778712874915,1.599778712874915
+Polynomial Ridge (degree 2),missingindicator_bmi occupation_Manual,1.596760549205517,1.596760549205517
+Polynomial Ridge (degree 2),region_South policy_type_Gold,1.5934302744542947,1.5934302744542947
+Polynomial Ridge (degree 2),sex_M region_Central,1.5929303210903318,1.5929303210903318
+Polynomial Ridge (degree 2),policy_type_Gold bmi_band_obese_I,-1.5832725791998166,1.5832725791998166
+Polynomial Ridge (degree 2),occupation_Manual bmi_band_obese_I,-1.5777454466252359,1.5777454466252359
+Polynomial Ridge (degree 2),smoker_yes age_band_56-65,1.5746325734274544,1.5746325734274544
+Polynomial Ridge (degree 2),policy_type_Silver exercise_band_high,-1.5673130338157666,1.5673130338157666
+Polynomial Ridge (degree 2),sex_F occupation_Desk,1.5664732052026793,1.5664732052026793
+Polynomial Ridge (degree 2),exercise_days_wk smoker_yes,-1.565418860164994,1.565418860164994
+Polynomial Ridge (degree 2),children sex_M,1.563963995601085,1.563963995601085
+Polynomial Ridge (degree 2),deductible_inr occupation_Manual,-1.5624518478773537,1.5624518478773537
+Polynomial Ridge (degree 2),children region_South,-1.5575689603981009,1.5575689603981009
+Polynomial Ridge (degree 2),bmi sex_F,1.5563991577533307,1.5563991577533307
+Polynomial Ridge (degree 2),sex_M bmi_band_underweight,1.5498890668141585,1.5498890668141585
+Polynomial Ridge (degree 2),age_band_56-65,-1.5497839689806592,1.5497839689806592
+Polynomial Ridge (degree 2),age_band_56-65^2,-1.5497839689790578,1.5497839689790578
+Polynomial Ridge (degree 2),city_tier multiple_chronic_conditions,1.5374773339269814,1.5374773339269814
+Polynomial Ridge (degree 2),missingindicator_bmi policy_type_Basic,1.5175704493894935,1.5175704493894935
+Polynomial Ridge (degree 2),region_Central exercise_band_moderate,-1.5134348581694368,1.5134348581694368
+Polynomial Ridge (degree 2),smoker_no region_South,-1.499698511570555,1.499698511570555
+Polynomial Ridge (degree 2),sex_F alcohol_Never,-1.498881774600944,1.498881774600944
+Polynomial Ridge (degree 2),sex_F policy_type_Silver,1.4972397012247962,1.4972397012247962
+Polynomial Ridge (degree 2),region_Central exercise_band_low,1.4963895552810103,1.4963895552810103
+Polynomial Ridge (degree 2),bmi_band_obese_I exercise_band_high,1.4877342438184422,1.4877342438184422
+Polynomial Ridge (degree 2),age bmi_band_underweight,1.4844648238736105,1.4844648238736105
+Polynomial Ridge (degree 2),region_South occupation_Desk,1.480096873825262,1.480096873825262
+Polynomial Ridge (degree 2),occupation_Field policy_type_Silver,-1.4774221497440627,1.4774221497440627
+Polynomial Ridge (degree 2),children exercise_days_wk,1.4720288199299223,1.4720288199299223
+Polynomial Ridge (degree 2),occupation_Desk age_band_26-35,-1.4573760401639895,1.4573760401639895
+Polynomial Ridge (degree 2),deductible_inr bmi_band_normal,-1.4567142866239113,1.4567142866239113
+Polynomial Ridge (degree 2),region_East age_band_56-65,1.4425801767493773,1.4425801767493773
+Polynomial Ridge (degree 2),multiple_chronic_conditions bmi_band_normal,1.440692276908974,1.440692276908974
+Polynomial Ridge (degree 2),city_tier occupation_Manual,-1.4386500545171876,1.4386500545171876
+Polynomial Ridge (degree 2),occupation_Manual^2,1.4373093013023812,1.4373093013023812
+Polynomial Ridge (degree 2),occupation_Manual,1.4373093013022464,1.4373093013022464
+Polynomial Ridge (degree 2),smoker_x_obese sex_M,1.4254815579867641,1.4254815579867641
+Polynomial Ridge (degree 2),occupation_Desk policy_type_Silver,-1.4212526788519027,1.4212526788519027
+Polynomial Ridge (degree 2),income_lakh multiple_chronic_conditions,1.4147139058762255,1.4147139058762255
+Polynomial Ridge (degree 2),children occupation_Desk,1.4089839160254138,1.4089839160254138
+Polynomial Ridge (degree 2),policy_type_Basic bmi_band_overweight,1.4079326230675333,1.4079326230675333
+Polynomial Ridge (degree 2),prior_claims exercise_band_moderate,-1.4035061963068445,1.4035061963068445
+Polynomial Ridge (degree 2),region_North bmi_band_underweight,-1.400670955091457,1.400670955091457
+Polynomial Ridge (degree 2),smoker_yes bmi_band_obese_II_plus,1.3979491504035795,1.3979491504035795
+Polynomial Ridge (degree 2),sex_M bmi_band_overweight,1.3920545628697896,1.3920545628697896
+Polynomial Ridge (degree 2),policy_type_Gold age_band_26-35,-1.3890689165842574,1.3890689165842574
+Polynomial Ridge (degree 2),policy_type_Gold age_band_36-45,1.381872478017961,1.381872478017961
+Polynomial Ridge (degree 2),smoker_x_obese alcohol_Regular,1.37945342625538,1.37945342625538
+Polynomial Ridge (degree 2),chronic_conditions exercise_band_low,1.3752876932375588,1.3752876932375588
+Polynomial Ridge (degree 2),children region_West,-1.375269033687956,1.375269033687956
+Polynomial Ridge (degree 2),age_band_46-55 exercise_band_low,1.3738246488012311,1.3738246488012311
+Polynomial Ridge (degree 2),log_prior_claims sex_M,-1.3723529223824094,1.3723529223824094
+Polynomial Ridge (degree 2),sex_F age_band_36-45,-1.3708475117554952,1.3708475117554952
+Polynomial Ridge (degree 2),sex_F occupation_Manual,1.3591025742604137,1.3591025742604137
+Polynomial Ridge (degree 2),city_tier alcohol_Occasional,1.3584608866196801,1.3584608866196801
+Polynomial Ridge (degree 2),smoker_no alcohol_Never,1.344675856953824,1.344675856953824
+Polynomial Ridge (degree 2),occupation_Field exercise_band_high,-1.3443623654696664,1.3443623654696664
+Polynomial Ridge (degree 2),region_North alcohol_Regular,-1.3373079598694966,1.3373079598694966
+Polynomial Ridge (degree 2),age_band_26-35 bmi_band_overweight,1.3310292738508744,1.3310292738508744
+Polynomial Ridge (degree 2),age occupation_Desk,-1.3285019445873452,1.3285019445873452
+Polynomial Ridge (degree 2),region_West age_band_26-35,-1.3269246172059426,1.3269246172059426
+Polynomial Ridge (degree 2),income_lakh bmi_band_obese_I,-1.3268473979302384,1.3268473979302384
+Polynomial Ridge (degree 2),city_tier exercise_band_low,-1.3154388597902165,1.3154388597902165
+Polynomial Ridge (degree 2),exercise_days_wk occupation_Desk,1.3133355886138236,1.3133355886138236
+Polynomial Ridge (degree 2),age_band_36-45 exercise_band_low,-1.305752015249698,1.305752015249698
+Polynomial Ridge (degree 2),region_North-East policy_type_Silver,1.2950170079478531,1.2950170079478531
+Polynomial Ridge (degree 2),chronic_conditions alcohol_Never,1.285955907831877,1.285955907831877
+Polynomial Ridge (degree 2),region_North bmi_band_overweight,1.2715736548911127,1.2715736548911127
+Polynomial Ridge (degree 2),alcohol_Never policy_type_Gold,-1.266276778384418,1.266276778384418
+Polynomial Ridge (degree 2),city_tier missingindicator_bmi,-1.264230667926756,1.264230667926756
+Polynomial Ridge (degree 2),age income_lakh,1.2541765109060192,1.2541765109060192
+Polynomial Ridge (degree 2),sex_M age_band_56-65,-1.2451149372687904,1.2451149372687904
+Polynomial Ridge (degree 2),prior_claims bmi_band_normal,1.2447838223224497,1.2447838223224497
+Polynomial Ridge (degree 2),city_tier region_South,1.243142920806755,1.243142920806755
+Polynomial Ridge (degree 2),region_West alcohol_Regular,1.2395684829220743,1.2395684829220743
+Polynomial Ridge (degree 2),exercise_days_wk smoker_no,-1.235696896171262,1.235696896171262
+Polynomial Ridge (degree 2),city_tier sex_F,-1.2350666073149021,1.2350666073149021
+Polynomial Ridge (degree 2),alcohol_Regular age_band_26-35,-1.2347121113021442,1.2347121113021442
+Polynomial Ridge (degree 2),deductible_inr alcohol_Occasional,1.2291126746978636,1.2291126746978636
+Polynomial Ridge (degree 2),age_band_46-55 bmi_band_normal,-1.21881379186602,1.21881379186602
+Polynomial Ridge (degree 2),smoker_x_obese region_North,1.216200741777917,1.216200741777917
+Polynomial Ridge (degree 2),sex_M age_band_26-35,-1.2116568371535703,1.2116568371535703
+Polynomial Ridge (degree 2),alcohol_Never bmi_band_obese_II_plus,-1.2105948449469652,1.2105948449469652
+Polynomial Ridge (degree 2),smoker_no exercise_band_low,-1.2082553237093443,1.2082553237093443
+Polynomial Ridge (degree 2),region_North-East^2,1.206037354807532,1.206037354807532
+Polynomial Ridge (degree 2),region_North-East,1.2060373548075154,1.2060373548075154
+Polynomial Ridge (degree 2),policy_type_Gold age_band_<=25,1.2026066493917242,1.2026066493917242
+Polynomial Ridge (degree 2),income_lakh region_West,1.2025626684498323,1.2025626684498323
+Polynomial Ridge (degree 2),chronic_conditions age_band_46-55,-1.2006543366488627,1.2006543366488627
+Polynomial Ridge (degree 2),age_band_56-65 bmi_band_normal,-1.1993360184206237,1.1993360184206237
+Polynomial Ridge (degree 2),multiple_chronic_conditions sex_M,1.1989397042680856,1.1989397042680856
+Polynomial Ridge (degree 2),region_South policy_type_Basic,-1.19833574395911,1.19833574395911
+Polynomial Ridge (degree 2),missingindicator_bmi^2,1.1901251150638537,1.1901251150638537
+Polynomial Ridge (degree 2),occupation_Field age_band_46-55,1.180282346022686,1.180282346022686
+Polynomial Ridge (degree 2),income_lakh alcohol_Occasional,-1.177922510846033,1.177922510846033
+Polynomial Ridge (degree 2),region_Central occupation_Desk,-1.1657618253535809,1.1657618253535809
+Polynomial Ridge (degree 2),income_lakh occupation_Desk,1.1649011109662932,1.1649011109662932
+Polynomial Ridge (degree 2),sex_F bmi_band_normal,-1.1641616291324266,1.1641616291324266
+Polynomial Ridge (degree 2),region_Central policy_type_Basic,-1.1616494790076166,1.1616494790076166
+Polynomial Ridge (degree 2),deductible_inr occupation_Field,-1.1600742741392682,1.1600742741392682
+Polynomial Ridge (degree 2),children occupation_Field,1.1589102785229177,1.1589102785229177
+Polynomial Ridge (degree 2),exercise_days_wk chronic_conditions,-1.15514707358297,1.15514707358297
+Polynomial Ridge (degree 2),occupation_Manual policy_type_Basic,-1.1334057333723766,1.1334057333723766
+Polynomial Ridge (degree 2),deductible_inr age_band_<=25,1.126980739088061,1.126980739088061
+Polynomial Ridge (degree 2),smoker_no region_North-East,-1.124610995774267,1.124610995774267
+Polynomial Ridge (degree 2),age_band_56-65 bmi_band_underweight,1.120973297538941,1.120973297538941
+Polynomial Ridge (degree 2),sex_M occupation_Desk,-1.119100965770197,1.119100965770197
+Polynomial Ridge (degree 2),age_band_46-55,1.1148798679889582,1.1148798679889582
+Polynomial Ridge (degree 2),age_band_46-55^2,1.1148798679887555,1.1148798679887555
+Polynomial Ridge (degree 2),missingindicator_bmi occupation_Field,-1.1125611224210092,1.1125611224210092
+Polynomial Ridge (degree 2),alcohol_Occasional policy_type_Gold,-1.1118269253301443,1.1118269253301443
+Polynomial Ridge (degree 2),occupation_Field age_band_36-45,1.0990450788560924,1.0990450788560924
+Polynomial Ridge (degree 2),city_tier smoker_yes,-1.0923171527412348,1.0923171527412348
+Polynomial Ridge (degree 2),age_band_56-65 bmi_band_obese_II_plus,1.0899350170268263,1.0899350170268263
+Polynomial Ridge (degree 2),smoker_no bmi_band_overweight,1.088081663855445,1.088081663855445
+Polynomial Ridge (degree 2),region_West bmi_band_obese_I,1.0801592415583479,1.0801592415583479
+Polynomial Ridge (degree 2),sex_M smoker_yes,1.0790901616888784,1.0790901616888784
+Polynomial Ridge (degree 2),region_North-East exercise_band_moderate,1.0751770053996184,1.0751770053996184
+Polynomial Ridge (degree 2),policy_type_Silver bmi_band_overweight,1.0732622767241737,1.0732622767241737
+Polynomial Ridge (degree 2),alcohol_Occasional exercise_band_high,1.0599368686319781,1.0599368686319781
+Polynomial Ridge (degree 2),smoker_x_obese sex_F,-1.0564216152785488,1.0564216152785488
+Polynomial Ridge (degree 2),region_East age_band_26-35,1.0563798681666476,1.0563798681666476
+Polynomial Ridge (degree 2),smoker_yes exercise_band_high,-1.0451440364391218,1.0451440364391218
+Polynomial Ridge (degree 2),sex_M bmi_band_normal,1.04030489343381,1.04030489343381
+Polynomial Ridge (degree 2),deductible_inr sex_F,1.0380547976005619,1.0380547976005619
+Polynomial Ridge (degree 2),region_West bmi_band_normal,-1.0192316768345766,1.0192316768345766
+Polynomial Ridge (degree 2),policy_type_Gold age_band_46-55,-1.0162218427905736,1.0162218427905736
+Polynomial Ridge (degree 2),chronic_conditions missingindicator_bmi,1.010662645594837,1.010662645594837
+Polynomial Ridge (degree 2),multiple_chronic_conditions alcohol_Never,-1.007590005951234,1.007590005951234
+Polynomial Ridge (degree 2),age_band_36-45 bmi_band_overweight,-0.9998510383882752,0.9998510383882752
+Polynomial Ridge (degree 2),smoker_x_obese exercise_band_moderate,-0.995817824450483,0.995817824450483
+Polynomial Ridge (degree 2),occupation_Field policy_type_Basic,-0.9941803028488077,0.9941803028488077
+Polynomial Ridge (degree 2),bmi_band_obese_I,-0.9939827487001927,0.9939827487001927
+Polynomial Ridge (degree 2),bmi_band_obese_I^2,-0.9939827486988998,0.9939827486988998
+Polynomial Ridge (degree 2),log_prior_claims alcohol_Regular,-0.9891126907853696,0.9891126907853696
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus exercise_band_none,-0.9856426262502186,0.9856426262502186
+Polynomial Ridge (degree 2),children smoker_yes,0.9816844421423608,0.9816844421423608
+Polynomial Ridge (degree 2),income_lakh age_band_<=25,0.9770853307445193,0.9770853307445193
+Polynomial Ridge (degree 2),alcohol_Regular bmi_band_obese_II_plus,0.972872213572702,0.972872213572702
+Polynomial Ridge (degree 2),income_lakh policy_type_Gold,-0.9723665472693939,0.9723665472693939
+Polynomial Ridge (degree 2),children policy_type_Basic,0.9720069040821582,0.9720069040821582
+Polynomial Ridge (degree 2),multiple_chronic_conditions exercise_band_low,0.9688995353718913,0.9688995353718913
+Polynomial Ridge (degree 2),chronic_conditions sex_M,0.9596627760738053,0.9596627760738053
+Polynomial Ridge (degree 2),children sex_F,-0.9554639971871387,0.9554639971871387
+Polynomial Ridge (degree 2),deductible_inr region_North-East,0.9543846170910076,0.9543846170910076
+Polynomial Ridge (degree 2),income_lakh alcohol_Never,0.9502667049500901,0.9502667049500901
+Polynomial Ridge (degree 2),age_band_36-45 exercise_band_moderate,0.9474604631102174,0.9474604631102174
+Polynomial Ridge (degree 2),region_North exercise_band_moderate,0.9473084087411501,0.9473084087411501
+Polynomial Ridge (degree 2),chronic_conditions age_band_26-35,-0.9392331009670084,0.9392331009670084
+Polynomial Ridge (degree 2),multiple_chronic_conditions alcohol_Regular,0.9389631269385535,0.9389631269385535
+Polynomial Ridge (degree 2),children prior_claims,0.9382960605179876,0.9382960605179876
+Polynomial Ridge (degree 2),bmi policy_type_Basic,-0.931305011526545,0.931305011526545
+Polynomial Ridge (degree 2),missingindicator_bmi policy_type_Gold,-0.9273890986494141,0.9273890986494141
+Polynomial Ridge (degree 2),region_North occupation_Desk,-0.925252962106974,0.925252962106974
+Polynomial Ridge (degree 2),region_North,-0.9246361074599677,0.9246361074599677
+Polynomial Ridge (degree 2),region_North^2,-0.9246361074598357,0.9246361074598357
+Polynomial Ridge (degree 2),occupation_Manual age_band_<=25,0.9109905633789968,0.9109905633789968
+Polynomial Ridge (degree 2),age exercise_days_wk,-0.9096107255866961,0.9096107255866961
+Polynomial Ridge (degree 2),alcohol_Occasional policy_type_Basic,-0.9025388140838956,0.9025388140838956
+Polynomial Ridge (degree 2),log_prior_claims sex_F,0.9023114027912268,0.9023114027912268
+Polynomial Ridge (degree 2),chronic_conditions smoker_no,-0.9014645881614508,0.9014645881614508
+Polynomial Ridge (degree 2),region_South bmi_band_normal,0.8967658121372366,0.8967658121372366
+Polynomial Ridge (degree 2),alcohol_Regular bmi_band_underweight,-0.8962358640168987,0.8962358640168987
+Polynomial Ridge (degree 2),deductible_inr region_South,-0.8948673171853708,0.8948673171853708
+Polynomial Ridge (degree 2),income_lakh,-0.8919239065563259,0.8919239065563259
+Polynomial Ridge (degree 2),children chronic_conditions,-0.8840298895326403,0.8840298895326403
+Polynomial Ridge (degree 2),bmi region_Central,0.870474180889213,0.870474180889213
+Polynomial Ridge (degree 2),deductible_inr region_East,-0.8648216473001359,0.8648216473001359
+Polynomial Ridge (degree 2),sex_F region_North-East,0.8576521572879514,0.8576521572879514
+Polynomial Ridge (degree 2),region_North-East age_band_26-35,-0.8425132163044842,0.8425132163044842
+Polynomial Ridge (degree 2),region_North-East alcohol_Never,0.8398069994803525,0.8398069994803525
+Polynomial Ridge (degree 2),region_North-East bmi_band_underweight,0.8397082281659219,0.8397082281659219
+Polynomial Ridge (degree 2),region_South age_band_36-45,-0.8380576749347202,0.8380576749347202
+Polynomial Ridge (degree 2),sex_F age_band_26-35,0.8308768556990654,0.8308768556990654
+Polynomial Ridge (degree 2),smoker_yes exercise_band_low,0.8261278116277408,0.8261278116277408
+Polynomial Ridge (degree 2),city_tier bmi_band_obese_I,-0.8153813086308598,0.8153813086308598
+Polynomial Ridge (degree 2),income_lakh bmi_band_overweight,0.8117275251516338,0.8117275251516338
+Polynomial Ridge (degree 2),sex_F region_North,-0.808178393361953,0.808178393361953
+Polynomial Ridge (degree 2),bmi sex_M,0.799487161132898,0.799487161132898
+Polynomial Ridge (degree 2),sex_F alcohol_Occasional,-0.7988607375374084,0.7988607375374084
+Polynomial Ridge (degree 2),income_lakh sex_M,-0.7949453802008533,0.7949453802008533
+Polynomial Ridge (degree 2),region_South alcohol_Occasional,-0.7871802458563104,0.7871802458563104
+Polynomial Ridge (degree 2),region_South occupation_Manual,-0.7806474043362192,0.7806474043362192
+Polynomial Ridge (degree 2),chronic_conditions age_band_36-45,-0.7791745854670942,0.7791745854670942
+Polynomial Ridge (degree 2),region_East alcohol_Occasional,0.7778511914208207,0.7778511914208207
+Polynomial Ridge (degree 2),smoker_yes region_West,-0.776518444538032,0.776518444538032
+Polynomial Ridge (degree 2),policy_type_Silver exercise_band_low,0.7754805974140689,0.7754805974140689
+Polynomial Ridge (degree 2),log_prior_claims occupation_Desk,0.7652717629132997,0.7652717629132997
+Polynomial Ridge (degree 2),region_North-East occupation_Field,0.7651638254701866,0.7651638254701866
+Polynomial Ridge (degree 2),deductible_inr age_band_56-65,-0.7545187919434124,0.7545187919434124
+Polynomial Ridge (degree 2),exercise_days_wk bmi_band_obese_I,-0.7503347943331328,0.7503347943331328
+Polynomial Ridge (degree 2),children deductible_inr,-0.7490819550018712,0.7490819550018712
+Polynomial Ridge (degree 2),missingindicator_bmi bmi_band_obese_II_plus,-0.7473139664821248,0.7473139664821248
+Polynomial Ridge (degree 2),smoker_no region_West,0.7465618594616149,0.7465618594616149
+Polynomial Ridge (degree 2),children region_North,0.7465301405681353,0.7465301405681353
+Polynomial Ridge (degree 2),deductible_inr bmi_band_overweight,-0.7348580057572657,0.7348580057572657
+Polynomial Ridge (degree 2),sex_F bmi_band_obese_I,0.7313635418225704,0.7313635418225704
+Polynomial Ridge (degree 2),sex_M alcohol_Occasional,0.7263896002341312,0.7263896002341312
+Polynomial Ridge (degree 2),policy_type_Basic bmi_band_underweight,0.7245857726592829,0.7245857726592829
+Polynomial Ridge (degree 2),income_lakh exercise_band_moderate,-0.7238579636701978,0.7238579636701978
+Polynomial Ridge (degree 2),exercise_days_wk exercise_band_moderate,-0.7183013718320899,0.7183013718320899
+Polynomial Ridge (degree 2),sex_M alcohol_Never,-0.7116458005168084,0.7116458005168084
+Polynomial Ridge (degree 2),multiple_chronic_conditions,-0.7092333752443599,0.7092333752443599
+Polynomial Ridge (degree 2),children alcohol_Never,-0.7058931402697609,0.7058931402697609
+Polynomial Ridge (degree 2),age_band_<=25 exercise_band_low,0.7016551132040844,0.7016551132040844
+Polynomial Ridge (degree 2),region_Central age_band_<=25,0.698767923570837,0.698767923570837
+Polynomial Ridge (degree 2),children age_band_46-55,0.6982212072365556,0.6982212072365556
+Polynomial Ridge (degree 2),smoker_x_obese smoker_no,0.6979307523995626,0.6979307523995626
+Polynomial Ridge (degree 2),alcohol_Never policy_type_Silver,0.6944241751685543,0.6944241751685543
+Polynomial Ridge (degree 2),exercise_band_high,0.6937720558734559,0.6937720558734559
+Polynomial Ridge (degree 2),exercise_band_high^2,0.6937720558732839,0.6937720558732839
+Polynomial Ridge (degree 2),missingindicator_bmi exercise_band_moderate,0.679562873909415,0.679562873909415
+Polynomial Ridge (degree 2),bmi bmi_band_underweight,0.6772019538302155,0.6772019538302155
+Polynomial Ridge (degree 2),city_tier smoker_no,-0.6735245713455582,0.6735245713455582
+Polynomial Ridge (degree 2),sex_F exercise_band_moderate,-0.6727847858748852,0.6727847858748852
+Polynomial Ridge (degree 2),missingindicator_bmi exercise_band_high,0.6714214011235258,0.6714214011235258
+Polynomial Ridge (degree 2),income_lakh alcohol_Regular,-0.664268100660203,0.664268100660203
+Polynomial Ridge (degree 2),city_tier region_West,0.663104193027938,0.663104193027938
+Polynomial Ridge (degree 2),city_tier age_band_26-35,-0.6527187079177382,0.6527187079177382
+Polynomial Ridge (degree 2),sex_M policy_type_Gold,-0.6511348018080765,0.6511348018080765
+Polynomial Ridge (degree 2),alcohol_Never bmi_band_normal,-0.6483242979026113,0.6483242979026113
+Polynomial Ridge (degree 2),city_tier region_North,-0.6480738539768034,0.6480738539768034
+Polynomial Ridge (degree 2),city_tier age_band_36-45,-0.6438514082571898,0.6438514082571898
+Polynomial Ridge (degree 2),multiple_chronic_conditions alcohol_Occasional,-0.6406064962253106,0.6406064962253106
+Polynomial Ridge (degree 2),alcohol_Occasional exercise_band_low,0.637187623006799,0.637187623006799
+Polynomial Ridge (degree 2),age sex_M,0.6370517412740628,0.6370517412740628
+Polynomial Ridge (degree 2),smoker_yes policy_type_Gold,-0.63537110233992,0.63537110233992
+Polynomial Ridge (degree 2),sex_M exercise_band_moderate,0.6350554610627819,0.6350554610627819
+Polynomial Ridge (degree 2),age deductible_inr,-0.6343302557540487,0.6343302557540487
+Polynomial Ridge (degree 2),bmi occupation_Desk,0.6211593111060173,0.6211593111060173
+Polynomial Ridge (degree 2),sex_M alcohol_Regular,-0.6195784524486224,0.6195784524486224
+Polynomial Ridge (degree 2),age region_Central,0.6127238874455256,0.6127238874455256
+Polynomial Ridge (degree 2),prior_claims sex_M,0.609310674471087,0.609310674471087
+Polynomial Ridge (degree 2),children,0.608499998410923,0.608499998410923
+Polynomial Ridge (degree 2),age bmi_band_obese_I,0.6071487209499804,0.6071487209499804
+Polynomial Ridge (degree 2),deductible_inr policy_type_Silver,-0.6055936527595975,0.6055936527595975
+Polynomial Ridge (degree 2),sex_M^2,-0.6048346527295589,0.6048346527295589
+Polynomial Ridge (degree 2),sex_F^2,0.6048346527295585,0.6048346527295585
+Polynomial Ridge (degree 2),sex_F,0.604834652729379,0.604834652729379
+Polynomial Ridge (degree 2),sex_M,-0.6048346527293532,0.6048346527293532
+Polynomial Ridge (degree 2),region_Central policy_type_Gold,0.6025594098504161,0.6025594098504161
+Polynomial Ridge (degree 2),occupation_Field bmi_band_normal,0.5915204625044284,0.5915204625044284
+Polynomial Ridge (degree 2),children region_Central,0.5892750748298995,0.5892750748298995
+Polynomial Ridge (degree 2),occupation_Field policy_type_Gold,0.5869209118580184,0.5869209118580184
+Polynomial Ridge (degree 2),policy_type_Basic age_band_36-45,-0.5850395211784115,0.5850395211784115
+Polynomial Ridge (degree 2),region_North-East exercise_band_none,0.5815432154775928,0.5815432154775928
+Polynomial Ridge (degree 2),exercise_days_wk age_band_<=25,0.5801485958740192,0.5801485958740192
+Polynomial Ridge (degree 2),deductible_inr exercise_band_moderate,-0.5783743845928679,0.5783743845928679
+Polynomial Ridge (degree 2),bmi_band_overweight exercise_band_none,-0.5780711604076858,0.5780711604076858
+Polynomial Ridge (degree 2),city_tier occupation_Field,-0.569364763204988,0.569364763204988
+Polynomial Ridge (degree 2),bmi bmi_band_normal,-0.5686083582947421,0.5686083582947421
+Polynomial Ridge (degree 2),smoker_yes age_band_26-35,-0.5683702453034556,0.5683702453034556
+Polynomial Ridge (degree 2),exercise_days_wk exercise_band_low,-0.5658991766526261,0.5658991766526261
+Polynomial Ridge (degree 2),prior_claims,0.5613161128135817,0.5613161128135817
+Polynomial Ridge (degree 2),city_tier policy_type_Silver,-0.5604339727272618,0.5604339727272618
+Polynomial Ridge (degree 2),region_North-East bmi_band_normal,0.554922217420272,0.554922217420272
+Polynomial Ridge (degree 2),age_band_<=25 exercise_band_moderate,-0.5509719033192634,0.5509719033192634
+Polynomial Ridge (degree 2),region_Central policy_type_Silver,0.5417556387443394,0.5417556387443394
+Polynomial Ridge (degree 2),age_band_<=25 bmi_band_overweight,-0.5374803619962262,0.5374803619962262
+Polynomial Ridge (degree 2),deductible_inr region_Central,-0.5366413955164329,0.5366413955164329
+Polynomial Ridge (degree 2),city_tier sex_M,-0.5307751167727695,0.5307751167727695
+Polynomial Ridge (degree 2),deductible_inr alcohol_Never,0.5260605976904447,0.5260605976904447
+Polynomial Ridge (degree 2),children city_tier,0.5223689268296409,0.5223689268296409
+Polynomial Ridge (degree 2),prior_claims bmi_band_obese_I,-0.5192948173823962,0.5192948173823962
+Polynomial Ridge (degree 2),smoker_yes alcohol_Occasional,-0.5090031256670658,0.5090031256670658
+Polynomial Ridge (degree 2),region_East bmi_band_underweight,0.506687022886508,0.506687022886508
+Polynomial Ridge (degree 2),city_tier policy_type_Basic,0.5050987956878653,0.5050987956878653
+Polynomial Ridge (degree 2),bmi missingindicator_bmi,-0.5020333069683721,0.5020333069683721
+Polynomial Ridge (degree 2),age_band_26-35 exercise_band_high,-0.5002342872319753,0.5002342872319753
+Polynomial Ridge (degree 2),age_band_<=25,0.4884244898163637,0.4884244898163637
+Polynomial Ridge (degree 2),age_band_<=25^2,0.4884244898157866,0.4884244898157866
+Polynomial Ridge (degree 2),region_South occupation_Field,-0.48714472779626283,0.48714472779626283
+Polynomial Ridge (degree 2),smoker_no region_North,-0.4842179497193556,0.4842179497193556
+Polynomial Ridge (degree 2),missingindicator_bmi bmi_band_overweight,0.48225059635926515,0.48225059635926515
+Polynomial Ridge (degree 2),occupation_Desk exercise_band_low,-0.47971859645290127,0.47971859645290127
+Polynomial Ridge (degree 2),age_band_26-35 exercise_band_moderate,0.4785556609672183,0.4785556609672183
+Polynomial Ridge (degree 2),sex_F region_West,-0.47637548384276424,0.47637548384276424
+Polynomial Ridge (degree 2),deductible_inr occupation_Desk,-0.47516035845080473,0.47516035845080473
+Polynomial Ridge (degree 2),log_prior_claims,-0.47004151959005314,0.47004151959005314
+Polynomial Ridge (degree 2),policy_type_Silver age_band_36-45,-0.46957336421016804,0.46957336421016804
+Polynomial Ridge (degree 2),income_lakh smoker_no,-0.46949073599618024,0.46949073599618024
+Polynomial Ridge (degree 2),region_North policy_type_Silver,-0.4664626428832449,0.4664626428832449
+Polynomial Ridge (degree 2),region_West occupation_Desk,0.4659414158694608,0.4659414158694608
+Polynomial Ridge (degree 2),age region_East,-0.45771292546205156,0.45771292546205156
+Polynomial Ridge (degree 2),alcohol_Never exercise_band_none,-0.4540710084872731,0.4540710084872731
+Polynomial Ridge (degree 2),region_North-East exercise_band_high,-0.4477963473916146,0.4477963473916146
+Polynomial Ridge (degree 2),occupation_Desk,0.44737223943263354,0.44737223943263354
+Polynomial Ridge (degree 2),occupation_Desk^2,0.44737223943245713,0.44737223943245713
+Polynomial Ridge (degree 2),sex_M region_West,0.4464188987683266,0.4464188987683266
+Polynomial Ridge (degree 2),region_East^2,-0.4464149735512651,0.4464149735512651
+Polynomial Ridge (degree 2),region_East,-0.44641497355113935,0.44641497355113935
+Polynomial Ridge (degree 2),occupation_Field bmi_band_overweight,0.4450245687064832,0.4450245687064832
+Polynomial Ridge (degree 2),prior_claims bmi_band_obese_II_plus,-0.44238722555467813,0.44238722555467813
+Polynomial Ridge (degree 2),smoker_yes region_North,-0.44041815774040705,0.44041815774040705
+Polynomial Ridge (degree 2),smoker_yes age_band_36-45,0.4380786964357788,0.4380786964357788
+Polynomial Ridge (degree 2),smoker_no alcohol_Occasional,0.4365319883647464,0.4365319883647464
+Polynomial Ridge (degree 2),sex_M occupation_Field,0.4360595859994306,0.4360595859994306
+Polynomial Ridge (degree 2),chronic_conditions region_East,0.42246534074222425,0.42246534074222425
+Polynomial Ridge (degree 2),income_lakh smoker_yes,-0.4224331705598042,0.4224331705598042
+Polynomial Ridge (degree 2),deductible_inr policy_type_Gold,-0.4202552071974243,0.4202552071974243
+Polynomial Ridge (degree 2),exercise_days_wk exercise_band_none,0.4157609681511468,0.4157609681511468
+Polynomial Ridge (degree 2),prior_claims bmi_band_underweight,0.41492657689096113,0.41492657689096113
+Polynomial Ridge (degree 2),region_North-East bmi_band_obese_II_plus,0.41090103012486023,0.41090103012486023
+Polynomial Ridge (degree 2),deductible_inr age_band_26-35,-0.4088020622504105,0.4088020622504105
+Polynomial Ridge (degree 2),age region_North-East,-0.40820595767863543,0.40820595767863543
+Polynomial Ridge (degree 2),bmi age_band_46-55,-0.4061070464169526,0.4061070464169526
+Polynomial Ridge (degree 2),sex_F region_East,-0.403884938028055,0.403884938028055
+Polynomial Ridge (degree 2),policy_type_Silver^2,-0.38964140368078537,0.38964140368078537
+Polynomial Ridge (degree 2),policy_type_Silver,-0.38964140368035755,0.38964140368035755
+Polynomial Ridge (degree 2),income_lakh occupation_Field,-0.3890324151147527,0.3890324151147527
+Polynomial Ridge (degree 2),exercise_band_low^2,-0.3821275120841752,0.3821275120841752
+Polynomial Ridge (degree 2),exercise_band_low,-0.38212751208278556,0.38212751208278556
+Polynomial Ridge (degree 2),age_band_36-45 exercise_band_none,0.3819922616951713,0.3819922616951713
+Polynomial Ridge (degree 2),multiple_chronic_conditions region_North,-0.3814420258597465,0.3814420258597465
+Polynomial Ridge (degree 2),age_band_26-35,-0.3807799814509919,0.3807799814509919
+Polynomial Ridge (degree 2),age_band_26-35^2,-0.3807799814508531,0.3807799814508531
+Polynomial Ridge (degree 2),prior_claims age_band_26-35,0.3755947192092043,0.3755947192092043
+Polynomial Ridge (degree 2),children smoker_no,-0.3731844437314135,0.3731844437314135
+Polynomial Ridge (degree 2),age_band_<=25 exercise_band_none,0.3696098902822795,0.3696098902822795
+Polynomial Ridge (degree 2),smoker_x_obese,0.36905994267565106,0.36905994267565106
+Polynomial Ridge (degree 2),region_West occupation_Field,-0.3660201460058885,0.3660201460058885
+Polynomial Ridge (degree 2),region_Central bmi_band_overweight,-0.3639629805140305,0.3639629805140305
+Polynomial Ridge (degree 2),alcohol_Occasional bmi_band_normal,0.3563471414728608,0.3563471414728608
+Polynomial Ridge (degree 2),income_lakh exercise_band_low,-0.3560770216162824,0.3560770216162824
+Polynomial Ridge (degree 2),sex_M region_North-East,0.3483851975189655,0.3483851975189655
+Polynomial Ridge (degree 2),children log_prior_claims,-0.3474348968125739,0.3474348968125739
+Polynomial Ridge (degree 2),income_lakh^2,0.34436899873018467,0.34436899873018467
+Polynomial Ridge (degree 2),smoker_x_obese smoker_yes,-0.32887080969684385,0.32887080969684385
+Polynomial Ridge (degree 2),age_band_36-45^2,0.3272595926280681,0.3272595926280681
+Polynomial Ridge (degree 2),age_band_36-45,0.3272595926276755,0.3272595926276755
+Polynomial Ridge (degree 2),age_band_36-45 bmi_band_normal,-0.32632201796263643,0.32632201796263643
+Polynomial Ridge (degree 2),missingindicator_bmi policy_type_Silver,-0.3223221137259056,0.3223221137259056
+Polynomial Ridge (degree 2),children^2,-0.3211347459407239,0.3211347459407239
+Polynomial Ridge (degree 2),region_South age_band_56-65,-0.3188740136517613,0.3188740136517613
+Polynomial Ridge (degree 2),region_North-East age_band_<=25,0.3118292348796414,0.3118292348796414
+Polynomial Ridge (degree 2),prior_claims occupation_Desk,0.30878218928924467,0.30878218928924467
+Polynomial Ridge (degree 2),sex_F age_band_56-65,-0.30466903171423515,0.30466903171423515
+Polynomial Ridge (degree 2),age_band_36-45 exercise_band_high,0.30355888306975987,0.30355888306975987
+Polynomial Ridge (degree 2),missingindicator_bmi bmi_band_normal,0.29445052954337475,0.29445052954337475
+Polynomial Ridge (degree 2),multiple_chronic_conditions policy_type_Gold,-0.292663257208949,0.292663257208949
+Polynomial Ridge (degree 2),occupation_Desk alcohol_Never,0.29028016064065676,0.29028016064065676
+Polynomial Ridge (degree 2),exercise_band_none^2,-0.27391521898097354,0.27391521898097354
+Polynomial Ridge (degree 2),exercise_band_none,-0.27391521897992105,0.27391521897992105
+Polynomial Ridge (degree 2),income_lakh region_North,0.27207956288887203,0.27207956288887203
+Polynomial Ridge (degree 2),bmi age_band_<=25,0.2708695185590646,0.2708695185590646
+Polynomial Ridge (degree 2),missingindicator_bmi,0.26785923701449194,0.26785923701449194
+Polynomial Ridge (degree 2),children policy_type_Gold,-0.2655217975078797,0.2655217975078797
+Polynomial Ridge (degree 2),exercise_days_wk age_band_36-45,-0.2654211460081662,0.2654211460081662
+Polynomial Ridge (degree 2),occupation_Manual exercise_band_none,0.2651544819849731,0.2651544819849731
+Polynomial Ridge (degree 2),chronic_conditions income_lakh,-0.2646858282231349,0.2646858282231349
+Polynomial Ridge (degree 2),alcohol_Regular policy_type_Basic,0.2617441016557828,0.2617441016557828
+Polynomial Ridge (degree 2),income_lakh missingindicator_bmi,-0.2604495240974154,0.2604495240974154
+Polynomial Ridge (degree 2),region_North alcohol_Never,0.25321272235790393,0.25321272235790393
+Polynomial Ridge (degree 2),missingindicator_bmi sex_F,0.24682770998104442,0.24682770998104442
+Polynomial Ridge (degree 2),chronic_conditions alcohol_Occasional,-0.24568593733722105,0.24568593733722105
+Polynomial Ridge (degree 2),city_tier occupation_Desk,0.24217309363480555,0.24217309363480555
+Polynomial Ridge (degree 2),missingindicator_bmi occupation_Desk,-0.21634018976984376,0.21634018976984376
+Polynomial Ridge (degree 2),bmi region_East,-0.2142022288881449,0.2142022288881449
+Polynomial Ridge (degree 2),missingindicator_bmi bmi_band_obese_I,0.21340208819640044,0.21340208819640044
+Polynomial Ridge (degree 2),smoker_no occupation_Field,-0.213185691309816,0.213185691309816
+Polynomial Ridge (degree 2),region_South^2,0.21230474169443195,0.21230474169443195
+Polynomial Ridge (degree 2),region_South,0.2123047416941263,0.2123047416941263
+Polynomial Ridge (degree 2),alcohol_Regular bmi_band_overweight,-0.2037107072290518,0.2037107072290518
+Polynomial Ridge (degree 2),alcohol_Occasional age_band_36-45,0.200382100902357,0.200382100902357
+Polynomial Ridge (degree 2),bmi smoker_no,0.19779310981600656,0.19779310981600656
+Polynomial Ridge (degree 2),exercise_days_wk missingindicator_bmi,-0.19124785640568423,0.19124785640568423
+Polynomial Ridge (degree 2),policy_type_Gold bmi_band_normal,-0.19044119791012676,0.19044119791012676
+Polynomial Ridge (degree 2),smoker_no age_band_26-35,0.18759026385364463,0.18759026385364463
+Polynomial Ridge (degree 2),region_South policy_type_Silver,-0.18278978880275795,0.18278978880275795
+Polynomial Ridge (degree 2),children bmi_band_obese_I,0.17895525282229938,0.17895525282229938
+Polynomial Ridge (degree 2),region_West policy_type_Basic,-0.17860462605847133,0.17860462605847133
+Polynomial Ridge (degree 2),bmi alcohol_Regular,-0.17057069114312426,0.17057069114312426
+Polynomial Ridge (degree 2),alcohol_Occasional exercise_band_moderate,-0.1698169160693312,0.1698169160693312
+Polynomial Ridge (degree 2),smoker_yes bmi_band_normal,-0.16959572619547905,0.16959572619547905
+Polynomial Ridge (degree 2),age_band_56-65 bmi_band_overweight,-0.16905451798255347,0.16905451798255347
+Polynomial Ridge (degree 2),alcohol_Regular bmi_band_normal,0.16812042073043398,0.16812042073043398
+Polynomial Ridge (degree 2),bmi children,-0.1638148711916196,0.1638148711916196
+Polynomial Ridge (degree 2),region_North alcohol_Occasional,0.15945913005184878,0.15945913005184878
+Polynomial Ridge (degree 2),occupation_Desk policy_type_Basic,-0.1518836481050273,0.1518836481050273
+Polynomial Ridge (degree 2),income_lakh policy_type_Basic,0.14912172190911316,0.14912172190911316
+Polynomial Ridge (degree 2),bmi occupation_Field,-0.13836969891006398,0.13836969891006398
+Polynomial Ridge (degree 2),prior_claims bmi_band_overweight,-0.1367122434552418,0.1367122434552418
+Polynomial Ridge (degree 2),region_West policy_type_Silver,0.1345204002807571,0.1345204002807571
+Polynomial Ridge (degree 2),smoker_x_obese missingindicator_bmi,-0.1304830113308365,0.1304830113308365
+Polynomial Ridge (degree 2),region_West occupation_Manual,-0.1298778549382844,0.1298778549382844
+Polynomial Ridge (degree 2),bmi_band_overweight exercise_band_high,0.12951010677042965,0.12951010677042965
+Polynomial Ridge (degree 2),log_prior_claims region_West,-0.1254942919436584,0.1254942919436584
+Polynomial Ridge (degree 2),bmi_band_normal,-0.12385673569681291,0.12385673569681291
+Polynomial Ridge (degree 2),bmi_band_normal^2,-0.12385673569653886,0.12385673569653886
+Polynomial Ridge (degree 2),bmi_band_underweight^2,-0.11677082069145352,0.11677082069145352
+Polynomial Ridge (degree 2),bmi_band_underweight,-0.11677082069116755,0.11677082069116755
+Polynomial Ridge (degree 2),sex_M region_North,-0.11645771409858328,0.11645771409858328
+Polynomial Ridge (degree 2),bmi multiple_chronic_conditions,0.11540168792511189,0.11540168792511189
+Polynomial Ridge (degree 2),region_Central bmi_band_normal,0.1140030052191146,0.1140030052191146
+Polynomial Ridge (degree 2),occupation_Desk bmi_band_underweight,0.11351375342423961,0.11351375342423961
+Polynomial Ridge (degree 2),deductible_inr region_West,0.11184611634348256,0.11184611634348256
+Polynomial Ridge (degree 2),smoker_no age_band_36-45,-0.11081910380782398,0.11081910380782398
+Polynomial Ridge (degree 2),children multiple_chronic_conditions,0.1096567561197905,0.1096567561197905
+Polynomial Ridge (degree 2),exercise_days_wk smoker_x_obese,0.10922778057381943,0.10922778057381943
+Polynomial Ridge (degree 2),deductible_inr missingindicator_bmi,0.10854689127381252,0.10854689127381252
+Polynomial Ridge (degree 2),children income_lakh,-0.10523029642120235,0.10523029642120235
+Polynomial Ridge (degree 2),children bmi_band_normal,0.10075794253447184,0.10075794253447184
+Polynomial Ridge (degree 2),occupation_Manual bmi_band_overweight,0.10044395224729441,0.10044395224729441
+Polynomial Ridge (degree 2),bmi policy_type_Gold,0.09869095036683853,0.09869095036683853
+Polynomial Ridge (degree 2),children policy_type_Silver,-0.09798510816121303,0.09798510816121303
+Polynomial Ridge (degree 2),income_lakh sex_F,-0.09697852635613073,0.09697852635613073
+Polynomial Ridge (degree 2),deductible_inr age_band_36-45,0.09092361441905601,0.09092361441905601
+Polynomial Ridge (degree 2),occupation_Field exercise_band_moderate,0.08789934639276827,0.08789934639276827
+Polynomial Ridge (degree 2),region_Central bmi_band_underweight,0.08668432180497447,0.08668432180497447
+Polynomial Ridge (degree 2),occupation_Manual alcohol_Occasional,0.08516362870256969,0.08516362870256969
+Polynomial Ridge (degree 2),missingindicator_bmi alcohol_Regular,0.08234451744851694,0.08234451744851694
+Polynomial Ridge (degree 2),sex_M occupation_Manual,0.07820672704195045,0.07820672704195045
+Polynomial Ridge (degree 2),alcohol_Occasional,-0.07247113730273029,0.07247113730273029
+Polynomial Ridge (degree 2),alcohol_Occasional^2,-0.07247113730272076,0.07247113730272076
+Polynomial Ridge (degree 2),children age_band_36-45,0.07159132923836084,0.07159132923836084
+Polynomial Ridge (degree 2),income_lakh policy_type_Silver,-0.0686790811967359,0.0686790811967359
+Polynomial Ridge (degree 2),log_prior_claims age_band_<=25,0.06523158789400475,0.06523158789400475
+Polynomial Ridge (degree 2),multiple_chronic_conditions occupation_Desk,-0.06342823041394675,0.06342823041394675
+Polynomial Ridge (degree 2),occupation_Manual policy_type_Gold,0.061681609760022446,0.061681609760022446
+Polynomial Ridge (degree 2),chronic_conditions deductible_inr,0.05470871623027347,0.05470871623027347
+Polynomial Ridge (degree 2),prior_claims sex_F,-0.047994561659986903,0.047994561659986903
+Polynomial Ridge (degree 2),smoker_x_obese occupation_Field,-0.04748779081617333,0.04748779081617333
+Polynomial Ridge (degree 2),exercise_days_wk occupation_Field,0.04730414983037304,0.04730414983037304
+Polynomial Ridge (degree 2),smoker_no bmi_band_normal,0.045738990497326944,0.045738990497326944
+Polynomial Ridge (degree 2),sex_M region_East,-0.042530035523146256,0.042530035523146256
+Polynomial Ridge (degree 2),missingindicator_bmi region_South,-0.037843899800463404,0.037843899800463404
+Polynomial Ridge (degree 2),exercise_band_moderate^2,-0.037729324813613005,0.037729324813613005
+Polynomial Ridge (degree 2),exercise_band_moderate,-0.037729324813603526,0.037729324813603526
+Polynomial Ridge (degree 2),age_band_<=25 exercise_band_high,-0.03186861035013001,0.03186861035013001
+Polynomial Ridge (degree 2),region_West,-0.029956585074523426,0.029956585074523426
+Polynomial Ridge (degree 2),region_West^2,-0.02995658507420349,0.02995658507420349
+Polynomial Ridge (degree 2),deductible_inr income_lakh,-0.026716157129234145,0.026716157129234145
+Polynomial Ridge (degree 2),missingindicator_bmi bmi_band_underweight,0.02506998940250145,0.02506998940250145
+Polynomial Ridge (degree 2),smoker_x_obese bmi_band_normal,0.02369684548771737,0.02369684548771737
+Polynomial Ridge (degree 2),smoker_x_obese bmi_band_underweight,0.022341135343299373,0.022341135343299373
+Polynomial Ridge (degree 2),missingindicator_bmi sex_M,0.02103152703273964,0.02103152703273964
+Polynomial Ridge (degree 2),region_Central,-0.01733443041379875,0.01733443041379875
+Polynomial Ridge (degree 2),region_Central^2,-0.01733443041367555,0.01733443041367555
+Polynomial Ridge (degree 2),region_West policy_type_Gold,0.014127640703267823,0.014127640703267823
+Polynomial Ridge (degree 2),region_West age_band_36-45,0.003736838369566998,0.003736838369566998
+Polynomial Ridge (degree 2),region_North-East exercise_band_low,-0.0028865186777337092,0.0028865186777337092
+Polynomial Ridge (degree 2),bmi deductible_inr,-0.0003111845616157748,0.0003111845616157748
+Polynomial Ridge (degree 2),sex_F sex_M,0.0,0.0
+Polynomial Ridge (degree 2),smoker_no smoker_yes,0.0,0.0
+Polynomial Ridge (degree 2),region_Central region_East,0.0,0.0
+Polynomial Ridge (degree 2),region_Central region_North,0.0,0.0
+Polynomial Ridge (degree 2),region_Central region_North-East,0.0,0.0
+Polynomial Ridge (degree 2),region_Central region_South,0.0,0.0
+Polynomial Ridge (degree 2),region_Central region_West,0.0,0.0
+Polynomial Ridge (degree 2),region_East region_North,0.0,0.0
+Polynomial Ridge (degree 2),region_East region_North-East,0.0,0.0
+Polynomial Ridge (degree 2),region_East region_South,0.0,0.0
+Polynomial Ridge (degree 2),region_East region_West,0.0,0.0
+Polynomial Ridge (degree 2),region_North region_North-East,0.0,0.0
+Polynomial Ridge (degree 2),region_North region_South,0.0,0.0
+Polynomial Ridge (degree 2),region_North region_West,0.0,0.0
+Polynomial Ridge (degree 2),region_North-East region_South,0.0,0.0
+Polynomial Ridge (degree 2),region_North-East region_West,0.0,0.0
+Polynomial Ridge (degree 2),region_South region_West,0.0,0.0
+Polynomial Ridge (degree 2),occupation_Desk occupation_Field,0.0,0.0
+Polynomial Ridge (degree 2),occupation_Desk occupation_Manual,0.0,0.0
+Polynomial Ridge (degree 2),occupation_Field occupation_Manual,0.0,0.0
+Polynomial Ridge (degree 2),alcohol_Never alcohol_Occasional,0.0,0.0
+Polynomial Ridge (degree 2),alcohol_Never alcohol_Regular,0.0,0.0
+Polynomial Ridge (degree 2),alcohol_Occasional alcohol_Regular,0.0,0.0
+Polynomial Ridge (degree 2),policy_type_Basic policy_type_Gold,0.0,0.0
+Polynomial Ridge (degree 2),policy_type_Basic policy_type_Silver,0.0,0.0
+Polynomial Ridge (degree 2),policy_type_Gold policy_type_Silver,0.0,0.0
+Polynomial Ridge (degree 2),age_band_26-35 age_band_36-45,0.0,0.0
+Polynomial Ridge (degree 2),age_band_26-35 age_band_46-55,0.0,0.0
+Polynomial Ridge (degree 2),age_band_26-35 age_band_56-65,0.0,0.0
+Polynomial Ridge (degree 2),age_band_26-35 age_band_<=25,0.0,0.0
+Polynomial Ridge (degree 2),age_band_36-45 age_band_46-55,0.0,0.0
+Polynomial Ridge (degree 2),age_band_36-45 age_band_56-65,0.0,0.0
+Polynomial Ridge (degree 2),age_band_36-45 age_band_<=25,0.0,0.0
+Polynomial Ridge (degree 2),age_band_46-55 age_band_56-65,0.0,0.0
+Polynomial Ridge (degree 2),age_band_46-55 age_band_<=25,0.0,0.0
+Polynomial Ridge (degree 2),age_band_56-65 age_band_<=25,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_normal bmi_band_obese_I,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_normal bmi_band_obese_II_plus,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_normal bmi_band_overweight,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_normal bmi_band_underweight,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_obese_I bmi_band_obese_II_plus,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_obese_I bmi_band_overweight,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_obese_I bmi_band_underweight,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus bmi_band_overweight,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_obese_II_plus bmi_band_underweight,0.0,0.0
+Polynomial Ridge (degree 2),bmi_band_overweight bmi_band_underweight,0.0,0.0
+Polynomial Ridge (degree 2),exercise_band_high exercise_band_low,0.0,0.0
+Polynomial Ridge (degree 2),exercise_band_high exercise_band_moderate,0.0,0.0
+Polynomial Ridge (degree 2),exercise_band_high exercise_band_none,0.0,0.0
+Polynomial Ridge (degree 2),exercise_band_low exercise_band_moderate,0.0,0.0
+Polynomial Ridge (degree 2),exercise_band_low exercise_band_none,0.0,0.0
+Polynomial Ridge (degree 2),exercise_band_moderate exercise_band_none,0.0,0.0
+Ridge,smoker_x_obese,37.764295999506146,37.764295999506146
+Ridge,age,29.692014165736946,29.692014165736946
+Ridge,chronic_conditions,20.880554760336313,20.880554760336313
+Ridge,smoker_yes,12.565718812208019,12.565718812208019
+Ridge,smoker_no,-12.565718812207766,12.565718812207766
+Ridge,policy_type_Basic,-11.963597697039331,11.963597697039331
+Ridge,age_band_<=25,11.76571672315548,11.76571672315548
+Ridge,prior_claims,10.497200962640845,10.497200962640845
+Ridge,bmi_band_obese_II_plus,10.357278253192394,10.357278253192394
+Ridge,policy_type_Gold,10.16494919828622,10.16494919828622
+Ridge,bmi_band_overweight,-10.083184663872627,10.083184663872627
+Ridge,exercise_days_wk,-9.992263596882824,9.992263596882824
+Ridge,age_band_36-45,-8.952131393008955,8.952131393008955
+Ridge,alcohol_Regular,7.691179683131432,7.691179683131432
+Ridge,deductible_inr,-7.334098324836153,7.334098324836153
+Ridge,occupation_Manual,6.114769556246638,6.114769556246638
+Ridge,alcohol_Never,-5.910216158410761,5.910216158410761
+Ridge,multiple_chronic_conditions,5.38240569614246,5.38240569614246
+Ridge,occupation_Field,-5.3409155849331515,5.3409155849331515
+Ridge,bmi,5.234664108500346,5.234664108500346
+Ridge,age_band_46-55,-5.1682820293284015,5.1682820293284015
+Ridge,city_tier,-4.410703432236325,4.410703432236325
+Ridge,bmi_band_normal,-4.1576568637040445,4.1576568637040445
+Ridge,region_North,-3.8533255042802037,3.8533255042802037
+Ridge,region_North-East,3.8142784317530327,3.8142784317530327
+Ridge,log_prior_claims,-3.813966236745265,3.813966236745265
+Ridge,bmi_band_obese_I,3.127775024694792,3.127775024694792
+Ridge,age_band_56-65,3.0375722312046167,3.0375722312046167
+Ridge,exercise_band_moderate,-1.9169338809185779,1.9169338809185779
+Ridge,exercise_band_high,1.8118216928071331,1.8118216928071331
+Ridge,policy_type_Silver,1.7986484987528344,1.7986484987528344
+Ridge,exercise_band_none,1.795402323568493,1.795402323568493
+Ridge,alcohol_Occasional,-1.7809635247204696,1.7809635247204696
+Ridge,missingindicator_bmi,1.7050348473027959,1.7050348473027959
+Ridge,exercise_band_low,-1.690290135459207,1.690290135459207
+Ridge,sex_M,-1.5836792742423578,1.5836792742423578
+Ridge,sex_F,1.5836792742423438,1.5836792742423438
+Ridge,region_East,-1.521654304626906,1.521654304626906
+Ridge,occupation_Desk,-0.7738539713144118,0.7738539713144118
+Ridge,bmi_band_underweight,0.75578824968581,0.75578824968581
+Ridge,region_West,0.6880097553873107,0.6880097553873107
+Ridge,age_band_26-35,-0.6828755320280413,0.6828755320280413
+Ridge,region_South,0.5866355309808474,0.5866355309808474
+Ridge,region_Central,0.28605609078432803,0.28605609078432803
+Ridge,children,-0.18237912569738662,0.18237912569738662
+Ridge,income_lakh,-0.1480730146389093,0.1480730146389093
+Ridge (log target),age,0.33176159265517424,0.33176159265517424
+Ridge (log target),chronic_conditions,0.19432874893763774,0.19432874893763774
+Ridge (log target),smoker_x_obese,0.18131700287425428,0.18131700287425428
+Ridge (log target),smoker_no,-0.16117416819048644,0.16117416819048644
+Ridge (log target),smoker_yes,0.16117416819048036,0.16117416819048036
+Ridge (log target),policy_type_Gold,0.15522255112658473,0.15522255112658473
+Ridge (log target),policy_type_Basic,-0.147743348986245,0.147743348986245
+Ridge (log target),bmi_band_obese_II_plus,0.14298928443350398,0.14298928443350398
+Ridge (log target),bmi_band_overweight,-0.12375371024371519,0.12375371024371519
+Ridge (log target),exercise_days_wk,-0.10530667782778959,0.10530667782778959
+Ridge (log target),deductible_inr,-0.09468471732348901,0.09468471732348901
+Ridge (log target),alcohol_Regular,0.08966215835117143,0.08966215835117143
+Ridge (log target),prior_claims,0.08529257851711612,0.08529257851711612
+Ridge (log target),bmi,0.08028767993056292,0.08028767993056292
+Ridge (log target),occupation_Manual,0.06756275097684573,0.06756275097684573
+Ridge (log target),bmi_band_normal,-0.06589027794399986,0.06589027794399986
+Ridge (log target),alcohol_Never,-0.058009019675074505,0.058009019675074505
+Ridge (log target),age_band_56-65,0.057136248929035786,0.057136248929035786
+Ridge (log target),bmi_band_underweight,0.05696151965058583,0.05696151965058583
+Ridge (log target),age_band_26-35,-0.05529998268995792,0.05529998268995792
+Ridge (log target),city_tier,-0.053493905889766054,0.053493905889766054
+Ridge (log target),age_band_<=25,-0.050560564329227606,0.050560564329227606
+Ridge (log target),age_band_46-55,0.0468506195070589,0.0468506195070589
+Ridge (log target),occupation_Field,-0.0432359715724309,0.0432359715724309
+Ridge (log target),alcohol_Occasional,-0.03165313867608873,0.03165313867608873
+Ridge (log target),region_East,-0.02839675497100486,0.02839675497100486
+Ridge (log target),log_prior_claims,-0.027776156370167185,0.027776156370167185
+Ridge (log target),region_North-East,0.02673312780756941,0.02673312780756941
+Ridge (log target),occupation_Desk,-0.024326779404417378,0.024326779404417378
+Ridge (log target),region_Central,0.021973690424271056,0.021973690424271056
+Ridge (log target),exercise_band_high,0.016911536740594434,0.016911536740594434
+Ridge (log target),region_North,-0.016848355745606242,0.016848355745606242
+Ridge (log target),missingindicator_bmi,0.01441798525901941,0.01441798525901941
+Ridge (log target),bmi_band_obese_I,-0.01030681589635714,0.01030681589635714
+Ridge (log target),exercise_band_low,-0.009509154756709976,0.009509154756709976
+Ridge (log target),exercise_band_none,-0.009326626301353159,0.009326626301353159
+Ridge (log target),region_South,-0.00899585431805083,0.00899585431805083
+Ridge (log target),policy_type_Silver,-0.007479202140300184,0.007479202140300184
+Ridge (log target),region_West,0.005534146802819041,0.005534146802819041
+Ridge (log target),income_lakh,-0.004763931401911081,0.004763931401911081
+Ridge (log target),children,0.004456123066857718,0.004456123066857718
+Ridge (log target),sex_M,-0.0038656361205670004,0.0038656361205670004
+Ridge (log target),sex_F,0.003865636120566997,0.003865636120566997
+Ridge (log target),multiple_chronic_conditions,0.0031724511626329732,0.0031724511626329732
+Ridge (log target),exercise_band_moderate,0.001924244317446405,0.001924244317446405
+Ridge (log target),age_band_36-45,0.0018736785830358084,0.0018736785830358084
