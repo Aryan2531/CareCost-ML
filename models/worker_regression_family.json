@@ -15,8 +15,8 @@
         "valid_rmse": 56.47851951647866,
         "valid_mae": 29.109986846618487
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_linear_regression.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_linear_regression.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_linear_regression.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_linear_regression.joblib"
     },
     "Linear Regression (log target)": {
       "row": {
@@ -32,8 +32,8 @@
         "valid_rmse": 49.09959533735793,
         "valid_mae": 21.019231907597245
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_linear_regression_log_target.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_linear_regression_log_target.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_linear_regression_log_target.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_linear_regression_log_target.joblib"
     },
     "Polynomial Ridge (degree 2)": {
       "row": {
@@ -49,8 +49,8 @@
         "valid_rmse": 54.918998154499576,
         "valid_mae": 29.216924998320657
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_polynomial_ridge_degree_2.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_polynomial_ridge_degree_2.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_polynomial_ridge_degree_2.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_polynomial_ridge_degree_2.joblib"
     },
     "Ridge": {
       "row": {
@@ -66,8 +66,8 @@
         "valid_rmse": 56.48802719467163,
         "valid_mae": 29.03832290638793
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_ridge.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_ridge.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_ridge.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_ridge.joblib"
     },
     "Ridge (log target)": {
       "row": {
@@ -83,8 +83,8 @@
         "valid_rmse": 49.166164775377275,
         "valid_mae": 21.018085762988484
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_ridge_log_target.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_ridge_log_target.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_ridge_log_target.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_ridge_log_target.joblib"
     },
     "Lasso": {
       "row": {
@@ -100,8 +100,8 @@
         "valid_rmse": 56.47760591202495,
         "valid_mae": 29.106901381161723
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_lasso.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_lasso.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_lasso.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_lasso.joblib"
     },
     "Elastic Net": {
       "row": {
@@ -117,8 +117,8 @@
         "valid_rmse": 56.48200071492497,
         "valid_mae": 29.075473659483322
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_elastic_net.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_elastic_net.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_elastic_net.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_elastic_net.joblib"
     },
     "Decision Tree": {
       "row": {
@@ -134,8 +134,8 @@
         "valid_rmse": 61.25969990156956,
         "valid_mae": 29.469225216143087
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_decision_tree.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_decision_tree.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_decision_tree.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_decision_tree.joblib"
     },
     "Bagging": {
       "row": {
@@ -152,8 +152,8 @@
         "valid_rmse": 51.63614272233552,
         "valid_mae": 23.938782901947338
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_bagging.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_bagging.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_bagging.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_bagging.joblib"
     },
     "Random Forest": {
       "row": {
@@ -170,8 +170,8 @@
         "valid_rmse": 53.3807737568391,
         "valid_mae": 24.57863574581982
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_random_forest.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_random_forest.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_random_forest.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_random_forest.joblib"
     },
     "AdaBoost": {
       "row": {
@@ -187,8 +187,8 @@
         "valid_rmse": 58.28575045175075,
         "valid_mae": 34.91897285410451
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_adaboost.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_adaboost.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_adaboost.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_adaboost.joblib"
     },
     "ANN - MLP": {
       "row": {
@@ -200,12 +200,17 @@
         "cv_rmse_std": 12.5247814709496,
         "cv_mae_mean": 24.45920438150777,
         "cv_mae_std": 2.8511676026464987,
+        "ann_early_stopping": true,
+        "ann_epochs_completed": 58,
+        "ann_best_validation_score": 0.5743386205484495,
+        "ann_learning_curve_plot": "D:/CareCost_Project/outputs/ann/regression_ann_learning_curve.png",
+        "ann_learning_curve_csv": "D:/CareCost_Project/outputs/ann/regression_ann_learning_curve.csv",
         "valid_r2": 0.6640926584475174,
         "valid_rmse": 50.39307071754616,
         "valid_mae": 22.8194975056418
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_ann_mlp.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_ann_mlp.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_ann_mlp.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_ann_mlp.joblib"
     },
     "XGBoost": {
       "row": {
@@ -221,8 +226,8 @@
         "valid_rmse": 54.39306003957444,
         "valid_mae": 24.387304306030273
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_regression_xgboost.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_regression_xgboost.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_regression_xgboost.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_regression_xgboost.joblib"
     }
   }
 }

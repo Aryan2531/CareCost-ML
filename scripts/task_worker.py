@@ -21,7 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.config import MODEL_DIR, RANDOM_STATE, REGRESSION_TARGET, CLASSIFICATION_TARGET
+from src.config import MODEL_DIR, OUTPUT_DIR, RANDOM_STATE, REGRESSION_TARGET, CLASSIFICATION_TARGET
+from src.ann_evidence import save_ann_learning_curves
 from src.data import clean_targets, feature_columns, load_datasets
 from src.evaluation import classifier_probabilities, regression_metrics
 from src.models import regression_models, classification_models
@@ -62,6 +63,13 @@ def main():
         model.fit(X_train, y_train)
         row = {"model": name, "status": "ok", **cv}
         estimator = model.named_steps["model"]
+        if name == "ANN - MLP":
+            ann_evidence = save_ann_learning_curves(model, args.task, OUTPUT_DIR)
+            row["ann_early_stopping"] = ann_evidence["early_stopping"]
+            row["ann_epochs_completed"] = ann_evidence["epochs_completed"]
+            row["ann_best_validation_score"] = ann_evidence["best_validation_score"]
+            row["ann_learning_curve_plot"] = ann_evidence["learning_curve_plot"]
+            row["ann_learning_curve_csv"] = ann_evidence["learning_curve_csv"]
         if hasattr(estimator, "oob_score_"):
             row["oob_score"] = float(estimator.oob_score_)
         if args.task == "regression":

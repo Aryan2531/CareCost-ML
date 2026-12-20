@@ -1,0 +1,14 @@
+{
+  "task": "classification",
+  "estimator": "MLPClassifier",
+  "early_stopping": true,
+  "validation_fraction": 0.15,
+  "n_iter_no_change": 20,
+  "max_iter": 220,
+  "epochs_completed": 39,
+  "best_validation_score": 0.8958333333333334,
+  "final_training_loss": 0.13400874472314359,
+  "learning_curve_csv": "D:/CareCost_Project/outputs/ann/classification_ann_learning_curve.csv",
+  "learning_curve_plot": "D:/CareCost_Project/outputs/ann/classification_ann_learning_curve.png",
+  "interpretation": "The MLP stopped when its internal validation score failed to improve for n_iter_no_change epochs, subject to max_iter."
+}

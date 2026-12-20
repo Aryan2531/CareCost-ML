@@ -7,7 +7,7 @@
 | Regression family | `outputs/regression_model_comparison.csv`, `outputs/regression_coefficients.csv` |
 | Tree, bagging, random forest | `outputs/trees/`, `outputs/oob_scores.csv` |
 | AdaBoost and XGBoost | both model comparison CSV files |
-| ANN for both targets | both model comparison CSV files |
+| ANN for both targets, early stopping and epoch-wise learning curves | `outputs/ann/` (PNG plots, CSV epoch logs and JSON training evidence) |
 | CV mean ± std and holdout metrics | both model comparison CSV files |
 | Confusion matrix, ROC, PR, residual plot, model card | `outputs/evaluation/`, `outputs/model_card.md` |
 | Submission file | `outputs/submission/submission.csv` |

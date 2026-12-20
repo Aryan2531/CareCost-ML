@@ -79,6 +79,11 @@
       "ANN - MLP"
     ],
     "evidence": [
+      "outputs/ann/regression_ann_learning_curve.png",
+      "outputs/ann/classification_ann_learning_curve.png",
+      "outputs/ann/regression_ann_learning_curve.csv",
+      "outputs/ann/classification_ann_learning_curve.csv",
+      "outputs/ann/*_ann_training_evidence.json",
       "outputs/regression_model_comparison.csv",
       "outputs/classification_model_comparison.csv"
     ]

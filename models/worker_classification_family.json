@@ -18,8 +18,8 @@
         "valid_roc_auc": 0.7443181818181817,
         "valid_accuracy_at_0_5": 0.72375
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_logistic_regression.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_logistic_regression.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_logistic_regression.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_logistic_regression.joblib"
     },
     "Decision Tree": {
       "row": {
@@ -38,8 +38,8 @@
         "valid_roc_auc": 0.6150568181818181,
         "valid_accuracy_at_0_5": 0.72875
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_decision_tree.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_decision_tree.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_decision_tree.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_decision_tree.joblib"
     },
     "Bagging": {
       "row": {
@@ -59,8 +59,8 @@
         "valid_roc_auc": 0.6735026041666666,
         "valid_accuracy_at_0_5": 0.84375
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_bagging.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_bagging.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_bagging.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_bagging.joblib"
     },
     "Random Forest": {
       "row": {
@@ -80,8 +80,8 @@
         "valid_roc_auc": 0.6979166666666666,
         "valid_accuracy_at_0_5": 0.86
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_random_forest.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_random_forest.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_random_forest.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_random_forest.joblib"
     },
     "AdaBoost": {
       "row": {
@@ -100,8 +100,8 @@
         "valid_roc_auc": 0.7384514086174243,
         "valid_accuracy_at_0_5": 0.88
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_adaboost.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_adaboost.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_adaboost.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_adaboost.joblib"
     },
     "ANN - MLP": {
       "row": {
@@ -117,11 +117,16 @@
         "cv_recall_std": 0.04530340430450155,
         "cv_f1_mean": 0.07274056404139893,
         "cv_f1_std": 0.07139788847151926,
+        "ann_early_stopping": true,
+        "ann_epochs_completed": 39,
+        "ann_best_validation_score": 0.8958333333333334,
+        "ann_learning_curve_plot": "D:/CareCost_Project/outputs/ann/classification_ann_learning_curve.png",
+        "ann_learning_curve_csv": "D:/CareCost_Project/outputs/ann/classification_ann_learning_curve.csv",
         "valid_roc_auc": 0.6965997869318181,
         "valid_accuracy_at_0_5": 0.875
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_ann_mlp.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_ann_mlp.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_ann_mlp.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_ann_mlp.joblib"
     },
     "XGBoost": {
       "row": {
@@ -140,8 +145,8 @@
         "valid_roc_auc": 0.7050337357954546,
         "valid_accuracy_at_0_5": 0.76625
       },
-      "holdout_model_path": "D:\\CareCost_Project\\carecost_project\\models\\holdout_classification_xgboost.joblib",
-      "final_model_path": "D:\\CareCost_Project\\carecost_project\\models\\final_classification_xgboost.joblib"
+      "holdout_model_path": "D:\\CareCost_Project\\models\\holdout_classification_xgboost.joblib",
+      "final_model_path": "D:\\CareCost_Project\\models\\final_classification_xgboost.joblib"
     }
   }
 }

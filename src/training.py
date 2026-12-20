@@ -168,7 +168,7 @@ def _write_proof_files(validation_summary, feature_count, reg_table, cls_table):
         "stage_3_regression": {"status": "done", "models_run": reg_names, "evidence": ["outputs/regression_model_comparison.csv", "outputs/regression_coefficients.csv"]},
         "stage_4_trees_bagging": {"status": "done", "models_run": [x for x in reg_names + cls_names if x in ("Decision Tree", "Bagging", "Random Forest")], "evidence": ["outputs/trees/", "outputs/oob_scores.csv", "outputs/estimator_feature_importance/"]},
         "stage_5_boosting": {"status": "done", "models_run": [x for x in reg_names + cls_names if x in ("AdaBoost", "XGBoost")], "evidence": ["outputs/regression_model_comparison.csv", "outputs/classification_model_comparison.csv"]},
-        "stage_6_ann": {"status": "done", "models_run": [x for x in reg_names + cls_names if x == "ANN - MLP"], "evidence": ["outputs/regression_model_comparison.csv", "outputs/classification_model_comparison.csv"]},
+        "stage_6_ann": {"status": "done", "models_run": [x for x in reg_names + cls_names if x == "ANN - MLP"], "evidence": ["outputs/ann/regression_ann_learning_curve.png", "outputs/ann/classification_ann_learning_curve.png", "outputs/ann/regression_ann_learning_curve.csv", "outputs/ann/classification_ann_learning_curve.csv", "outputs/ann/*_ann_training_evidence.json", "outputs/regression_model_comparison.csv", "outputs/classification_model_comparison.csv"]},
         "stage_7_evaluation": {"status": "done", "evidence": ["outputs/evaluation/", "outputs/model_card.md", "outputs/feature_importance_*.json"]},
         "checkpoint_1_submission": {"status": "done", "evidence": ["outputs/submission/submission.csv"], "rows": validation_summary["test_rows"]},
         "checkpoint_2_beat_baseline": {
@@ -197,7 +197,7 @@ def _write_proof_files(validation_summary, feature_count, reg_table, cls_table):
         "| Regression family | `outputs/regression_model_comparison.csv`, `outputs/regression_coefficients.csv` |",
         "| Tree, bagging, random forest | `outputs/trees/`, `outputs/oob_scores.csv` |",
         "| AdaBoost and XGBoost | both model comparison CSV files |",
-        "| ANN for both targets | both model comparison CSV files |",
+        "| ANN for both targets, early stopping and epoch-wise learning curves | `outputs/ann/` (PNG plots, CSV epoch logs and JSON training evidence) |",
         "| CV mean ± std and holdout metrics | both model comparison CSV files |",
         "| Confusion matrix, ROC, PR, residual plot, model card | `outputs/evaluation/`, `outputs/model_card.md` |",
         "| Submission file | `outputs/submission/submission.csv` |",
@@ -381,6 +381,9 @@ Predict a member's annual claim amount (`annual_claim_k`, in ₹ thousand) and t
 
 ## Data and pipeline
 The supplied data has 4,000 labelled training rows and 1,500 test rows. The model uses the 15 supplied member features and excludes `id`. Missing BMI is imputed with the training-fold median; categorical gaps use the training-fold mode. Numeric scaling, one-hot encoding and feature engineering are all fitted inside scikit-learn Pipelines, preventing validation-fold leakage. Features include age/BMI bands, smoker × obese, log prior claims, exercise bands and multiple-chronic-condition indicator.
+
+## ANN training evidence
+Both ANN pipelines use `early_stopping=True`, a 15% internal validation split, `n_iter_no_change=20`, and a maximum of 220 epochs. The training worker saves epoch-wise training-loss and internal-validation-score curves, CSV logs, and JSON metadata under `outputs/ann/`. The curves document training behaviour; they do not imply the ANN was selected as the final production model.
 
 ## Evaluation and selection
 Models are ranked by mean 5-fold CV R² for regression and mean 5-fold CV ROC-AUC for classification. The 20% holdout is used for residual, ROC, precision-recall, confusion-matrix and permutation-importance diagnostics. OOB scores are reported for bagging and random forest. The competition submission writes hospitalisation probabilities, not thresholded labels, because the leaderboard uses ROC-AUC/Gini.
